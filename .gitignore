@@ -1,0 +1,10 @@
+# external data and rendered audio are not redistributed
+data_external/
+**/renders/
+*.wav
+*.mp3
+*.sf2
+*.7z
+*.zip
+__pycache__/
+.DS_Store

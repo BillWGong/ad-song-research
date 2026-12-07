@@ -1,0 +1,86 @@
+[
+  {
+    "patch": "acpiano.pat",
+    "pitch": 38,
+    "max_abs_waveform_cosine": 0.6819742813247162,
+    "alignment_seconds": 0.0,
+    "window_seconds": 0.2
+  },
+  {
+    "patch": "acpiano.pat",
+    "pitch": 48,
+    "max_abs_waveform_cosine": 0.41199376132649423,
+    "alignment_seconds": 0.22589569160997733,
+    "window_seconds": 0.2
+  },
+  {
+    "patch": "britepno.pat",
+    "pitch": 38,
+    "max_abs_waveform_cosine": 0.38500739344188295,
+    "alignment_seconds": 0.04979591836734694,
+    "window_seconds": 0.22448979591836735
+  },
+  {
+    "patch": "britepno.pat",
+    "pitch": 48,
+    "max_abs_waveform_cosine": 0.2584370972098471,
+    "alignment_seconds": 0.16925170068027212,
+    "window_seconds": 0.18879818594104308
+  },
+  {
+    "patch": "synpiano.pat",
+    "pitch": 38,
+    "max_abs_waveform_cosine": 0.3650613237854128,
+    "alignment_seconds": 0.0637641723356009,
+    "window_seconds": 0.1781859410430839
+  },
+  {
+    "patch": "synpiano.pat",
+    "pitch": 48,
+    "max_abs_waveform_cosine": 0.23890198797234516,
+    "alignment_seconds": 0.18435374149659864,
+    "window_seconds": 0.20081632653061224
+  },
+  {
+    "patch": "honky.pat",
+    "pitch": 38,
+    "max_abs_waveform_cosine": 0.27415969351256747,
+    "alignment_seconds": 0.01070294784580499,
+    "window_seconds": 0.3563265306122449
+  },
+  {
+    "patch": "honky.pat",
+    "pitch": 48,
+    "max_abs_waveform_cosine": 0.27188324839843964,
+    "alignment_seconds": 0.20952380952380953,
+    "window_seconds": 0.2
+  },
+  {
+    "patch": "epiano1.pat",
+    "pitch": 38,
+    "max_abs_waveform_cosine": 0.18866378044452725,
+    "alignment_seconds": 0.00235827664399093,
+    "window_seconds": 0.7126530612244898
+  },
+  {
+    "patch": "epiano1.pat",
+    "pitch": 48,
+    "max_abs_waveform_cosine": 0.14672987299428503,
+    "alignment_seconds": 0.02689342403628118,
+    "window_seconds": 0.4
+  },
+  {
+    "patch": "epiano2.pat",
+    "pitch": 38,
+    "max_abs_waveform_cosine": 0.2813145220921969,
+    "alignment_seconds": 0.05904761904761905,
+    "window_seconds": 0.2579138321995465
+  },
+  {
+    "patch": "epiano2.pat",
+    "pitch": 48,
+    "max_abs_waveform_cosine": 0.32912441800371633,
+    "alignment_seconds": 0.2981859410430839,
+    "window_seconds": 0.14476190476190476
+  }
+]

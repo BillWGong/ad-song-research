@@ -1,0 +1,17 @@
+{
+  "url": "http://hog.ee.columbia.edu/craffel/lmd/clean_midi.tar.gz",
+  "status": 200,
+  "headers": {
+    "Connection": "close",
+    "Content-Length": "234283029",
+    "Accept-Ranges": "bytes",
+    "Content-Type": "application/x-gzip",
+    "Date": "Sat, 05 Dec 2026 14:48:06 GMT",
+    "Etag": "\"df6e015-5399b66693837\"",
+    "Last-Modified": "Tue, 09 Aug 2016 03:48:04 GMT",
+    "Server": "Apache/2.4.41 (Ubuntu)",
+    "Strict-Transport-Security": "max-age=63072000; includeSubdomains",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY"
+  }
+}

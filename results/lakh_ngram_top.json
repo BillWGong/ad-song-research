@@ -1,0 +1,1184 @@
+[
+  {
+    "name": "clean_midi/Nek/Tu Estas Aqui.mid",
+    "longest_interval_ngram": 9,
+    "location": {
+      "track_view": 0,
+      "onset_index": 230,
+      "pitches": [
+        73,
+        69,
+        73,
+        69,
+        73,
+        74,
+        78,
+        74,
+        78,
+        74
+      ]
+    },
+    "text": [],
+    "sha256": "96e8b7d9befc018a6375cd31a83538f7ec7a3a27ade989c49753eca655403a93"
+  },
+  {
+    "name": "clean_midi/Nek/Tu sei, tu sai.1.mid",
+    "longest_interval_ngram": 9,
+    "location": {
+      "track_view": 0,
+      "onset_index": 155,
+      "pitches": [
+        73,
+        69,
+        73,
+        69,
+        73,
+        74,
+        78,
+        74,
+        78,
+        74
+      ]
+    },
+    "text": [
+      "untitled",
+      "TUSEITUS\n"
+    ],
+    "sha256": "326bfc82a561476f799734022787fc905852b747c70b15454ba446b331f4b4e1"
+  },
+  {
+    "name": "clean_midi/Erasure/I Love Saturday.mid",
+    "longest_interval_ngram": 9,
+    "location": {
+      "track_view": 11,
+      "onset_index": 204,
+      "pitches": [
+        67,
+        63,
+        67,
+        63,
+        67,
+        68,
+        72,
+        68,
+        72,
+        68
+      ]
+    },
+    "text": [
+      "Pad 1 (new age)",
+      "Pad 1 (new age)",
+      "Synth Brass 2",
+      "Synth Brass 2",
+      "Fretless Bass",
+      "Lead 2 (sawtooth)",
+      "Lead 1 (square)",
+      "Snare",
+      "Bass Drum ",
+      "High Hat"
+    ],
+    "sha256": "31b8848d021b045539898baf40a609e95f890963d914747ad066aa9d975c417f"
+  },
+  {
+    "name": "clean_midi/Dave Matthews Band/Two Step.mid",
+    "longest_interval_ngram": 9,
+    "location": {
+      "track_view": 0,
+      "onset_index": 676,
+      "pitches": [
+        69,
+        65,
+        69,
+        65,
+        69,
+        70,
+        74,
+        70,
+        74,
+        70
+      ]
+    },
+    "text": [
+      "Guitar 1",
+      "Guitar-2",
+      "Guitar 3",
+      "Guitar 4",
+      "Guitar 5",
+      "Guitar 6",
+      "Dave Vocal",
+      "Bass",
+      "Bari Sax",
+      "Violin"
+    ],
+    "sha256": "673c79955e521a9e0ad1026d1cb94635c66fb2499e12ffa3244b3f2e8eeb3fa9"
+  },
+  {
+    "name": "clean_midi/The Beatles/I'll Be on My Way.mid",
+    "longest_interval_ngram": 9,
+    "location": {
+      "track_view": 4,
+      "onset_index": 100,
+      "pitches": [
+        64,
+        60,
+        64,
+        65,
+        69,
+        65,
+        69,
+        65,
+        64,
+        67
+      ]
+    },
+    "text": [
+      "I'LL BE ON MY WAY",
+      "BASS",
+      "DRUMS",
+      "GUITAR",
+      "TAMBORINE",
+      "CYMBALS",
+      "VOCAL",
+      "VOCAL",
+      "I'LL BE ON MY WAY",
+      "LENNON / McCARTNEY"
+    ],
+    "sha256": "ebddf2d9620f8e8e4bad4ac8d80dc26a2978c83c613d97dd590d84666d93c777"
+  },
+  {
+    "name": "clean_midi/The Beatles/I'm A Loser.1.mid",
+    "longest_interval_ngram": 9,
+    "location": {
+      "track_view": 6,
+      "onset_index": 42,
+      "pitches": [
+        66,
+        62,
+        66,
+        62,
+        66,
+        67,
+        71,
+        67,
+        71,
+        67
+      ]
+    },
+    "text": [
+      "I'M A LOSER",
+      "Soft karaoke",
+      "@KMIDI KARAOKE FILE",
+      "Words",
+      "@LENGL",
+      "@TI'm A Loser",
+      "@TThe Beatles",
+      "@TKaraoke by A.J. Hosking",
+      "\\I'm",
+      " a"
+    ],
+    "sha256": "f308c826771e78d8437df4dd12a6b8ff50df3149554cf7c3a638d82f82a40480"
+  },
+  {
+    "name": "clean_midi/The Beatles/I'm A Loser.mid",
+    "longest_interval_ngram": 9,
+    "location": {
+      "track_view": 6,
+      "onset_index": 42,
+      "pitches": [
+        66,
+        62,
+        66,
+        62,
+        66,
+        67,
+        71,
+        67,
+        71,
+        67
+      ]
+    },
+    "text": [
+      "I'M A LOSER",
+      "Std Drums",
+      "Lead Organ 3",
+      "Harmony Organ 3",
+      "Harmonica",
+      "Fretless E Bass",
+      "Lead Gtr Muted",
+      "Rythm Gtr Nylon Gtr2",
+      "GS SYX DWB",
+      "D.W.Barnes 9/29/95"
+    ],
+    "sha256": "b37bded3dd416a0962e4bac7ffa82a1ec4e4102e0ab3e1675614014259666927"
+  },
+  {
+    "name": "clean_midi/Robert Palmer/I'll Be Your Baby Tonight.mid",
+    "longest_interval_ngram": 9,
+    "location": {
+      "track_view": 6,
+      "onset_index": 283,
+      "pitches": [
+        69,
+        65,
+        69,
+        65,
+        69,
+        70,
+        74,
+        70,
+        74,
+        70
+      ]
+    },
+    "text": [
+      "FRETLESS",
+      "A.PIANO 1",
+      "A.PIANO 1",
+      "SLOWSTRING",
+      "CLEAN GTR",
+      "STRINGS",
+      "STEEL DRUM",
+      "DRUMS",
+      "GS/RESET"
+    ],
+    "sha256": "5cf5fe1d665b2ab970f2a359e19d913fb248d864c72706a2653404798b6732e4"
+  },
+  {
+    "name": "clean_midi/The Rolling Stones/Mother's Little Helper.mid",
+    "longest_interval_ngram": 9,
+    "location": {
+      "track_view": 2,
+      "onset_index": 856,
+      "pitches": [
+        64,
+        60,
+        64,
+        60,
+        64,
+        65,
+        69,
+        65,
+        69,
+        65
+      ]
+    },
+    "text": [],
+    "sha256": "b60b24ec01c34a699691195cc1e0c82d42f2862a60ebc4b152cdc7fa2d5b44fb"
+  },
+  {
+    "name": "clean_midi/The Beach Boys/Kokomo.1.mid",
+    "longest_interval_ngram": 8,
+    "location": {
+      "track_view": 4,
+      "onset_index": 45,
+      "pitches": [
+        64,
+        60,
+        64,
+        60,
+        64,
+        65,
+        69,
+        65,
+        69
+      ]
+    },
+    "text": [
+      "STRUMMED GUIT RHYTHM",
+      "OFFBEATS GUIT RHYTHM",
+      "2nd,3rd V. GUIT COMP",
+      "8ths GUIT RHYTHM    ",
+      "MARIMBA             ",
+      "CAROUSEL STEEL DRUM ",
+      "SQUEEZE BOX COMPS   ",
+      "SQUEZE BOX PAD      ",
+      "DRUMS (PAGE DOWN)   ",
+      "BASS HI OCTAVE      "
+    ],
+    "sha256": "ccc146403fa51db23a82a1111531eb2181d015d7dd23ec93e4f38b2445bb5690"
+  },
+  {
+    "name": "clean_midi/Todd Rundgren/I Saw the Light.mid",
+    "longest_interval_ngram": 8,
+    "location": {
+      "track_view": 1,
+      "onset_index": 211,
+      "pitches": [
+        61,
+        65,
+        61,
+        65,
+        66,
+        70,
+        66,
+        70,
+        66
+      ]
+    },
+    "text": [
+      "bass",
+      "guitar",
+      "lead",
+      "drums",
+      "sequenced by charles butcher",
+      "charlesabutcher@yahoo.com"
+    ],
+    "sha256": "416a23885cd988e25982badfca2f8b537ba11467b83ab05cc170c24da3ce2b54"
+  },
+  {
+    "name": "clean_midi/Celine Dion/A New Day Has Come.mid",
+    "longest_interval_ngram": 8,
+    "location": {
+      "track_view": 12,
+      "onset_index": 434,
+      "pitches": [
+        66,
+        70,
+        66,
+        70,
+        66,
+        65,
+        68,
+        61,
+        65
+      ]
+    },
+    "text": [
+      "Generated by GNMIDI 2.0 demo version during 5 days free testing phase\n",
+      "Celine Dion - A new day has come",
+      "Soft karaoke",
+      "@KMIDI KARAOKE FILE",
+      "Words",
+      "@LENGL",
+      "@TA New Day Has Come",
+      "@TCeline Dion",
+      "@tKar By Woof",
+      "\\A"
+    ],
+    "sha256": "a66b0c22ee948687af0461694ed0e350c4a49cd5b2f95846e7bb39e71cd5b696"
+  },
+  {
+    "name": "clean_midi/John Elton/I Want Love.mid",
+    "longest_interval_ngram": 8,
+    "location": {
+      "track_view": 0,
+      "onset_index": 677,
+      "pitches": [
+        64,
+        60,
+        64,
+        60,
+        64,
+        65,
+        69,
+        65,
+        69
+      ]
+    },
+    "text": [],
+    "sha256": "b939ec3a31935756cef4dd84456b50c8801bd7a63d935f04c12b1bd4f5b8f3f4"
+  },
+  {
+    "name": "clean_midi/Bad Company/Can't Get Enough.mid",
+    "longest_interval_ngram": 8,
+    "location": {
+      "track_view": 7,
+      "onset_index": 392,
+      "pitches": [
+        60,
+        64,
+        60,
+        64,
+        65,
+        69,
+        65,
+        69,
+        65
+      ]
+    },
+    "text": [
+      "Can't Get Enough",
+      "Ranjrdanjr@aol.com",
+      "Drums",
+      "Bass Guitar",
+      "Rhythm Guitar 1",
+      "Noise",
+      "Lead Guitar 1",
+      "Rhythm Guitar 2",
+      "Rhythm Guitar 2",
+      "Lead Guitar 2"
+    ],
+    "sha256": "a0606ae5e8b8f8d0003a36f48daa78cfc54bb7bd87134bbfed3fdba6647c5786"
+  },
+  {
+    "name": "clean_midi/Depeche Mode/Shout (Rio mix).mid",
+    "longest_interval_ngram": 8,
+    "location": {
+      "track_view": 2,
+      "onset_index": 770,
+      "pitches": [
+        60,
+        67,
+        62,
+        60,
+        60,
+        64,
+        67,
+        64,
+        60
+      ]
+    },
+    "text": [
+      "\"Shout (Rio Mix)\"",
+      "Depeche Mode",
+      "Written by V. Clarke",
+      " ",
+      "SB AWE-32 [620]",
+      "MIDI by Mike Sleger",
+      "msleger@micron.net",
+      "(c) 1999 Mike Sleger",
+      " ",
+      "Intro"
+    ],
+    "sha256": "a0476313f21b4ebb41080c0db71baaebdde365b2e285244a46cc1f2cbe148b3f"
+  },
+  {
+    "name": "clean_midi/Jimmy Buffett/Margaritaville.2.mid",
+    "longest_interval_ngram": 8,
+    "location": {
+      "track_view": 4,
+      "onset_index": 105,
+      "pitches": [
+        66,
+        62,
+        66,
+        62,
+        66,
+        67,
+        71,
+        67,
+        71
+      ]
+    },
+    "text": [
+      "Soft Karaoke",
+      "@KMIDI KARAOKE FILE",
+      "Words",
+      "@LENGL",
+      "@TMARGARITAVILLE",
+      "@TJimmy Buffett",
+      "@TKaraoke by Raphael Pungin (raphael@cnct.com)",
+      "\\Nib",
+      "blin' ",
+      "on "
+    ],
+    "sha256": "7ac654a1b01378fdebb803974418a5b1c8417e04813c040f2e1d8ed570b4b189"
+  },
+  {
+    "name": "clean_midi/Jimmy Buffett/Margaritaville.3.mid",
+    "longest_interval_ngram": 8,
+    "location": {
+      "track_view": 3,
+      "onset_index": 105,
+      "pitches": [
+        66,
+        62,
+        66,
+        62,
+        66,
+        67,
+        71,
+        67,
+        71
+      ]
+    },
+    "text": [
+      "Margarita-D ",
+      "Bass",
+      "Electric Piano",
+      "12-String Acoustic Guitar",
+      "Steel Drums",
+      "Harmonica",
+      "Vibes (Melody)",
+      "Drums",
+      "Margaritaville ",
+      "by Jimmy Buffet"
+    ],
+    "sha256": "1d40aa9175d2d8ac80b9ee0838bc632be1953a96c328f4f52bf05f537410af4a"
+  },
+  {
+    "name": "clean_midi/All Saints/Pure Shoes.3.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 6,
+      "onset_index": 186,
+      "pitches": [
+        66,
+        61,
+        68,
+        63,
+        61,
+        61,
+        65,
+        68
+      ]
+    },
+    "text": [
+      "Drums",
+      "Perc",
+      "Bass    ",
+      "Echo Gtr",
+      "CleanGtr1",
+      "TC Gtr  ",
+      "Grp Vox ",
+      "Lead Vox1",
+      "PGM Chng",
+      "Sys Ex  "
+    ],
+    "sha256": "63002ca2bf5727d2062b46ac11c5c7a092103edf32ece1e021c1481d84022849"
+  },
+  {
+    "name": "clean_midi/All Saints/Pure Shoes.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 0,
+      "onset_index": 175,
+      "pitches": [
+        66,
+        61,
+        68,
+        63,
+        61,
+        61,
+        65,
+        68
+      ]
+    },
+    "text": [
+      "Drums",
+      "PsmPlayer V3.30"
+    ],
+    "sha256": "8726e69f485413a0e4d3c6b9cc2de6aa82f8637da4a0fd5d73cf819a7fd277d9"
+  },
+  {
+    "name": "clean_midi/Bruce Channel/Hey Baby.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 2,
+      "onset_index": 175,
+      "pitches": [
+        67,
+        62,
+        60,
+        60,
+        64,
+        67,
+        64,
+        60
+      ]
+    },
+    "text": [
+      "FRETLESS",
+      "BANDNEON",
+      "A.PIANO 2",
+      "HONKY TONK",
+      "DRUMS",
+      "GS/RESET"
+    ],
+    "sha256": "c60af48a85fdb74627301787518749091c0b17cd220abce2de3412c25b3a89f5"
+  },
+  {
+    "name": "clean_midi/Tom Jones/I'll Never Fall in Love Again.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 10,
+      "onset_index": 383,
+      "pitches": [
+        66,
+        64,
+        64,
+        68,
+        71,
+        68,
+        64,
+        71
+      ]
+    },
+    "text": [
+      "(c)95060G",
+      "I'll Never Fall In Love Again                                              \u0000\u0000\u0000",
+      "#Bassdrum",
+      "#Bassdrum                                                                  \u0000\u0000\u0000",
+      "(c)1995 All Rights Reserved By Sound Design Software Division Holland.     \u0000\u0000\u0000",
+      "#Snare   ",
+      "#Snare                                                                     \u0000\u0000\u0000",
+      "(c)1995 All Rights Reserved By Sound Design Software Division Holland.     \u0000\u0000\u0000",
+      "#Hihat   ",
+      "#Hihat                                                                     \u0000\u0000\u0000"
+    ],
+    "sha256": "da07cd716c029cabe4b8b2f7024782f1d9aebd1644562393888cfd28706906ca"
+  },
+  {
+    "name": "clean_midi/Santana/Maria Maria.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 9,
+      "onset_index": 45,
+      "pitches": [
+        65,
+        65,
+        69,
+        72,
+        69,
+        65,
+        72,
+        74
+      ]
+    },
+    "text": [
+      "Soft karaoke",
+      "@KMIDI KARAOKE FILE",
+      "Words",
+      "@LENGL",
+      "@TMARIAMAR",
+      "@Tby  re",
+      "\\All ",
+      "rights",
+      " re",
+      "served "
+    ],
+    "sha256": "95b1d5f4da92e237c2d59f03f06689f212c11dd5aa6a50499685ae9e30b0007a"
+  },
+  {
+    "name": "clean_midi/Glen Campbell/Rhinestone Cowboy.1.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 8,
+      "onset_index": 161,
+      "pitches": [
+        67,
+        62,
+        60,
+        60,
+        64,
+        67,
+        64,
+        60
+      ]
+    },
+    "text": [
+      "(c)962078",
+      "#Bassdrum",
+      "#Side Stc",
+      "#Snare 1 ",
+      "#Clsd.Hih",
+      "#Crsh.Cmb",
+      "#Crsh.Cmb",
+      "#Low Tom ",
+      "#Low Tom ",
+      "#Mid Tom "
+    ],
+    "sha256": "efcf7d47e1b6ad3fec54f176aa710cd14f2fb66cbd2d9afc0cb6edf5ac4a6c0e"
+  },
+  {
+    "name": "clean_midi/Andre Brasseur/Early Bird Satellite.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 5,
+      "onset_index": 302,
+      "pitches": [
+        82,
+        76,
+        70,
+        76,
+        72,
+        76,
+        72,
+        76
+      ]
+    },
+    "text": [
+      "MELODY",
+      "BASS",
+      "STRINGS",
+      "ELEC ORGAN",
+      "CLEAN GTR",
+      "DRUMS"
+    ],
+    "sha256": "54139d6443f2ec30d4ba3c74f3af2310c6f3a7ec24ea79194384e779871f9b70"
+  },
+  {
+    "name": "clean_midi/Oasis/Stand by Me.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 0,
+      "onset_index": 240,
+      "pitches": [
+        67,
+        62,
+        60,
+        60,
+        64,
+        67,
+        64,
+        60
+      ]
+    },
+    "text": [
+      "Oasis:Stand By Me \r\nMidiffied by N.Panageas\r\npanan@otenet.gr",
+      "Rhythm",
+      "Bass",
+      "Vocals",
+      "Cello",
+      "Violin",
+      "Viola",
+      "Contrabass",
+      "Overdriven",
+      "Feedb"
+    ],
+    "sha256": "bd1f5117761b9ba0ffc2ab68a9e78edefa274efcd5a1a37bc92d933cd327ad28"
+  },
+  {
+    "name": "clean_midi/Oasis/Stand by Me.1.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 0,
+      "onset_index": 240,
+      "pitches": [
+        67,
+        62,
+        60,
+        60,
+        64,
+        67,
+        64,
+        60
+      ]
+    },
+    "text": [
+      "Rhythm",
+      "Bass",
+      "Vocals",
+      "Cello",
+      "Violin",
+      "Viola",
+      "Contrabas",
+      "Overdrive",
+      "Feedb",
+      "Drums"
+    ],
+    "sha256": "7632440d55d4ee517ba90a2888ec055e7788dc161570896a90de45c9f7ebaeae"
+  },
+  {
+    "name": "clean_midi/Ron/Vorrei incontrarti fra cent'anni (con la partecipazione di Tosca).1.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 4,
+      "onset_index": 204,
+      "pitches": [
+        62,
+        60,
+        60,
+        64,
+        67,
+        64,
+        60,
+        67
+      ]
+    },
+    "text": [
+      "Soft Karaoke",
+      "@KMIDI KARAOKE FILE",
+      "@V0100",
+      "@ILyrics entered with WinKaraoke Creator 1.1",
+      "@IGIORGIO   IANNOLI",
+      "@Igiorgio@iqsnet.it",
+      "Words",
+      "@LENGL",
+      "@TVORREI  INCONTRARTI  FRA  CENT'ANNI",
+      "@TRON"
+    ],
+    "sha256": "09090544ea1f32636e72b800a40e4a49f90a17307dfdb631485c77499ff63c1a"
+  },
+  {
+    "name": "clean_midi/Celine Dion/Zora sourit.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 15,
+      "onset_index": 824,
+      "pitches": [
+        62,
+        60,
+        60,
+        64,
+        67,
+        64,
+        60,
+        67
+      ]
+    },
+    "text": [
+      "C\u00e9line Dion: ZORA SOURIT ",
+      "Copyright (P) Midi Musique 1998 ",
+      "JJ. Glodman/JJ.Goldman; Ed: JRG ",
+      "Soft Karaoke",
+      "@KMIDI KARAOKE FILE",
+      "@V0100",
+      "@IFile created with EasyKar",
+      "@I(c) 1996-1997 V. Palleschi",
+      "@Ie-mail: vince@risc.ifam.pi.cnr.it",
+      "Words"
+    ],
+    "sha256": "c6c9d910369d6638aa370819c941993bd091f084627e8315b84765b459a169e5"
+  },
+  {
+    "name": "clean_midi/Eurythmics/Right by Your Side.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 4,
+      "onset_index": 43,
+      "pitches": [
+        77,
+        73,
+        77,
+        73,
+        77,
+        78,
+        82,
+        78
+      ]
+    },
+    "text": [
+      "By Your Side",
+      "Eurythmics",
+      "edited by",
+      "Rob Deelman",
+      "El Bass",
+      "El Bass",
+      "Voice",
+      "Voice",
+      "Steel Drums",
+      "Tenor Sax"
+    ],
+    "sha256": "7cddf7edde45033592dff4579acd40508444fa958deb450ecaf2b0e46f1bacf9"
+  },
+  {
+    "name": "clean_midi/John Elton/You Gotta Love Someone.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 9,
+      "onset_index": 1055,
+      "pitches": [
+        68,
+        64,
+        68,
+        64,
+        68,
+        69,
+        73,
+        69
+      ]
+    },
+    "text": [
+      "MELODY",
+      "FINGERDBAS",
+      "A.PIANO",
+      "MUTED GTR",
+      "SYN STRING",
+      "A.GUITAR",
+      "CLEAN GTR",
+      "CHOIR AAHS",
+      "VOICE OOHS",
+      "DRUMS"
+    ],
+    "sha256": "72658ed585cc581ea2f87714cd7b740f86b5be0ebc38bbd75e2e40224132a04d"
+  },
+  {
+    "name": "clean_midi/Pink Floyd/Comfortably Numb.1.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 2,
+      "onset_index": 91,
+      "pitches": [
+        61,
+        62,
+        66,
+        62,
+        66,
+        62,
+        61,
+        64
+      ]
+    },
+    "text": [
+      "Fingered Bass       ",
+      "Strings 2           ",
+      "Strings 1           ",
+      "Guitar              ",
+      "Music Box           ",
+      "Music Box           ",
+      "Piano / Bass        ",
+      "Strings 1           ",
+      "Vibraphone          ",
+      "Hi Tom 1            "
+    ],
+    "sha256": "2f723abc67c7eb243e5942f4f2e9237b918ef10a46c7986cd18fabae87efe2ec"
+  },
+  {
+    "name": "clean_midi/Pink Floyd/Comfortably Numb.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 2,
+      "onset_index": 91,
+      "pitches": [
+        61,
+        62,
+        66,
+        62,
+        66,
+        62,
+        61,
+        64
+      ]
+    },
+    "text": [
+      "bass",
+      "stringapr",
+      "string",
+      "egit",
+      "brass1",
+      "sologit",
+      "bd"
+    ],
+    "sha256": "333bf0272b81e4f7ae1e8b2e6c862757b495a1b57692490a49cd7d5b051a5e74"
+  },
+  {
+    "name": "clean_midi/Led Zeppelin/The Song Remains The Same.1.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 5,
+      "onset_index": 256,
+      "pitches": [
+        69,
+        64,
+        62,
+        62,
+        66,
+        69,
+        66,
+        62
+      ]
+    },
+    "text": [
+      "tk1",
+      "tk2",
+      "tk3",
+      "tk4",
+      "tk6",
+      "tk10"
+    ],
+    "sha256": "342ef5198ac1cd0ea0e53d60d49b22ec954dd55d685216f12b754d22d9be54cb"
+  },
+  {
+    "name": "clean_midi/Dan Hill/Somethime When We Touch.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 5,
+      "onset_index": 49,
+      "pitches": [
+        67,
+        62,
+        60,
+        60,
+        64,
+        67,
+        64,
+        60
+      ]
+    },
+    "text": [
+      "melody  ",
+      "bass    ",
+      "strings ",
+      "trombone",
+      "trumpet ",
+      "piano   ",
+      "drums   ",
+      "DATA    "
+    ],
+    "sha256": "0d08c9f3cfa901771a54de32c08db7312337bc1686893c9b5b17d087817d1f0b"
+  },
+  {
+    "name": "clean_midi/Lloyd James/Keep on Smiling.1.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 6,
+      "onset_index": 2527,
+      "pitches": [
+        68,
+        68,
+        72,
+        75,
+        72,
+        68,
+        75,
+        77
+      ]
+    },
+    "text": [
+      "FINGERDBAS",
+      "OVERDRIVE",
+      "A.PIANO 1",
+      "STRINGS",
+      "BRASS 1",
+      "BRASS 1",
+      "DRUMS",
+      "TOMS",
+      "GS/CONTRLS",
+      "GS/RESET"
+    ],
+    "sha256": "59ae8bf8c78129161271b8f6e78a78fa50df9fc283d37d7dbd43b0ea6a6818d6"
+  },
+  {
+    "name": "clean_midi/Pooh/Maria Marea.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 8,
+      "onset_index": 228,
+      "pitches": [
+        78,
+        78,
+        76,
+        74,
+        69,
+        76,
+        71,
+        69
+      ]
+    },
+    "text": [
+      "Bass    ",
+      "Organ   ",
+      "Melody  ",
+      "Choir ah",
+      "Syn str.",
+      "Clean gt",
+      "Vibes   ",
+      "Brass   ",
+      "Drums   ",
+      "MARIAMAR"
+    ],
+    "sha256": "ae981ecb8e67d124c37553df6cfeb0780c764481847fdbea4dcc7f091ccca989"
+  },
+  {
+    "name": "clean_midi/Crosby, Stills, Nash & Young/Suite: Judy Blue Eyes.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 0,
+      "onset_index": 1191,
+      "pitches": [
+        74,
+        78,
+        74,
+        78,
+        74,
+        73,
+        76,
+        69
+      ]
+    },
+    "text": [
+      "Suite: Judy Blue Eyes",
+      "Crosby, Stills & Nash",
+      "played and edited by",
+      "Bob Mace, sysop of ",
+      "Epsilon Computing"
+    ],
+    "sha256": "0f9a6ff78a8bc7d9604af29d656114cbbd66f68965b27b5cdac6c3ef64ab1281"
+  },
+  {
+    "name": "clean_midi/The Shadows/Apache.2.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 0,
+      "onset_index": 1101,
+      "pitches": [
+        64,
+        60,
+        64,
+        60,
+        64,
+        65,
+        69,
+        65
+      ]
+    },
+    "text": [
+      "Apache",
+      "(C)1993 Backbeat Studio"
+    ],
+    "sha256": "88fa9598bff069539ddaa08f9f51df8f22dceb74806de928a5e242e5a18461aa"
+  },
+  {
+    "name": "clean_midi/The Police/Wrapped Around Your Finger.4.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 10,
+      "onset_index": 985,
+      "pitches": [
+        71,
+        67,
+        71,
+        72,
+        76,
+        72,
+        76,
+        72
+      ]
+    },
+    "text": [
+      "untitled",
+      "by Sirio",
+      "Words",
+      "\\You",
+      " con",
+      "si",
+      "der",
+      " me",
+      " the",
+      " young"
+    ],
+    "sha256": "e29dc9a3e7d8fea1cabb7dd3d8d0c73562ab93c610c4e16b8d2ee390f98aaf6f"
+  },
+  {
+    "name": "clean_midi/Dixie Chicks/There's Your Trouble.mid",
+    "longest_interval_ngram": 7,
+    "location": {
+      "track_view": 5,
+      "onset_index": 385,
+      "pitches": [
+        61,
+        62,
+        66,
+        62,
+        66,
+        62,
+        61,
+        64
+      ]
+    },
+    "text": [
+      "untitled",
+      "There's Your\n",
+      "Trouble\n",
+      "Dixie Chicks\n",
+      "Vocal",
+      "Backup Vocals",
+      "Piano",
+      "Acou Guitar",
+      "Guitar Chuck",
+      "Banjo"
+    ],
+    "sha256": "35dbbd100055656f3c5be591ec40e692676988aaf747a28ae0ae371a833314ef"
+  }
+]

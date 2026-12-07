@@ -1,0 +1,4523 @@
+{
+  "rows": [
+    {
+      "source_patch": "acpiano",
+      "mode": "tim_dry",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 8,
+      "lag_cc": 0.8376,
+      "votes": {
+        "acpiano": 6,
+        "britepno": 0,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "acpiano",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 1.0,
+        "britepno": 2.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 0.53,
+          "britepno": 9.14,
+          "epiano1": 35.81,
+          "epiano2": 35.81,
+          "synpiano": 35.81
+        },
+        "E5_6.31": {
+          "acpiano": 1.64,
+          "britepno": 8.9,
+          "epiano1": 41.12,
+          "epiano2": 41.12,
+          "synpiano": 41.12
+        },
+        "B4_4.81": {
+          "acpiano": 0.98,
+          "britepno": 10.6,
+          "epiano1": 39.19,
+          "epiano2": 39.19,
+          "synpiano": 39.19
+        },
+        "B4_9.56": {
+          "acpiano": 0.77,
+          "britepno": 8.25,
+          "epiano1": 42.87,
+          "epiano2": 42.87,
+          "synpiano": 42.87
+        },
+        "B4_12.81": {
+          "acpiano": 0.58,
+          "britepno": 9.59,
+          "epiano1": 45.59,
+          "epiano2": 45.59,
+          "synpiano": 45.59
+        },
+        "C5_14.81": {
+          "acpiano": 1.35,
+          "britepno": 8.2,
+          "epiano1": 44.79,
+          "epiano2": 44.79,
+          "synpiano": 44.79
+        }
+      }
+    },
+    {
+      "source_patch": "acpiano",
+      "mode": "tim_dry",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": -8,
+      "lag_cc": 0.8376,
+      "votes": {
+        "acpiano": 6,
+        "britepno": 0,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "acpiano",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 1.0,
+        "britepno": 2.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 0.31,
+          "britepno": 9.08,
+          "epiano1": 35.98,
+          "epiano2": 35.98,
+          "synpiano": 35.98
+        },
+        "E5_6.31": {
+          "acpiano": 1.6,
+          "britepno": 8.69,
+          "epiano1": 40.75,
+          "epiano2": 40.75,
+          "synpiano": 40.75
+        },
+        "B4_4.81": {
+          "acpiano": 0.33,
+          "britepno": 10.93,
+          "epiano1": 39.7,
+          "epiano2": 39.7,
+          "synpiano": 39.7
+        },
+        "B4_9.56": {
+          "acpiano": 1.59,
+          "britepno": 8.35,
+          "epiano1": 42.46,
+          "epiano2": 42.46,
+          "synpiano": 42.46
+        },
+        "B4_12.81": {
+          "acpiano": 0.62,
+          "britepno": 9.46,
+          "epiano1": 45.51,
+          "epiano2": 45.51,
+          "synpiano": 45.51
+        },
+        "C5_14.81": {
+          "acpiano": 1.0,
+          "britepno": 8.46,
+          "epiano1": 45.09,
+          "epiano2": 45.09,
+          "synpiano": 45.09
+        }
+      }
+    },
+    {
+      "source_patch": "acpiano",
+      "mode": "tim_rev32",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 8,
+      "lag_cc": 0.8388,
+      "votes": {
+        "acpiano": 6,
+        "britepno": 0,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "acpiano",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 1.0,
+        "britepno": 2.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 0.68,
+          "britepno": 9.11,
+          "epiano1": 36.95,
+          "epiano2": 36.95,
+          "synpiano": 36.95
+        },
+        "E5_6.31": {
+          "acpiano": 2.26,
+          "britepno": 10.13,
+          "epiano1": 42.5,
+          "epiano2": 42.5,
+          "synpiano": 42.5
+        },
+        "B4_4.81": {
+          "acpiano": 0.53,
+          "britepno": 10.76,
+          "epiano1": 41.58,
+          "epiano2": 41.58,
+          "synpiano": 41.58
+        },
+        "B4_9.56": {
+          "acpiano": 0.94,
+          "britepno": 9.35,
+          "epiano1": 46.18,
+          "epiano2": 46.18,
+          "synpiano": 46.18
+        },
+        "B4_12.81": {
+          "acpiano": 0.62,
+          "britepno": 9.87,
+          "epiano1": 49.69,
+          "epiano2": 49.69,
+          "synpiano": 49.69
+        },
+        "C5_14.81": {
+          "acpiano": 1.17,
+          "britepno": 8.53,
+          "epiano1": 45.95,
+          "epiano2": 45.95,
+          "synpiano": 45.95
+        }
+      }
+    },
+    {
+      "source_patch": "acpiano",
+      "mode": "tim_rev32",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": -8,
+      "lag_cc": 0.8388,
+      "votes": {
+        "acpiano": 6,
+        "britepno": 0,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "acpiano",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 1.0,
+        "britepno": 2.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 0.72,
+          "britepno": 8.79,
+          "epiano1": 36.69,
+          "epiano2": 36.69,
+          "synpiano": 36.69
+        },
+        "E5_6.31": {
+          "acpiano": 2.5,
+          "britepno": 9.32,
+          "epiano1": 41.56,
+          "epiano2": 41.56,
+          "synpiano": 41.56
+        },
+        "B4_4.81": {
+          "acpiano": 0.8,
+          "britepno": 10.97,
+          "epiano1": 41.8,
+          "epiano2": 41.8,
+          "synpiano": 41.8
+        },
+        "B4_9.56": {
+          "acpiano": 1.72,
+          "britepno": 8.82,
+          "epiano1": 45.82,
+          "epiano2": 45.82,
+          "synpiano": 45.82
+        },
+        "B4_12.81": {
+          "acpiano": 1.22,
+          "britepno": 9.63,
+          "epiano1": 49.33,
+          "epiano2": 49.33,
+          "synpiano": 49.33
+        },
+        "C5_14.81": {
+          "acpiano": 1.63,
+          "britepno": 7.86,
+          "epiano1": 45.53,
+          "epiano2": 45.53,
+          "synpiano": 45.53
+        }
+      }
+    },
+    {
+      "source_patch": "acpiano",
+      "mode": "tim_rev96",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": -8,
+      "lag_cc": 0.8394,
+      "votes": {
+        "acpiano": 6,
+        "britepno": 0,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "acpiano",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 1.0,
+        "britepno": 2.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 0.37,
+          "britepno": 8.22,
+          "epiano1": 37.65,
+          "epiano2": 37.65,
+          "synpiano": 37.65
+        },
+        "E5_6.31": {
+          "acpiano": 2.34,
+          "britepno": 12.54,
+          "epiano1": 44.9,
+          "epiano2": 44.9,
+          "synpiano": 44.9
+        },
+        "B4_4.81": {
+          "acpiano": 0.77,
+          "britepno": 11.59,
+          "epiano1": 44.96,
+          "epiano2": 44.96,
+          "synpiano": 44.96
+        },
+        "B4_9.56": {
+          "acpiano": 0.91,
+          "britepno": 10.47,
+          "epiano1": 50.2,
+          "epiano2": 50.2,
+          "synpiano": 50.2
+        },
+        "B4_12.81": {
+          "acpiano": 0.75,
+          "britepno": 12.06,
+          "epiano1": 53.27,
+          "epiano2": 53.27,
+          "synpiano": 53.27
+        },
+        "C5_14.81": {
+          "acpiano": 1.33,
+          "britepno": 7.8,
+          "epiano1": 46.93,
+          "epiano2": 46.93,
+          "synpiano": 46.93
+        }
+      }
+    },
+    {
+      "source_patch": "acpiano",
+      "mode": "tim_rev96",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": -8,
+      "lag_cc": 0.8394,
+      "votes": {
+        "acpiano": 6,
+        "britepno": 0,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "acpiano",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 1.0,
+        "britepno": 2.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 0.56,
+          "britepno": 8.5,
+          "epiano1": 37.98,
+          "epiano2": 37.98,
+          "synpiano": 37.98
+        },
+        "E5_6.31": {
+          "acpiano": 4.05,
+          "britepno": 12.54,
+          "epiano1": 45.01,
+          "epiano2": 45.01,
+          "synpiano": 45.01
+        },
+        "B4_4.81": {
+          "acpiano": 0.48,
+          "britepno": 10.98,
+          "epiano1": 44.23,
+          "epiano2": 44.23,
+          "synpiano": 44.23
+        },
+        "B4_9.56": {
+          "acpiano": 1.33,
+          "britepno": 9.7,
+          "epiano1": 49.83,
+          "epiano2": 49.83,
+          "synpiano": 49.83
+        },
+        "B4_12.81": {
+          "acpiano": 0.73,
+          "britepno": 12.07,
+          "epiano1": 53.3,
+          "epiano2": 53.3,
+          "synpiano": 53.3
+        },
+        "C5_14.81": {
+          "acpiano": 1.54,
+          "britepno": 7.72,
+          "epiano1": 46.97,
+          "epiano2": 46.97,
+          "synpiano": 46.97
+        }
+      }
+    },
+    {
+      "source_patch": "acpiano",
+      "mode": "wm_dry",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 8,
+      "lag_cc": 0.8373,
+      "votes": {
+        "acpiano": 6,
+        "britepno": 0,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "acpiano",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 1.0,
+        "britepno": 2.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 0.72,
+          "britepno": 9.97,
+          "epiano1": 34.48,
+          "epiano2": 34.48,
+          "synpiano": 34.48
+        },
+        "E5_6.31": {
+          "acpiano": 1.76,
+          "britepno": 12.17,
+          "epiano1": 45.23,
+          "epiano2": 45.23,
+          "synpiano": 45.23
+        },
+        "B4_4.81": {
+          "acpiano": 0.4,
+          "britepno": 11.26,
+          "epiano1": 42.28,
+          "epiano2": 42.28,
+          "synpiano": 42.28
+        },
+        "B4_9.56": {
+          "acpiano": 1.81,
+          "britepno": 10.49,
+          "epiano1": 48.04,
+          "epiano2": 48.04,
+          "synpiano": 48.04
+        },
+        "B4_12.81": {
+          "acpiano": 0.91,
+          "britepno": 9.6,
+          "epiano1": 49.05,
+          "epiano2": 49.05,
+          "synpiano": 49.05
+        },
+        "C5_14.81": {
+          "acpiano": 2.19,
+          "britepno": 8.82,
+          "epiano1": 49.2,
+          "epiano2": 49.2,
+          "synpiano": 49.2
+        }
+      }
+    },
+    {
+      "source_patch": "acpiano",
+      "mode": "wm_dry",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 8,
+      "lag_cc": 0.8373,
+      "votes": {
+        "acpiano": 6,
+        "britepno": 0,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "acpiano",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 1.0,
+        "britepno": 2.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "acpiano",
+          "britepno",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 1.43,
+          "britepno": 9.63,
+          "epiano1": 34.07,
+          "epiano2": 34.07,
+          "synpiano": 34.07
+        },
+        "E5_6.31": {
+          "acpiano": 1.65,
+          "britepno": 11.96,
+          "epiano1": 44.96,
+          "epiano2": 44.96,
+          "synpiano": 44.96
+        },
+        "B4_4.81": {
+          "acpiano": 0.49,
+          "britepno": 11.37,
+          "epiano1": 42.36,
+          "epiano2": 42.36,
+          "synpiano": 42.36
+        },
+        "B4_9.56": {
+          "acpiano": 1.44,
+          "britepno": 10.08,
+          "epiano1": 47.43,
+          "epiano2": 47.43,
+          "synpiano": 47.43
+        },
+        "B4_12.81": {
+          "acpiano": 0.88,
+          "britepno": 9.48,
+          "epiano1": 48.82,
+          "epiano2": 48.82,
+          "synpiano": 48.82
+        },
+        "C5_14.81": {
+          "acpiano": 1.31,
+          "britepno": 9.42,
+          "epiano1": 49.95,
+          "epiano2": 49.95,
+          "synpiano": 49.95
+        }
+      }
+    },
+    {
+      "source_patch": "britepno",
+      "mode": "tim_dry",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 8,
+      "lag_cc": 0.8165,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 6,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "britepno",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 2.0,
+        "britepno": 1.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 10.31,
+          "britepno": 0.97,
+          "epiano1": 33.49,
+          "epiano2": 33.49,
+          "synpiano": 33.49
+        },
+        "E5_6.31": {
+          "acpiano": 14.59,
+          "britepno": 0.83,
+          "epiano1": 28.14,
+          "epiano2": 28.14,
+          "synpiano": 28.14
+        },
+        "B4_4.81": {
+          "acpiano": 12.85,
+          "britepno": 0.56,
+          "epiano1": 32.56,
+          "epiano2": 32.56,
+          "synpiano": 32.56
+        },
+        "B4_9.56": {
+          "acpiano": 13.28,
+          "britepno": 0.69,
+          "epiano1": 33.22,
+          "epiano2": 33.22,
+          "synpiano": 33.22
+        },
+        "B4_12.81": {
+          "acpiano": 17.55,
+          "britepno": 0.77,
+          "epiano1": 30.46,
+          "epiano2": 30.46,
+          "synpiano": 30.46
+        },
+        "C5_14.81": {
+          "acpiano": 13.98,
+          "britepno": 0.66,
+          "epiano1": 35.32,
+          "epiano2": 35.32,
+          "synpiano": 35.32
+        }
+      }
+    },
+    {
+      "source_patch": "britepno",
+      "mode": "tim_dry",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 8,
+      "lag_cc": 0.8165,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 6,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "britepno",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 2.0,
+        "britepno": 1.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 10.41,
+          "britepno": 1.26,
+          "epiano1": 33.11,
+          "epiano2": 33.11,
+          "synpiano": 33.11
+        },
+        "E5_6.31": {
+          "acpiano": 14.42,
+          "britepno": 0.31,
+          "epiano1": 28.28,
+          "epiano2": 28.28,
+          "synpiano": 28.28
+        },
+        "B4_4.81": {
+          "acpiano": 13.05,
+          "britepno": 0.38,
+          "epiano1": 32.67,
+          "epiano2": 32.67,
+          "synpiano": 32.67
+        },
+        "B4_9.56": {
+          "acpiano": 13.34,
+          "britepno": 0.98,
+          "epiano1": 33.03,
+          "epiano2": 33.03,
+          "synpiano": 33.03
+        },
+        "B4_12.81": {
+          "acpiano": 17.34,
+          "britepno": 0.62,
+          "epiano1": 30.77,
+          "epiano2": 30.77,
+          "synpiano": 30.77
+        },
+        "C5_14.81": {
+          "acpiano": 14.58,
+          "britepno": 1.32,
+          "epiano1": 34.94,
+          "epiano2": 34.94,
+          "synpiano": 34.94
+        }
+      }
+    },
+    {
+      "source_patch": "britepno",
+      "mode": "tim_rev32",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": -8,
+      "lag_cc": 0.8197,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 6,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "britepno",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 2.0,
+        "britepno": 1.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 10.27,
+          "britepno": 1.3,
+          "epiano1": 33.63,
+          "epiano2": 33.63,
+          "synpiano": 33.63
+        },
+        "E5_6.31": {
+          "acpiano": 14.26,
+          "britepno": 0.62,
+          "epiano1": 28.36,
+          "epiano2": 28.36,
+          "synpiano": 28.36
+        },
+        "B4_4.81": {
+          "acpiano": 11.84,
+          "britepno": 0.5,
+          "epiano1": 35.03,
+          "epiano2": 35.03,
+          "synpiano": 35.03
+        },
+        "B4_9.56": {
+          "acpiano": 11.35,
+          "britepno": 1.35,
+          "epiano1": 36.36,
+          "epiano2": 36.36,
+          "synpiano": 36.36
+        },
+        "B4_12.81": {
+          "acpiano": 14.68,
+          "britepno": 0.86,
+          "epiano1": 34.16,
+          "epiano2": 34.16,
+          "synpiano": 34.16
+        },
+        "C5_14.81": {
+          "acpiano": 13.5,
+          "britepno": 1.05,
+          "epiano1": 36.73,
+          "epiano2": 36.73,
+          "synpiano": 36.73
+        }
+      }
+    },
+    {
+      "source_patch": "britepno",
+      "mode": "tim_rev32",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 8,
+      "lag_cc": 0.8196,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 6,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "britepno",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 2.0,
+        "britepno": 1.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 9.88,
+          "britepno": 0.38,
+          "epiano1": 34.12,
+          "epiano2": 34.12,
+          "synpiano": 34.12
+        },
+        "E5_6.31": {
+          "acpiano": 13.95,
+          "britepno": 0.78,
+          "epiano1": 28.74,
+          "epiano2": 28.74,
+          "synpiano": 28.74
+        },
+        "B4_4.81": {
+          "acpiano": 11.7,
+          "britepno": 0.5,
+          "epiano1": 34.88,
+          "epiano2": 34.88,
+          "synpiano": 34.88
+        },
+        "B4_9.56": {
+          "acpiano": 11.16,
+          "britepno": 0.68,
+          "epiano1": 36.95,
+          "epiano2": 36.95,
+          "synpiano": 36.95
+        },
+        "B4_12.81": {
+          "acpiano": 14.75,
+          "britepno": 0.85,
+          "epiano1": 33.95,
+          "epiano2": 33.95,
+          "synpiano": 33.95
+        },
+        "C5_14.81": {
+          "acpiano": 13.5,
+          "britepno": 1.14,
+          "epiano1": 36.19,
+          "epiano2": 36.19,
+          "synpiano": 36.19
+        }
+      }
+    },
+    {
+      "source_patch": "britepno",
+      "mode": "tim_rev96",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 8,
+      "lag_cc": 0.8252,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 6,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "britepno",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 2.0,
+        "britepno": 1.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 9.41,
+          "britepno": 0.81,
+          "epiano1": 33.9,
+          "epiano2": 33.9,
+          "synpiano": 33.9
+        },
+        "E5_6.31": {
+          "acpiano": 12.43,
+          "britepno": 0.47,
+          "epiano1": 30.15,
+          "epiano2": 30.15,
+          "synpiano": 30.15
+        },
+        "B4_4.81": {
+          "acpiano": 11.26,
+          "britepno": 0.81,
+          "epiano1": 37.45,
+          "epiano2": 37.45,
+          "synpiano": 37.45
+        },
+        "B4_9.56": {
+          "acpiano": 10.49,
+          "britepno": 1.13,
+          "epiano1": 40.88,
+          "epiano2": 40.88,
+          "synpiano": 40.88
+        },
+        "B4_12.81": {
+          "acpiano": 11.72,
+          "britepno": 0.52,
+          "epiano1": 38.3,
+          "epiano2": 38.3,
+          "synpiano": 38.3
+        },
+        "C5_14.81": {
+          "acpiano": 12.82,
+          "britepno": 0.66,
+          "epiano1": 37.52,
+          "epiano2": 37.52,
+          "synpiano": 37.52
+        }
+      }
+    },
+    {
+      "source_patch": "britepno",
+      "mode": "tim_rev96",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 8,
+      "lag_cc": 0.8251,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 6,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "britepno",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 2.0,
+        "britepno": 1.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 9.02,
+          "britepno": 0.39,
+          "epiano1": 34.25,
+          "epiano2": 34.25,
+          "synpiano": 34.25
+        },
+        "E5_6.31": {
+          "acpiano": 12.7,
+          "britepno": 0.34,
+          "epiano1": 29.89,
+          "epiano2": 29.89,
+          "synpiano": 29.89
+        },
+        "B4_4.81": {
+          "acpiano": 11.45,
+          "britepno": 0.54,
+          "epiano1": 37.77,
+          "epiano2": 37.77,
+          "synpiano": 37.77
+        },
+        "B4_9.56": {
+          "acpiano": 10.69,
+          "britepno": 1.15,
+          "epiano1": 40.83,
+          "epiano2": 40.83,
+          "synpiano": 40.83
+        },
+        "B4_12.81": {
+          "acpiano": 11.85,
+          "britepno": 0.83,
+          "epiano1": 38.12,
+          "epiano2": 38.12,
+          "synpiano": 38.12
+        },
+        "C5_14.81": {
+          "acpiano": 12.48,
+          "britepno": 0.71,
+          "epiano1": 37.75,
+          "epiano2": 37.75,
+          "synpiano": 37.75
+        }
+      }
+    },
+    {
+      "source_patch": "britepno",
+      "mode": "wm_dry",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": -8,
+      "lag_cc": 0.8176,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 6,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "britepno",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 2.0,
+        "britepno": 1.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 9.92,
+          "britepno": 0.98,
+          "epiano1": 33.19,
+          "epiano2": 33.19,
+          "synpiano": 33.19
+        },
+        "E5_6.31": {
+          "acpiano": 10.33,
+          "britepno": 0.81,
+          "epiano1": 33.05,
+          "epiano2": 33.05,
+          "synpiano": 33.05
+        },
+        "B4_4.81": {
+          "acpiano": 11.36,
+          "britepno": 0.51,
+          "epiano1": 34.57,
+          "epiano2": 34.57,
+          "synpiano": 34.57
+        },
+        "B4_9.56": {
+          "acpiano": 9.63,
+          "britepno": 0.63,
+          "epiano1": 38.07,
+          "epiano2": 38.07,
+          "synpiano": 38.07
+        },
+        "B4_12.81": {
+          "acpiano": 12.01,
+          "britepno": 0.57,
+          "epiano1": 37.26,
+          "epiano2": 37.26,
+          "synpiano": 37.26
+        },
+        "C5_14.81": {
+          "acpiano": 8.36,
+          "britepno": 1.04,
+          "epiano1": 42.17,
+          "epiano2": 42.17,
+          "synpiano": 42.17
+        }
+      }
+    },
+    {
+      "source_patch": "britepno",
+      "mode": "wm_dry",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 8,
+      "lag_cc": 0.8175,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 6,
+        "epiano1": 0,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "britepno",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 2.0,
+        "britepno": 1.0,
+        "epiano1": 3.0,
+        "epiano2": 4.0,
+        "synpiano": 5.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "E5_6.31": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_4.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_9.56": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "B4_12.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ],
+        "C5_14.81": [
+          "britepno",
+          "acpiano",
+          "epiano1",
+          "epiano2",
+          "synpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 9.93,
+          "britepno": 1.32,
+          "epiano1": 32.41,
+          "epiano2": 32.41,
+          "synpiano": 32.41
+        },
+        "E5_6.31": {
+          "acpiano": 10.01,
+          "britepno": 0.65,
+          "epiano1": 33.32,
+          "epiano2": 33.32,
+          "synpiano": 33.32
+        },
+        "B4_4.81": {
+          "acpiano": 11.7,
+          "britepno": 0.93,
+          "epiano1": 34.14,
+          "epiano2": 34.14,
+          "synpiano": 34.14
+        },
+        "B4_9.56": {
+          "acpiano": 9.18,
+          "britepno": 1.24,
+          "epiano1": 38.09,
+          "epiano2": 38.09,
+          "synpiano": 38.09
+        },
+        "B4_12.81": {
+          "acpiano": 12.14,
+          "britepno": 0.95,
+          "epiano1": 36.72,
+          "epiano2": 36.72,
+          "synpiano": 36.72
+        },
+        "C5_14.81": {
+          "acpiano": 8.15,
+          "britepno": 1.33,
+          "epiano1": 42.54,
+          "epiano2": 42.54,
+          "synpiano": 42.54
+        }
+      }
+    },
+    {
+      "source_patch": "epiano1",
+      "mode": "tim_dry",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 104,
+      "lag_cc": 0.6123,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "epiano1",
+      "mode": "tim_dry",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 2184,
+      "lag_cc": 0.2328,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 37.05,
+          "britepno": 36.04,
+          "epiano1": 7.87,
+          "epiano2": 7.87,
+          "synpiano": 7.87
+        },
+        "E5_6.31": {
+          "acpiano": 47.61,
+          "britepno": 34.0,
+          "epiano1": 7.77,
+          "epiano2": 7.77,
+          "synpiano": 7.77
+        },
+        "B4_4.81": {
+          "acpiano": 41.92,
+          "britepno": 34.92,
+          "epiano1": 2.83,
+          "epiano2": 2.83,
+          "synpiano": 2.83
+        },
+        "B4_9.56": {
+          "acpiano": 39.94,
+          "britepno": 30.07,
+          "epiano1": 4.63,
+          "epiano2": 4.63,
+          "synpiano": 4.63
+        },
+        "B4_12.81": {
+          "acpiano": 43.88,
+          "britepno": 28.8,
+          "epiano1": 3.22,
+          "epiano2": 3.22,
+          "synpiano": 3.22
+        },
+        "C5_14.81": {
+          "acpiano": 48.26,
+          "britepno": 38.15,
+          "epiano1": 7.48,
+          "epiano2": 7.48,
+          "synpiano": 7.48
+        }
+      }
+    },
+    {
+      "source_patch": "epiano1",
+      "mode": "tim_rev32",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 104,
+      "lag_cc": 0.6123,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "epiano1",
+      "mode": "tim_rev32",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 2184,
+      "lag_cc": 0.2328,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 37.05,
+          "britepno": 36.04,
+          "epiano1": 7.87,
+          "epiano2": 7.87,
+          "synpiano": 7.87
+        },
+        "E5_6.31": {
+          "acpiano": 47.61,
+          "britepno": 34.0,
+          "epiano1": 7.77,
+          "epiano2": 7.77,
+          "synpiano": 7.77
+        },
+        "B4_4.81": {
+          "acpiano": 41.92,
+          "britepno": 34.92,
+          "epiano1": 2.83,
+          "epiano2": 2.83,
+          "synpiano": 2.83
+        },
+        "B4_9.56": {
+          "acpiano": 39.94,
+          "britepno": 30.07,
+          "epiano1": 4.63,
+          "epiano2": 4.63,
+          "synpiano": 4.63
+        },
+        "B4_12.81": {
+          "acpiano": 43.88,
+          "britepno": 28.8,
+          "epiano1": 3.22,
+          "epiano2": 3.22,
+          "synpiano": 3.22
+        },
+        "C5_14.81": {
+          "acpiano": 48.26,
+          "britepno": 38.15,
+          "epiano1": 7.48,
+          "epiano2": 7.48,
+          "synpiano": 7.48
+        }
+      }
+    },
+    {
+      "source_patch": "epiano1",
+      "mode": "tim_rev96",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 104,
+      "lag_cc": 0.6123,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "epiano1",
+      "mode": "tim_rev96",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 2184,
+      "lag_cc": 0.2328,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 37.05,
+          "britepno": 36.04,
+          "epiano1": 7.87,
+          "epiano2": 7.87,
+          "synpiano": 7.87
+        },
+        "E5_6.31": {
+          "acpiano": 47.61,
+          "britepno": 34.0,
+          "epiano1": 7.77,
+          "epiano2": 7.77,
+          "synpiano": 7.77
+        },
+        "B4_4.81": {
+          "acpiano": 41.92,
+          "britepno": 34.92,
+          "epiano1": 2.83,
+          "epiano2": 2.83,
+          "synpiano": 2.83
+        },
+        "B4_9.56": {
+          "acpiano": 39.94,
+          "britepno": 30.07,
+          "epiano1": 4.63,
+          "epiano2": 4.63,
+          "synpiano": 4.63
+        },
+        "B4_12.81": {
+          "acpiano": 43.88,
+          "britepno": 28.8,
+          "epiano1": 3.22,
+          "epiano2": 3.22,
+          "synpiano": 3.22
+        },
+        "C5_14.81": {
+          "acpiano": 48.26,
+          "britepno": 38.15,
+          "epiano1": 7.48,
+          "epiano2": 7.48,
+          "synpiano": 7.48
+        }
+      }
+    },
+    {
+      "source_patch": "epiano1",
+      "mode": "wm_dry",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": -3000,
+      "lag_cc": 0.0,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "epiano1",
+      "mode": "wm_dry",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": -3000,
+      "lag_cc": 0.0,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": true,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "epiano2",
+      "mode": "tim_dry",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 104,
+      "lag_cc": 0.6123,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "epiano2",
+      "mode": "tim_dry",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 2184,
+      "lag_cc": 0.2328,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 37.05,
+          "britepno": 36.04,
+          "epiano1": 7.87,
+          "epiano2": 7.87,
+          "synpiano": 7.87
+        },
+        "E5_6.31": {
+          "acpiano": 47.61,
+          "britepno": 34.0,
+          "epiano1": 7.77,
+          "epiano2": 7.77,
+          "synpiano": 7.77
+        },
+        "B4_4.81": {
+          "acpiano": 41.92,
+          "britepno": 34.92,
+          "epiano1": 2.83,
+          "epiano2": 2.83,
+          "synpiano": 2.83
+        },
+        "B4_9.56": {
+          "acpiano": 39.94,
+          "britepno": 30.07,
+          "epiano1": 4.63,
+          "epiano2": 4.63,
+          "synpiano": 4.63
+        },
+        "B4_12.81": {
+          "acpiano": 43.88,
+          "britepno": 28.8,
+          "epiano1": 3.22,
+          "epiano2": 3.22,
+          "synpiano": 3.22
+        },
+        "C5_14.81": {
+          "acpiano": 48.26,
+          "britepno": 38.15,
+          "epiano1": 7.48,
+          "epiano2": 7.48,
+          "synpiano": 7.48
+        }
+      }
+    },
+    {
+      "source_patch": "epiano2",
+      "mode": "tim_rev32",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 104,
+      "lag_cc": 0.6123,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "epiano2",
+      "mode": "tim_rev32",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 2184,
+      "lag_cc": 0.2328,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 37.05,
+          "britepno": 36.04,
+          "epiano1": 7.87,
+          "epiano2": 7.87,
+          "synpiano": 7.87
+        },
+        "E5_6.31": {
+          "acpiano": 47.61,
+          "britepno": 34.0,
+          "epiano1": 7.77,
+          "epiano2": 7.77,
+          "synpiano": 7.77
+        },
+        "B4_4.81": {
+          "acpiano": 41.92,
+          "britepno": 34.92,
+          "epiano1": 2.83,
+          "epiano2": 2.83,
+          "synpiano": 2.83
+        },
+        "B4_9.56": {
+          "acpiano": 39.94,
+          "britepno": 30.07,
+          "epiano1": 4.63,
+          "epiano2": 4.63,
+          "synpiano": 4.63
+        },
+        "B4_12.81": {
+          "acpiano": 43.88,
+          "britepno": 28.8,
+          "epiano1": 3.22,
+          "epiano2": 3.22,
+          "synpiano": 3.22
+        },
+        "C5_14.81": {
+          "acpiano": 48.26,
+          "britepno": 38.15,
+          "epiano1": 7.48,
+          "epiano2": 7.48,
+          "synpiano": 7.48
+        }
+      }
+    },
+    {
+      "source_patch": "epiano2",
+      "mode": "tim_rev96",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 104,
+      "lag_cc": 0.6123,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "epiano2",
+      "mode": "tim_rev96",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 2184,
+      "lag_cc": 0.2328,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 37.05,
+          "britepno": 36.04,
+          "epiano1": 7.87,
+          "epiano2": 7.87,
+          "synpiano": 7.87
+        },
+        "E5_6.31": {
+          "acpiano": 47.61,
+          "britepno": 34.0,
+          "epiano1": 7.77,
+          "epiano2": 7.77,
+          "synpiano": 7.77
+        },
+        "B4_4.81": {
+          "acpiano": 41.92,
+          "britepno": 34.92,
+          "epiano1": 2.83,
+          "epiano2": 2.83,
+          "synpiano": 2.83
+        },
+        "B4_9.56": {
+          "acpiano": 39.94,
+          "britepno": 30.07,
+          "epiano1": 4.63,
+          "epiano2": 4.63,
+          "synpiano": 4.63
+        },
+        "B4_12.81": {
+          "acpiano": 43.88,
+          "britepno": 28.8,
+          "epiano1": 3.22,
+          "epiano2": 3.22,
+          "synpiano": 3.22
+        },
+        "C5_14.81": {
+          "acpiano": 48.26,
+          "britepno": 38.15,
+          "epiano1": 7.48,
+          "epiano2": 7.48,
+          "synpiano": 7.48
+        }
+      }
+    },
+    {
+      "source_patch": "epiano2",
+      "mode": "wm_dry",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": -3000,
+      "lag_cc": 0.0,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "epiano2",
+      "mode": "wm_dry",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": -3000,
+      "lag_cc": 0.0,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "synpiano",
+      "mode": "tim_dry",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 104,
+      "lag_cc": 0.6123,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "synpiano",
+      "mode": "tim_dry",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 2184,
+      "lag_cc": 0.2328,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 37.05,
+          "britepno": 36.04,
+          "epiano1": 7.87,
+          "epiano2": 7.87,
+          "synpiano": 7.87
+        },
+        "E5_6.31": {
+          "acpiano": 47.61,
+          "britepno": 34.0,
+          "epiano1": 7.77,
+          "epiano2": 7.77,
+          "synpiano": 7.77
+        },
+        "B4_4.81": {
+          "acpiano": 41.92,
+          "britepno": 34.92,
+          "epiano1": 2.83,
+          "epiano2": 2.83,
+          "synpiano": 2.83
+        },
+        "B4_9.56": {
+          "acpiano": 39.94,
+          "britepno": 30.07,
+          "epiano1": 4.63,
+          "epiano2": 4.63,
+          "synpiano": 4.63
+        },
+        "B4_12.81": {
+          "acpiano": 43.88,
+          "britepno": 28.8,
+          "epiano1": 3.22,
+          "epiano2": 3.22,
+          "synpiano": 3.22
+        },
+        "C5_14.81": {
+          "acpiano": 48.26,
+          "britepno": 38.15,
+          "epiano1": 7.48,
+          "epiano2": 7.48,
+          "synpiano": 7.48
+        }
+      }
+    },
+    {
+      "source_patch": "synpiano",
+      "mode": "tim_rev32",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 104,
+      "lag_cc": 0.6123,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "synpiano",
+      "mode": "tim_rev32",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 2184,
+      "lag_cc": 0.2328,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 37.05,
+          "britepno": 36.04,
+          "epiano1": 7.87,
+          "epiano2": 7.87,
+          "synpiano": 7.87
+        },
+        "E5_6.31": {
+          "acpiano": 47.61,
+          "britepno": 34.0,
+          "epiano1": 7.77,
+          "epiano2": 7.77,
+          "synpiano": 7.77
+        },
+        "B4_4.81": {
+          "acpiano": 41.92,
+          "britepno": 34.92,
+          "epiano1": 2.83,
+          "epiano2": 2.83,
+          "synpiano": 2.83
+        },
+        "B4_9.56": {
+          "acpiano": 39.94,
+          "britepno": 30.07,
+          "epiano1": 4.63,
+          "epiano2": 4.63,
+          "synpiano": 4.63
+        },
+        "B4_12.81": {
+          "acpiano": 43.88,
+          "britepno": 28.8,
+          "epiano1": 3.22,
+          "epiano2": 3.22,
+          "synpiano": 3.22
+        },
+        "C5_14.81": {
+          "acpiano": 48.26,
+          "britepno": 38.15,
+          "epiano1": 7.48,
+          "epiano2": 7.48,
+          "synpiano": 7.48
+        }
+      }
+    },
+    {
+      "source_patch": "synpiano",
+      "mode": "tim_rev96",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": 104,
+      "lag_cc": 0.6123,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "synpiano",
+      "mode": "tim_rev96",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": 2184,
+      "lag_cc": 0.2328,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 37.05,
+          "britepno": 36.04,
+          "epiano1": 7.87,
+          "epiano2": 7.87,
+          "synpiano": 7.87
+        },
+        "E5_6.31": {
+          "acpiano": 47.61,
+          "britepno": 34.0,
+          "epiano1": 7.77,
+          "epiano2": 7.77,
+          "synpiano": 7.77
+        },
+        "B4_4.81": {
+          "acpiano": 41.92,
+          "britepno": 34.92,
+          "epiano1": 2.83,
+          "epiano2": 2.83,
+          "synpiano": 2.83
+        },
+        "B4_9.56": {
+          "acpiano": 39.94,
+          "britepno": 30.07,
+          "epiano1": 4.63,
+          "epiano2": 4.63,
+          "synpiano": 4.63
+        },
+        "B4_12.81": {
+          "acpiano": 43.88,
+          "britepno": 28.8,
+          "epiano1": 3.22,
+          "epiano2": 3.22,
+          "synpiano": 3.22
+        },
+        "C5_14.81": {
+          "acpiano": 48.26,
+          "britepno": 38.15,
+          "epiano1": 7.48,
+          "epiano2": 7.48,
+          "synpiano": 7.48
+        }
+      }
+    },
+    {
+      "source_patch": "synpiano",
+      "mode": "wm_dry",
+      "velocity": "v90",
+      "degrade_rate": 48000,
+      "lag_samples": -3000,
+      "lag_cc": 0.0,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    },
+    {
+      "source_patch": "synpiano",
+      "mode": "wm_dry",
+      "velocity": "v90",
+      "degrade_rate": 44100,
+      "lag_samples": -3000,
+      "lag_cc": 0.0,
+      "votes": {
+        "acpiano": 0,
+        "britepno": 0,
+        "epiano1": 6,
+        "epiano2": 0,
+        "synpiano": 0
+      },
+      "top1": "epiano1",
+      "correct": false,
+      "mean_rank_profile": {
+        "acpiano": 5.0,
+        "britepno": 4.0,
+        "epiano1": 1.0,
+        "epiano2": 2.0,
+        "synpiano": 3.0
+      },
+      "per_event_order": {
+        "F4_6.82": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "E5_6.31": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_4.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_9.56": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "B4_12.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ],
+        "C5_14.81": [
+          "epiano1",
+          "epiano2",
+          "synpiano",
+          "britepno",
+          "acpiano"
+        ]
+      },
+      "per_event_profile_db": {
+        "F4_6.82": {
+          "acpiano": 34.68,
+          "britepno": 33.21,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "E5_6.31": {
+          "acpiano": 41.83,
+          "britepno": 28.35,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_4.81": {
+          "acpiano": 39.69,
+          "britepno": 32.76,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_9.56": {
+          "acpiano": 43.3,
+          "britepno": 33.56,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "B4_12.81": {
+          "acpiano": 45.86,
+          "britepno": 31.06,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        },
+        "C5_14.81": {
+          "acpiano": 45.73,
+          "britepno": 35.75,
+          "epiano1": 0.0,
+          "epiano2": 0.0,
+          "synpiano": 0.0
+        }
+      }
+    }
+  ],
+  "confusion_48k_tim_rev32": {
+    "acpiano": {
+      "acpiano": 1,
+      "britepno": 0,
+      "epiano1": 0,
+      "epiano2": 0,
+      "synpiano": 0
+    },
+    "britepno": {
+      "acpiano": 0,
+      "britepno": 1,
+      "epiano1": 0,
+      "epiano2": 0,
+      "synpiano": 0
+    },
+    "epiano1": {
+      "acpiano": 0,
+      "britepno": 0,
+      "epiano1": 1,
+      "epiano2": 0,
+      "synpiano": 0
+    },
+    "epiano2": {
+      "acpiano": 0,
+      "britepno": 0,
+      "epiano1": 1,
+      "epiano2": 0,
+      "synpiano": 0
+    },
+    "synpiano": {
+      "acpiano": 0,
+      "britepno": 0,
+      "epiano1": 1,
+      "epiano2": 0,
+      "synpiano": 0
+    }
+  },
+  "accuracy_48k_all": 0.6,
+  "accuracy_44k_all": 0.6
+}

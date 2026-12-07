@@ -1,0 +1,569 @@
+{
+  "project": "ad-song-research",
+  "report_title": "《广告の小曲》音源取证、音色库鉴定与渲染管线研究报告",
+  "version": "v1.0",
+  "date": "2026-12-06",
+  "researcher": "BillWGong (lost media Chinese wiki user billwgong)",
+  "repository_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 136,
+      "sha256": "78267349ff16d5177a7885df33dc174a4cb65abbb6dbb4612b433f5a64dcd6de"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1448,
+      "sha256": "9254c3dac94468908db10ec0aec7d53f6ceddfa319a776823dc209cdc563f157"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3828,
+      "sha256": "16e236daeff0f49ef27336010bd35cda9dafd7b6755f15eedb55b693d4eb2168"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 62698,
+      "sha256": "050e4faa76db3c054e56b27900463971acbdf54a4b21e984005062f7b4897610"
+    },
+    {
+      "path": "experiments/A/README.md",
+      "bytes": 3494,
+      "sha256": "40d567517b14e3028e206c37f1ee61ab4055b79d2b0dfc32008389b2fac4fa65"
+    },
+    {
+      "path": "experiments/B/cfg/acpiano.cfg",
+      "bytes": 213,
+      "sha256": "ea9c7722f33619cba44b7ac3f5c8a09c5df5de793f685db2e0228d37e88fbdc9"
+    },
+    {
+      "path": "experiments/B/cfg/britepno.cfg",
+      "bytes": 214,
+      "sha256": "61f8271bd71456c8d299ffbbcf0fe575162e210fe1a3e542479ba16c57322003"
+    },
+    {
+      "path": "experiments/B/cfg/epiano1.cfg",
+      "bytes": 213,
+      "sha256": "a48775a367890ab18f77c8df0bc4765edbe85c62047277eea40b486aac0d113c"
+    },
+    {
+      "path": "experiments/B/cfg/epiano2.cfg",
+      "bytes": 213,
+      "sha256": "48e7ce6ff47776043466acad7d31809081610764f70170ea6b9ddf82ded43067"
+    },
+    {
+      "path": "experiments/B/cfg/synpiano.cfg",
+      "bytes": 214,
+      "sha256": "bfef4978ce53b7d0317ce9f3789710f892e94767d86797800cecbbe8269dd778"
+    },
+    {
+      "path": "experiments/B/experiment_B_report.md",
+      "bytes": 34319,
+      "sha256": "6c23d82f857f57eb910e20a2324540523f3498282d20273e8311ed828e3a8ed2"
+    },
+    {
+      "path": "experiments/C/experiment_C_report.md",
+      "bytes": 52214,
+      "sha256": "4e7e38e0d2c9ae4de74a310fec030fc8e8521c2e18000e02e604dabd73bef41f"
+    },
+    {
+      "path": "experiments/ERRATA.md",
+      "bytes": 5715,
+      "sha256": "865e74baebbda9c388a12f8ec7771f74c75e3e98097c23022aed4bc5319be0b6"
+    },
+    {
+      "path": "experiments/MIDI/README.md",
+      "bytes": 746,
+      "sha256": "b08aa5eba0aad1c450f4e7f43e1369da17d70f23da7409962dfdc070c310d646"
+    },
+    {
+      "path": "experiments/MIDI/expB/full_indep_v90.mid",
+      "bytes": 1154,
+      "sha256": "cc35b88495a567501a1c4f49a88e69391b2a9ad28842ef86c41e895f42bce856"
+    },
+    {
+      "path": "experiments/MIDI/expB/full_indep_vmap.mid",
+      "bytes": 1154,
+      "sha256": "e97308367e43314e307fb925213188f26cfb448f237be01b3f254f5a049d1085"
+    },
+    {
+      "path": "experiments/MIDI/expB/full_v90.mid",
+      "bytes": 1191,
+      "sha256": "07eb189b268e725baa94112f166e0d2e2a8ca92c2b3387bcea41e5b362275505"
+    },
+    {
+      "path": "experiments/MIDI/expB/full_v90_pedal.mid",
+      "bytes": 1200,
+      "sha256": "e936085fb20bef584158552a47c2ade5b4cd92f8ee1c42600b9ac91ad017fd1c"
+    },
+    {
+      "path": "experiments/MIDI/expB/full_vmap.mid",
+      "bytes": 1191,
+      "sha256": "1a203e511709b2ed2b89f5f6beb62dce3639f9f8c16e1fd153b79755948bacfd"
+    },
+    {
+      "path": "experiments/MIDI/expB/long_notes.mid",
+      "bytes": 83,
+      "sha256": "8d68725cd294d6a6559f64cd8cf7bcdccbdd60884f17896b8eccdbba8370d1de"
+    },
+    {
+      "path": "experiments/MIDI/expB/single_v105.mid",
+      "bytes": 73,
+      "sha256": "a7d5097b29c7c2779b450c5f28caf51f875a2eeaefc5f992ddb84d3f693a3779"
+    },
+    {
+      "path": "experiments/MIDI/expB/single_v60.mid",
+      "bytes": 73,
+      "sha256": "e62fa7f87a4a9e3eab7e7a6488cd300217007c4e77e7170826474580daf1e0d7"
+    },
+    {
+      "path": "experiments/MIDI/expB/single_v75.mid",
+      "bytes": 73,
+      "sha256": "0419950ddf5529c8f026ed2f1f8d39648def0876ec37b9ba74c50afdbabd68e4"
+    },
+    {
+      "path": "experiments/MIDI/expB/single_v90.mid",
+      "bytes": 73,
+      "sha256": "97d354c377e15d4d657651e0587ff585561f4cbcab3894ed388bbed9dc1f4634"
+    },
+    {
+      "path": "experiments/MIDI/expC/full_indep_v90_cc91.mid",
+      "bytes": 1158,
+      "sha256": "3f9186573dc604d7589edb94d656b6171391ed3c5ad1a5cd13effa6bda0516bd"
+    },
+    {
+      "path": "experiments/MIDI/expC/full_indep_v90_cc91_93.mid",
+      "bytes": 1161,
+      "sha256": "1c51dd4a4af5d743b0f2fd05e80fc52dc7245f5d28bf0d89fc1e731c22194498"
+    },
+    {
+      "path": "experiments/MIDI/expC/full_indep_v90_cc93.mid",
+      "bytes": 1158,
+      "sha256": "01844925fec8b96e931ffd489fecda4556a1ff11cc694cea6f58575b691b0356"
+    },
+    {
+      "path": "experiments/MIDI/expC/full_indep_vmap_cc91.mid",
+      "bytes": 1158,
+      "sha256": "835b4385c6854b894a9a5a67045f2eade78676cc9a3ac95ecd82fd2a959fbe7f"
+    },
+    {
+      "path": "experiments/MIDI/expC/full_indep_vmap_cc91_93.mid",
+      "bytes": 1161,
+      "sha256": "da94b34b69b48220d8c6bd8b2f470be48252861cb8ff7e9bd6c5d7426058728d"
+    },
+    {
+      "path": "experiments/MIDI/expC/full_indep_vmap_cc93.mid",
+      "bytes": 1158,
+      "sha256": "f7516e49397a942665bc1d56e48728859fd67b97d81c90c892b5522ae5330942"
+    },
+    {
+      "path": "experiments/MIDI/expC/full_v90_cc91.mid",
+      "bytes": 1195,
+      "sha256": "e7e39f24750e03348dab22e98f4e947e425f5a084ac73d710afcc354c2e69927"
+    },
+    {
+      "path": "experiments/MIDI/expC/full_v90_cc91_93.mid",
+      "bytes": 1198,
+      "sha256": "4efb136aab50b478b88a794b6ceda2d232d0618986f8636c6df0ee7fff291497"
+    },
+    {
+      "path": "experiments/MIDI/expC/full_v90_cc93.mid",
+      "bytes": 1195,
+      "sha256": "ab7f127af22c8d866dddc952761352785e99e124b686412b5ea605be5e073edb"
+    },
+    {
+      "path": "experiments/MIDI/expC/full_vmap_cc91.mid",
+      "bytes": 1195,
+      "sha256": "3e42d1fd48b2efc4d3d45388be102f6eea3b1cb0f112ef7ff37ff0316f5565cc"
+    },
+    {
+      "path": "experiments/MIDI/expC/full_vmap_cc91_93.mid",
+      "bytes": 1198,
+      "sha256": "e0439504b615d4ee92e4739999ea0ffb9742a59ace213be64e15655ffb17d6e9"
+    },
+    {
+      "path": "experiments/MIDI/expC/full_vmap_cc93.mid",
+      "bytes": 1195,
+      "sha256": "a8d56175dd75066882bc36249aed3f4b7e5cc10bad6e02c498c6eddc24bac760"
+    },
+    {
+      "path": "experiments/MIDI/expC/hold_note.mid",
+      "bytes": 42,
+      "sha256": "e6f4eeb9ce31ce2ae83cccbd607742bc27be78dbd9fb858b84a719e030f2d761"
+    },
+    {
+      "path": "experiments/README.md",
+      "bytes": 798,
+      "sha256": "914a51c5a2d96c68ca6c07c9627b5f2b48e8bb6f7e3a41ce3181c06c58703c22"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 33,
+      "sha256": "fb41029308b38c7b5de056f20d96811699eac06666f8033d3744929979ded59d"
+    },
+    {
+      "path": "results/checksums.json",
+      "bytes": 5892,
+      "sha256": "dea2ff451606504d3498bb0b6a5139c60ebbc247bf8409c4bf98e1583ef53140"
+    },
+    {
+      "path": "results/clean_http_response.json",
+      "bytes": 565,
+      "sha256": "11f75e8b3ced532ae5654ea4d6324fa3c36258f631afae6e55c076223fe3eccc"
+    },
+    {
+      "path": "results/expB/controls.json",
+      "bytes": 98384,
+      "sha256": "8f6cbafccb2a7affc82e5b8f8ad0c858244b9a6ab3bea308cee3fa31203d569c"
+    },
+    {
+      "path": "results/expB/engine_compare.json",
+      "bytes": 11722,
+      "sha256": "ffc109af6d71e41b7ece44b003c91f6cae532cd7886ffd754fce0ad9c6529382"
+    },
+    {
+      "path": "results/expB/event_analysis.json",
+      "bytes": 41691,
+      "sha256": "dc8cb106568903312821f367059986ea00431ddc93f5e26a8badd0b75525f482"
+    },
+    {
+      "path": "results/expB/event_analysis_indep.json",
+      "bytes": 7659,
+      "sha256": "2f9923b1f47c293d07e399e72d9f976130e14cd63a6e85fe50a81e2556cfb9c5"
+    },
+    {
+      "path": "results/expB/global_compare.json",
+      "bytes": 52985,
+      "sha256": "1cf23660fca9abfc44786ab555e7b43e10c8cec4339b5f9273af7315a29797ac"
+    },
+    {
+      "path": "results/expB/independent_midi_meta.json",
+      "bytes": 200,
+      "sha256": "2b77b25b4c0b2cb6846fb8c984730a4725b8860b90d9f84cf8b0e90e777c8b9a"
+    },
+    {
+      "path": "results/expB/independent_notes_nnls.json",
+      "bytes": 26154,
+      "sha256": "283008714578373ec8a935f757417ed730a894a660d7bcfd57449f61436ea0b5"
+    },
+    {
+      "path": "results/expB/independent_notes_salience.json",
+      "bytes": 14509,
+      "sha256": "5b933d73c526b14ce202ecd83b9fa58cacf403735a8d5f84246a0e80cf28f045"
+    },
+    {
+      "path": "results/expB/independent_transcription_meta.json",
+      "bytes": 196,
+      "sha256": "dd309d8ae0330d4e802315e85637d4ece3a912cfb366539eb796040596474a31"
+    },
+    {
+      "path": "results/expB/patch_inventory.json",
+      "bytes": 19458,
+      "sha256": "938fba2bcc847a38b3f4ae7e7ecbb9b4c946b6e5ecfb617c290373391adbfd34"
+    },
+    {
+      "path": "results/expB/render_matrix.json",
+      "bytes": 45892,
+      "sha256": "f4a3334385848e08f761fb0f10d9d6c221a6df7ae9bbf0e196050cc51ee535d9"
+    },
+    {
+      "path": "results/expB/render_matrix_indep.json",
+      "bytes": 11382,
+      "sha256": "b5af2a4d0361a5c3e73cbfc644d4bd2318596803952d383d81bda563aa7a323b"
+    },
+    {
+      "path": "results/expC/attack_lag.json",
+      "bytes": 6842,
+      "sha256": "c11925f2d27af281bb650068350874f305889d87906a82ae5415bda1db150f3c"
+    },
+    {
+      "path": "results/expC/final_metrics.json",
+      "bytes": 32250,
+      "sha256": "3d0eca3d9e5728d724544f5ecb8d6c19d026e3f3540d7293ddbb302dc33a9062"
+    },
+    {
+      "path": "results/expC/fs_render_matrix.json",
+      "bytes": 2646,
+      "sha256": "2badb68fafc20eae2024c0ab395784e7d34d00845f8dbbe8bb17de341a03faa2"
+    },
+    {
+      "path": "results/expC/mp3_coh.json",
+      "bytes": 1983,
+      "sha256": "e36e973547f877b87d19ad84e1e5121a089015a9eba3968d20f88e0898f66e6b"
+    },
+    {
+      "path": "results/expC/revscan.json",
+      "bytes": 5910,
+      "sha256": "558d0c56d2e4fc5a45f62391ff4b7aa547785122748ce793eb4a89fe4e5423d4"
+    },
+    {
+      "path": "results/expC/sample_homology.json",
+      "bytes": 23180,
+      "sha256": "2c7bd687b60df8929d4d85c72d30e0acebe4dfc8790ad5cd697cda73efcf712c"
+    },
+    {
+      "path": "results/expC/sf2_structure.json",
+      "bytes": 664843,
+      "sha256": "5a4df0bc1debe04d4c9137322631dfa985b3f2bb2fb743edf3b0da958fd0da94"
+    },
+    {
+      "path": "results/expC/stereo_predictability.json",
+      "bytes": 2132,
+      "sha256": "0fa76a0de36248a090b925da9ddc4c66731a98d91018e7d651637f2006fefa24"
+    },
+    {
+      "path": "results/expC/tail_ratio.json",
+      "bytes": 6105,
+      "sha256": "5df241396b384ab1bde86375ca2062857544b9c5337603e1b1b9d48956e2fb8d"
+    },
+    {
+      "path": "results/expC/tail_slopes.json",
+      "bytes": 1692,
+      "sha256": "13527764f09487798e9b0a3fdfdf3a8ca11ecf344ff05593b5388bea1dbfc479"
+    },
+    {
+      "path": "results/expC/tim_reverb_scan.json",
+      "bytes": 6775,
+      "sha256": "7d09731e040f978fb8280d2981b2727eaa343592d5406906d42a7915804aa294"
+    },
+    {
+      "path": "results/expC/tim_sf2_compare.json",
+      "bytes": 1811,
+      "sha256": "c6f2ae7826f971c23bd22a34cfd252e9f8986094045b60fef46e90063dd89255"
+    },
+    {
+      "path": "results/expC/tim_sf2_hold.json",
+      "bytes": 2127,
+      "sha256": "7cf8cf4aacf827b004789e0e9428ed0a991af1a9dd5132f02062178ae4a88c3b"
+    },
+    {
+      "path": "results/expC/unified_compare.json",
+      "bytes": 31252,
+      "sha256": "3ac346f6fbccf7a91f2d2c1fc48a08cf94f1d644513ac9b95a94b12aeecc659f"
+    },
+    {
+      "path": "results/first_chord_two_note_fit.json",
+      "bytes": 1174,
+      "sha256": "647a671bcca4aded8ca214325add13b4aff726825a71b894ad6026d572798808"
+    },
+    {
+      "path": "results/first_chord_waveform_test.json",
+      "bytes": 2240,
+      "sha256": "5d7c8fc09284d8bb905586a5211a7a20ef0ebca8e16f9d24eb3726c4c9764a55"
+    },
+    {
+      "path": "results/inferred_notes.json",
+      "bytes": 27597,
+      "sha256": "708aa4a348e3b06f177c73769a89f93d287f3b4853d2d91143cbe18190ac36ae"
+    },
+    {
+      "path": "results/lakh_mirror_download.json",
+      "bytes": 1022,
+      "sha256": "e2984ca2793efc08fa3c7902690e8e8a72230e9e2e82ea04f9d53a156aed5d04"
+    },
+    {
+      "path": "results/lakh_ngram_top.json",
+      "bytes": 23512,
+      "sha256": "b70d313d3510256c8c2c1a3c6fe223e76de8cb81aaef519806d5a51f0cac11ef"
+    },
+    {
+      "path": "results/lakh_official_inventory.json",
+      "bytes": 1286,
+      "sha256": "087442df1136d264fff231090b53de69977d70daa552add7eb740c03af442da4"
+    },
+    {
+      "path": "results/lakh_rhythm_verification.json",
+      "bytes": 12123,
+      "sha256": "48e66022a06cf919cb618a21af4a0c1bb6da91dcf5482c5877dfe628c0bc3374"
+    },
+    {
+      "path": "results/lakh_search_summary.json",
+      "bytes": 124,
+      "sha256": "9befbcfc92ae6a27d62bd2665b89cd4486e602bd9b79c729637bfefae6fd5917"
+    },
+    {
+      "path": "results/melody_search_query.json",
+      "bytes": 786,
+      "sha256": "98ea7766dc19d1d7fadd4b170b917a7adcbcea68b439405f5d7581b64aa89cee"
+    },
+    {
+      "path": "results/pat_fit_summary.json",
+      "bytes": 271,
+      "sha256": "e154b5c337a0bdac4dd8a7bc94d8759d8ed2cec9175b990b40acb5c7a58f2cdd"
+    },
+    {
+      "path": "results/strong_inferred_notes.json",
+      "bytes": 10584,
+      "sha256": "fe521c893e32f6b1725eacbc82aa454e2d3ae4ccf4a9857fd1feb83214508caf"
+    },
+    {
+      "path": "scripts/README.md",
+      "bytes": 5976,
+      "sha256": "22c9ff9723a1fbf85650e1a6ba38b04a28e3b60438713120db0b5d09a91844aa"
+    },
+    {
+      "path": "scripts/expB/analyze_events.py",
+      "bytes": 10893,
+      "sha256": "26b88e7b88ae76d202a6933d9558457b26cef511a2fd867549b3be4748308947"
+    },
+    {
+      "path": "scripts/expB/build_midi.py",
+      "bytes": 3075,
+      "sha256": "9a237c9a7ac37e8fbc9ea3202f058c6a9f38b681bf7e2c82a212b329a3a69f6f"
+    },
+    {
+      "path": "scripts/expB/controls.py",
+      "bytes": 6527,
+      "sha256": "dcfe289f8ddf7345cc751e01f2fbc99ff980e8a426c5240dc58c5749a1d16135"
+    },
+    {
+      "path": "scripts/expB/engine_compare.py",
+      "bytes": 4150,
+      "sha256": "0eaeb9e1eea118b16487c6fd94ed9b6ce0e5da069fcf9125640206e452f25c98"
+    },
+    {
+      "path": "scripts/expB/global_compare.py",
+      "bytes": 2883,
+      "sha256": "bc24541816feea61d9391832c9c72e2e2ac5c6efc0b010f369ad53cf10355555"
+    },
+    {
+      "path": "scripts/expB/independent_robustness.py",
+      "bytes": 5815,
+      "sha256": "a2854b754859658c20c1aea23460299fea1fe4a038d16a0b62d60070b1958169"
+    },
+    {
+      "path": "scripts/expB/patch_inventory.py",
+      "bytes": 3625,
+      "sha256": "628af696c45e51367e148bd8146a20d17201d20cfbd4285d4d8f6e19669b4613"
+    },
+    {
+      "path": "scripts/expB/render_matrix.py",
+      "bytes": 2872,
+      "sha256": "aee040c9e66b597e6a0f5c2ab891491a2d9c10119b845079ee2189d5dd2d87b5"
+    },
+    {
+      "path": "scripts/expB/transcribe_independent.py",
+      "bytes": 6285,
+      "sha256": "4031587c7a8a3a0059442ba6138e134412323590a84fd48481b04f57e6b6a3fe"
+    },
+    {
+      "path": "scripts/expC/attack_lag.py",
+      "bytes": 3580,
+      "sha256": "7caaeab55ea125ad0b494cd6abb7e222e9962b8254a156d7af17943b5ad2811d"
+    },
+    {
+      "path": "scripts/expC/compare_sf2_pat.py",
+      "bytes": 6733,
+      "sha256": "87e1e45b73df3201682da6c8619cb0f419ffe43d32784ecc0258f6a222c198f3"
+    },
+    {
+      "path": "scripts/expC/final_metrics.py",
+      "bytes": 9570,
+      "sha256": "b891c7b64afa272d595eee3eb26cc29c2a3b65df279b84280d8022fcd65eeada"
+    },
+    {
+      "path": "scripts/expC/mp3_coh.py",
+      "bytes": 2388,
+      "sha256": "d38c13bd37c2c75f9fba98035a1096e8507ee48113870ade738444fbddac8448"
+    },
+    {
+      "path": "scripts/expC/parse_sf2.py",
+      "bytes": 7942,
+      "sha256": "b8ee4e5f0dd8d8d30eadc9c28087d1ea1ff23dd773fcea7aff2aa2a376db33d5"
+    },
+    {
+      "path": "scripts/expC/render_fs_matrix.py",
+      "bytes": 2753,
+      "sha256": "71dddef4c64ac751f3eee792882af74d653fb1dd4c2cf7ea43fe5df53ae80f3f"
+    },
+    {
+      "path": "scripts/expC/render_rev_scan.py",
+      "bytes": 4373,
+      "sha256": "53c9bcd0b74e2b7c06e94402ab5cb789f14d3eee0b298291837b219fa0627d32"
+    },
+    {
+      "path": "scripts/expC/render_timidity_sf2.py",
+      "bytes": 3097,
+      "sha256": "f9847b64a8fb2f5435d661abf727b135fe7bf19646220633909c7db8ca1349b3"
+    },
+    {
+      "path": "scripts/expC/stereo_predictability.py",
+      "bytes": 3467,
+      "sha256": "8e9707f2a6219f4c871232f13110b331e4a15e7d3a96c46a7b5dccf99f662f17"
+    },
+    {
+      "path": "scripts/expC/tim_reverb_scan.py",
+      "bytes": 4195,
+      "sha256": "74e67b0b6a460eadeb63b282aec9760b14e92432e9cb75b93cbee2405197266b"
+    },
+    {
+      "path": "scripts/expC/tim_sf2_hold.py",
+      "bytes": 4229,
+      "sha256": "7f9fd7786ef1221aa63776e82200c8fb1a5d7130d28c9c08d8eafec9a839bd53"
+    },
+    {
+      "path": "scripts/expC/unified_compare.py",
+      "bytes": 4304,
+      "sha256": "79fd3e9de6ee220e7890e6ba319d1f9f5476bd30348b2a3f3b08c6162382b494"
+    },
+    {
+      "path": "scripts/make_manifest.py",
+      "bytes": 4566,
+      "sha256": "f33b89979c7b0624c96c99f1819ce40aa8c82de0add589269b01556d8ae05802"
+    },
+    {
+      "path": "sources.md",
+      "bytes": 6606,
+      "sha256": "16c7b04186adfcb74a6ab44e41753f19b41838053f36292122bc73c636de1bb2"
+    }
+  ],
+  "repository_file_count": 102,
+  "external_sources_not_redistributed": {
+    "target_audio": {
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/audio_material.mp3",
+      "bytes": 289965,
+      "md5": "c6289c44f81267ac6a5b0b99053c61ed",
+      "sha256": "44c139d9ccd6096ce729ebee8109d57d40c00aef5beea6fe62796ad12008177e",
+      "license": "platform asset; redistribution permission not established"
+    },
+    "eawpats_sf2": {
+      "repository": "https://github.com/jami223/eawpats",
+      "commit": "57ce08a2a0d6e308b3be57c2ebcdbe1c3fb45db8",
+      "bytes": 34300668,
+      "sha256": "dc11abae7f39240c7b25f67549e9c2fc424f6106ed0358cf80a9d4c628d9b3b3",
+      "md5": "3d0c3171dbeea09d7362b4e59b5dfcc8",
+      "license": "no LICENSE in repository; not redistributed"
+    },
+    "eawpats_zip": {
+      "bytes": 32032699,
+      "sha256": "19087fa4a40e25ec39a09cffcc9f775fc22d88bc971a7a9831e075cdae2ee1e3",
+      "license": "fameware / non-commercial / credit required (copyrigh.txt)"
+    },
+    "netease_reupload": {
+      "bytes": 761028,
+      "sha256": "785ce8caf5111b543574c301d091ba5f79ea9b5faa2475fd9920a75a2501aeb2",
+      "md5": "f330deeb70dcef0af1095746ea4bfb64",
+      "note": "44.1 kHz 320 kbps re-upload; NOT the original 48 kHz file",
+      "license": "user re-upload; not redistributed"
+    }
+  },
+  "environment": {
+    "python": "3.9.6",
+    "platform": "macOS-27.2-arm64-arm-64bit",
+    "tools": {
+      "fluidsynth": "FluidSynth runtime version 2.6.3",
+      "timidity": "TiMidity++ version 2.15.0",
+      "wildmidi": "WildMidi 0.5.1 Open Source Midi Sequencer",
+      "ffmpeg": "ffmpeg version 9.0.2 Copyright (c) 2000-2026 the FFmpeg developers"
+    }
+  },
+  "licenses": {
+    "report_and_docs": "CC BY 4.0",
+    "scripts": "MIT",
+    "third_party": "not redistributed; see sources.md"
+  },
+  "notes": [
+    "data_external/ is deliberately excluded from hashing and from the public repository.",
+    "Rendered WAV files are not redistributed; re-render with scripts/expB/render_matrix.py and scripts/expC/render_*.py.",
+    "CDN Last-Modified 2022-08-08 is an object timestamp, not a creation or first-upload date."
+  ]
+}

@@ -1,0 +1,420 @@
+{
+  "rows": [
+    {
+      "patch": "acpiano",
+      "mode": "tim_dry",
+      "velocity": "v90",
+      "profile_mean": 4.707408466118737,
+      "attack_mean": 0.5787593389359672,
+      "decay_mean": 0.5935044592562759,
+      "phase_mean": 0.06079453070117813
+    },
+    {
+      "patch": "acpiano",
+      "mode": "tim_dry",
+      "velocity": "vmap",
+      "profile_mean": 4.884078536323714,
+      "attack_mean": 0.6002188341711253,
+      "decay_mean": 0.5544143621306952,
+      "phase_mean": -0.02880340242697602
+    },
+    {
+      "patch": "acpiano",
+      "mode": "tim_rev32",
+      "velocity": "v90",
+      "profile_mean": 4.57650338719131,
+      "attack_mean": 0.5609646519925005,
+      "decay_mean": 0.6045714612065226,
+      "phase_mean": -0.0892390503891219
+    },
+    {
+      "patch": "acpiano",
+      "mode": "tim_rev32",
+      "velocity": "vmap",
+      "profile_mean": 6.532488633468266,
+      "attack_mean": 0.5535797650260708,
+      "decay_mean": 0.584785898544237,
+      "phase_mean": -0.039547900762429804
+    },
+    {
+      "patch": "acpiano",
+      "mode": "tim_rev96",
+      "velocity": "v90",
+      "profile_mean": 6.079102208898543,
+      "attack_mean": 0.4223161209856368,
+      "decay_mean": 0.5999313738239099,
+      "phase_mean": 0.0253169814432678
+    },
+    {
+      "patch": "acpiano",
+      "mode": "tim_rev96",
+      "velocity": "vmap",
+      "profile_mean": 8.441666386367956,
+      "attack_mean": 0.3647898160278907,
+      "decay_mean": 0.5947311081365604,
+      "phase_mean": 0.016124084999121897
+    },
+    {
+      "patch": "acpiano",
+      "mode": "tim_lin",
+      "velocity": "v90",
+      "profile_mean": 4.632925786432266,
+      "attack_mean": 0.5612672154676005,
+      "decay_mean": 0.6082365695692445,
+      "phase_mean": -0.08921021275067594
+    },
+    {
+      "patch": "acpiano",
+      "mode": "tim_lin",
+      "velocity": "vmap",
+      "profile_mean": 6.672147942329963,
+      "attack_mean": 0.5537692931452597,
+      "decay_mean": 0.5896459769809753,
+      "phase_mean": -0.039597983927934434
+    },
+    {
+      "patch": "acpiano",
+      "mode": "wm_dry",
+      "velocity": "v90",
+      "profile_mean": 5.075750870687042,
+      "attack_mean": 0.04434787615139366,
+      "decay_mean": 0.765738887386234,
+      "phase_mean": -0.0719888725646958
+    },
+    {
+      "patch": "acpiano",
+      "mode": "wm_dry",
+      "velocity": "vmap",
+      "profile_mean": 6.165332869027478,
+      "attack_mean": 0.02789107393424216,
+      "decay_mean": 0.8317418835906104,
+      "phase_mean": -0.06945581722975193
+    },
+    {
+      "patch": "acpiano",
+      "mode": "wm_rev",
+      "velocity": "v90",
+      "profile_mean": 4.9606388922648526,
+      "attack_mean": 0.04538207427002477,
+      "decay_mean": 0.754587369404217,
+      "phase_mean": -0.05201419586800909
+    },
+    {
+      "patch": "acpiano",
+      "mode": "wm_rev",
+      "velocity": "vmap",
+      "profile_mean": 5.501188681299616,
+      "attack_mean": 0.03591902390477442,
+      "decay_mean": 0.8213076074919207,
+      "phase_mean": -0.0867447795071201
+    },
+    {
+      "patch": "britepno",
+      "mode": "tim_dry",
+      "velocity": "v90",
+      "profile_mean": 14.819444290178152,
+      "attack_mean": 0.3857067124117182,
+      "decay_mean": 0.6609628760836014,
+      "phase_mean": 0.08432742172223429
+    },
+    {
+      "patch": "britepno",
+      "mode": "tim_dry",
+      "velocity": "vmap",
+      "profile_mean": 12.949206630216148,
+      "attack_mean": 0.5080281750048062,
+      "decay_mean": 0.6290619144983135,
+      "phase_mean": 0.07533856724391717
+    },
+    {
+      "patch": "britepno",
+      "mode": "tim_rev32",
+      "velocity": "v90",
+      "profile_mean": 13.75629449079988,
+      "attack_mean": 0.3945982659466494,
+      "decay_mean": 0.6737627418152391,
+      "phase_mean": 0.03250209173896835
+    },
+    {
+      "patch": "britepno",
+      "mode": "tim_rev32",
+      "velocity": "vmap",
+      "profile_mean": 12.183003301731858,
+      "attack_mean": 0.5226097530185946,
+      "decay_mean": 0.6489983623417536,
+      "phase_mean": 0.15538294135205447
+    },
+    {
+      "patch": "britepno",
+      "mode": "tim_rev96",
+      "velocity": "v90",
+      "profile_mean": 12.50492850059346,
+      "attack_mean": 0.28569695324200955,
+      "decay_mean": 0.740493082543077,
+      "phase_mean": -0.03709882029368699
+    },
+    {
+      "patch": "britepno",
+      "mode": "tim_rev96",
+      "velocity": "vmap",
+      "profile_mean": 11.553875830194173,
+      "attack_mean": 0.3281178036229692,
+      "decay_mean": 0.7330742466147758,
+      "phase_mean": -0.07933898201411975
+    },
+    {
+      "patch": "britepno",
+      "mode": "wm_dry",
+      "velocity": "v90",
+      "profile_mean": 10.823551458761123,
+      "attack_mean": 0.23697417253261535,
+      "decay_mean": 0.7306547000183791,
+      "phase_mean": 0.10710991979605322
+    },
+    {
+      "patch": "britepno",
+      "mode": "wm_dry",
+      "velocity": "vmap",
+      "profile_mean": 9.961397436903129,
+      "attack_mean": 0.23327799550127315,
+      "decay_mean": 0.7371476975864831,
+      "phase_mean": 0.13402032283734058
+    },
+    {
+      "patch": "britepno",
+      "mode": "wm_rev",
+      "velocity": "v90",
+      "profile_mean": 11.26159665697575,
+      "attack_mean": 0.23451555548371084,
+      "decay_mean": 0.7228605660410605,
+      "phase_mean": 0.23176725204579182
+    },
+    {
+      "patch": "britepno",
+      "mode": "wm_rev",
+      "velocity": "vmap",
+      "profile_mean": 10.362920886835703,
+      "attack_mean": 0.22808352025370193,
+      "decay_mean": 0.7245261963550914,
+      "phase_mean": 0.18045596569312017
+    }
+  ],
+  "inter_engine": [
+    {
+      "patch": "acpiano",
+      "velocity": "v90",
+      "event": "F4_6.82",
+      "profile_rmse": 3.5615197382125245,
+      "attack_corr": -0.07575038663041361,
+      "decay_rmse": 0.9088684255332705,
+      "phase_coh": -0.1903396164310429
+    },
+    {
+      "patch": "acpiano",
+      "velocity": "v90",
+      "event": "E5_6.31",
+      "profile_rmse": 4.887308623727194,
+      "attack_corr": 0.20596525007642635,
+      "decay_rmse": 0.922837359281096,
+      "phase_coh": 0.27659289258673153
+    },
+    {
+      "patch": "acpiano",
+      "velocity": "v90",
+      "event": "B4_4.81",
+      "profile_rmse": 3.244305328840283,
+      "attack_corr": -0.0006350763565328195,
+      "decay_rmse": 0.9844054331089613,
+      "phase_coh": -0.2425062386645579
+    },
+    {
+      "patch": "acpiano",
+      "velocity": "v90",
+      "event": "B4_9.56",
+      "profile_rmse": 6.2816245265186765,
+      "attack_corr": -0.1851850058547344,
+      "decay_rmse": 0.5451412881696068,
+      "phase_coh": 0.16727584080210692
+    },
+    {
+      "patch": "acpiano",
+      "velocity": "v90",
+      "event": "B4_12.81",
+      "profile_rmse": 4.180927087780393,
+      "attack_corr": -0.6672857300617091,
+      "decay_rmse": 0.6806731498395113,
+      "phase_coh": 0.22723941162692463
+    },
+    {
+      "patch": "acpiano",
+      "velocity": "v90",
+      "event": "C5_14.81",
+      "profile_rmse": 7.6122324286753535,
+      "attack_corr": 0.45762001390607004,
+      "decay_rmse": 0.37764348211551996,
+      "phase_coh": -0.11597991438999739
+    },
+    {
+      "patch": "acpiano",
+      "velocity": "vmap",
+      "event": "F4_6.82",
+      "profile_rmse": 3.789439967655773,
+      "attack_corr": -0.20182275718797094,
+      "decay_rmse": 0.7363446624927658,
+      "phase_coh": -0.05185617700978621
+    },
+    {
+      "patch": "acpiano",
+      "velocity": "vmap",
+      "event": "E5_6.31",
+      "profile_rmse": 4.5851962843401255,
+      "attack_corr": 0.20713978556376514,
+      "decay_rmse": 0.8779065589161168,
+      "phase_coh": 0.049131952452272976
+    },
+    {
+      "patch": "acpiano",
+      "velocity": "vmap",
+      "event": "B4_4.81",
+      "profile_rmse": 2.805637437755595,
+      "attack_corr": -0.19071893863685935,
+      "decay_rmse": 0.9009889085367976,
+      "phase_coh": -0.15925680523560948
+    },
+    {
+      "patch": "acpiano",
+      "velocity": "vmap",
+      "event": "B4_9.56",
+      "profile_rmse": 4.6431387661392245,
+      "attack_corr": -0.2273848801843527,
+      "decay_rmse": 0.417333369063115,
+      "phase_coh": 0.29609888191179584
+    },
+    {
+      "patch": "acpiano",
+      "velocity": "vmap",
+      "event": "B4_12.81",
+      "profile_rmse": 2.500852708475733,
+      "attack_corr": -0.6026351567731649,
+      "decay_rmse": 0.6623923420170357,
+      "phase_coh": 0.095336219447477
+    },
+    {
+      "patch": "acpiano",
+      "velocity": "vmap",
+      "event": "C5_14.81",
+      "profile_rmse": 6.5670370720249895,
+      "attack_corr": 0.39971931254316445,
+      "decay_rmse": 0.39403739249555436,
+      "phase_coh": -0.15199131184360037
+    },
+    {
+      "patch": "britepno",
+      "velocity": "v90",
+      "event": "F4_6.82",
+      "profile_rmse": 5.879639704433167,
+      "attack_corr": 0.08279396778473946,
+      "decay_rmse": 0.3620990413408004,
+      "phase_coh": 0.009392859601256624
+    },
+    {
+      "patch": "britepno",
+      "velocity": "v90",
+      "event": "E5_6.31",
+      "profile_rmse": 5.638529284411045,
+      "attack_corr": -0.13305666158173995,
+      "decay_rmse": 0.5061483626044915,
+      "phase_coh": -0.24197835167020484
+    },
+    {
+      "patch": "britepno",
+      "velocity": "v90",
+      "event": "B4_4.81",
+      "profile_rmse": 2.554477202999592,
+      "attack_corr": 0.1743997148572236,
+      "decay_rmse": 0.3751813794651106,
+      "phase_coh": 0.21723084189434566
+    },
+    {
+      "patch": "britepno",
+      "velocity": "v90",
+      "event": "B4_9.56",
+      "profile_rmse": 6.5487345700872615,
+      "attack_corr": 0.318717850960002,
+      "decay_rmse": 0.6254763091490466,
+      "phase_coh": 0.21643216636419538
+    },
+    {
+      "patch": "britepno",
+      "velocity": "v90",
+      "event": "B4_12.81",
+      "profile_rmse": 6.698513829680884,
+      "attack_corr": -0.2103614046346837,
+      "decay_rmse": 0.9113794336589962,
+      "phase_coh": -0.022990734848972145
+    },
+    {
+      "patch": "britepno",
+      "velocity": "v90",
+      "event": "C5_14.81",
+      "profile_rmse": 9.390131995472874,
+      "attack_corr": 0.007524867654097453,
+      "decay_rmse": 0.47451266523908453,
+      "phase_coh": -0.016485693572442943
+    },
+    {
+      "patch": "britepno",
+      "velocity": "vmap",
+      "event": "F4_6.82",
+      "profile_rmse": 6.033349359933035,
+      "attack_corr": 0.18564532499140943,
+      "decay_rmse": 0.3891705975971886,
+      "phase_coh": 0.3498462767233607
+    },
+    {
+      "patch": "britepno",
+      "velocity": "vmap",
+      "event": "E5_6.31",
+      "profile_rmse": 5.952411973508241,
+      "attack_corr": -0.10135691066353968,
+      "decay_rmse": 0.48443522886538815,
+      "phase_coh": -0.020854405763337573
+    },
+    {
+      "patch": "britepno",
+      "velocity": "vmap",
+      "event": "B4_4.81",
+      "profile_rmse": 2.3220754433987696,
+      "attack_corr": 0.17671369159363404,
+      "decay_rmse": 0.2975027132473271,
+      "phase_coh": 0.20980320824878473
+    },
+    {
+      "patch": "britepno",
+      "velocity": "vmap",
+      "event": "B4_9.56",
+      "profile_rmse": 5.080247606362699,
+      "attack_corr": 0.2725425793051146,
+      "decay_rmse": 0.5616929634711736,
+      "phase_coh": 0.31188635603131054
+    },
+    {
+      "patch": "britepno",
+      "velocity": "vmap",
+      "event": "B4_12.81",
+      "profile_rmse": 3.8633570781233635,
+      "attack_corr": -0.10156200538962441,
+      "decay_rmse": 0.7076547113696009,
+      "phase_coh": 0.16457441264363779
+    },
+    {
+      "patch": "britepno",
+      "velocity": "vmap",
+      "event": "C5_14.81",
+      "profile_rmse": 8.216925597506439,
+      "attack_corr": 0.22580292787179335,
+      "decay_rmse": 0.583591870324409,
+      "phase_coh": -0.005991691171953282
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "file": "clean_download_error.txt",
+    "bytes": 278,
+    "sha256": "94c90bbfc4f51106a749ab8e5b1a8df7cc15e1ba9bf30e67ae23d98fffbc7ce9"
+  },
+  {
+    "file": "clean_http_response.json",
+    "bytes": 565,
+    "sha256": "11f75e8b3ced532ae5654ea4d6324fa3c36258f631afae6e55c076223fe3eccc"
+  },
+  {
+    "file": "first_chord_fit.py",
+    "bytes": 1333,
+    "sha256": "d39cdcfc2984e9e86965b13091fdbf40f5267482e8cd098290ae9e47816e5d0c"
+  },
+  {
+    "file": "first_chord_two_note_fit.json",
+    "bytes": 1174,
+    "sha256": "647a671bcca4aded8ca214325add13b4aff726825a71b894ad6026d572798808"
+  },
+  {
+    "file": "first_chord_waveform_test.json",
+    "bytes": 2240,
+    "sha256": "5d7c8fc09284d8bb905586a5211a7a20ef0ebca8e16f9d24eb3726c4c9764a55"
+  },
+  {
+    "file": "inferred_notes.json",
+    "bytes": 27597,
+    "sha256": "708aa4a348e3b06f177c73769a89f93d287f3b4853d2d91143cbe18190ac36ae"
+  },
+  {
+    "file": "lakh_mirror_download.json",
+    "bytes": 1022,
+    "sha256": "e2984ca2793efc08fa3c7902690e8e8a72230e9e2e82ea04f9d53a156aed5d04"
+  },
+  {
+    "file": "lakh_ngram_results.jsonl",
+    "bytes": 5405476,
+    "sha256": "182c11df98dcf06dc2ea2b2b4be0be398cf686621e3c827425ad85d994585956"
+  },
+  {
+    "file": "lakh_ngram_top.json",
+    "bytes": 23512,
+    "sha256": "b70d313d3510256c8c2c1a3c6fe223e76de8cb81aaef519806d5a51f0cac11ef"
+  },
+  {
+    "file": "lakh_official_inventory.json",
+    "bytes": 1286,
+    "sha256": "087442df1136d264fff231090b53de69977d70daa552add7eb740c03af442da4"
+  },
+  {
+    "file": "lakh_rhythm_verification.json",
+    "bytes": 12123,
+    "sha256": "48e66022a06cf919cb618a21af4a0c1bb6da91dcf5482c5877dfe628c0bc3374"
+  },
+  {
+    "file": "lakh_search_summary.json",
+    "bytes": 124,
+    "sha256": "9befbcfc92ae6a27d62bd2665b89cd4486e602bd9b79c729637bfefae6fd5917"
+  },
+  {
+    "file": "lmd_page.html",
+    "bytes": 226,
+    "sha256": "80a265bed528211aa708dcd58f7a95db36eeb7f873c6fe4ddab0b3a1dc0973a4"
+  },
+  {
+    "file": "melody_search_query.json",
+    "bytes": 786,
+    "sha256": "98ea7766dc19d1d7fadd4b170b917a7adcbcea68b439405f5d7581b64aa89cee"
+  },
+  {
+    "file": "pat_fit.npz",
+    "bytes": 9408432,
+    "sha256": "eaacf4a0404542dd8b957e0407890330c0dd605bfd7752493ed1b3212f02eebf"
+  },
+  {
+    "file": "pat_fit_summary.json",
+    "bytes": 271,
+    "sha256": "e154b5c337a0bdac4dd8a7bc94d8759d8ed2cec9175b990b40acb5c7a58f2cdd"
+  },
+  {
+    "file": "pat_transcribe.py",
+    "bytes": 2453,
+    "sha256": "6eccd773341616901d59ca8c41e33563e1096d55c943306e006423f68d1270ee"
+  },
+  {
+    "file": "patch_wavecheck.py",
+    "bytes": 1626,
+    "sha256": "a5b876b09da1a2c08134367cad9b927d5cfe27a3614c2aa140715afbb2417faa"
+  },
+  {
+    "file": "search_lakh.py",
+    "bytes": 3766,
+    "sha256": "ae12e8f4ab856d60003230f7a94653973c4c8a820ed5fed8428238ff1e434a14"
+  },
+  {
+    "file": "strong_inferred_notes.json",
+    "bytes": 10584,
+    "sha256": "fe521c893e32f6b1725eacbc82aa454e2d3ae4ccf4a9857fd1feb83214508caf"
+  },
+  {
+    "file": "verified_candidates/A New Day Has Come.mid",
+    "bytes": 67351,
+    "sha256": "a66b0c22ee948687af0461694ed0e350c4a49cd5b2f95846e7bb39e71cd5b696"
+  },
+  {
+    "file": "verified_candidates/Can't Get Enough.mid",
+    "bytes": 47848,
+    "sha256": "a0606ae5e8b8f8d0003a36f48daa78cfc54bb7bd87134bbfed3fdba6647c5786"
+  },
+  {
+    "file": "verified_candidates/I Love Saturday.mid",
+    "bytes": 44516,
+    "sha256": "31b8848d021b045539898baf40a609e95f890963d914747ad066aa9d975c417f"
+  },
+  {
+    "file": "verified_candidates/I Saw the Light.mid",
+    "bytes": 25654,
+    "sha256": "416a23885cd988e25982badfca2f8b537ba11467b83ab05cc170c24da3ce2b54"
+  },
+  {
+    "file": "verified_candidates/I Want Love.mid",
+    "bytes": 38447,
+    "sha256": "b939ec3a31935756cef4dd84456b50c8801bd7a63d935f04c12b1bd4f5b8f3f4"
+  },
+  {
+    "file": "verified_candidates/I'll Be Your Baby Tonight.mid",
+    "bytes": 25479,
+    "sha256": "5cf5fe1d665b2ab970f2a359e19d913fb248d864c72706a2653404798b6732e4"
+  },
+  {
+    "file": "verified_candidates/I'll Be on My Way.mid",
+    "bytes": 11770,
+    "sha256": "ebddf2d9620f8e8e4bad4ac8d80dc26a2978c83c613d97dd590d84666d93c777"
+  },
+  {
+    "file": "verified_candidates/I'm A Loser.1.mid",
+    "bytes": 35700,
+    "sha256": "f308c826771e78d8437df4dd12a6b8ff50df3149554cf7c3a638d82f82a40480"
+  },
+  {
+    "file": "verified_candidates/I'm A Loser.mid",
+    "bytes": 33795,
+    "sha256": "b37bded3dd416a0962e4bac7ffa82a1ec4e4102e0ab3e1675614014259666927"
+  },
+  {
+    "file": "verified_candidates/Kokomo.1.mid",
+    "bytes": 83521,
+    "sha256": "ccc146403fa51db23a82a1111531eb2181d015d7dd23ec93e4f38b2445bb5690"
+  },
+  {
+    "file": "verified_candidates/Margaritaville.2.mid",
+    "bytes": 52850,
+    "sha256": "7ac654a1b01378fdebb803974418a5b1c8417e04813c040f2e1d8ed570b4b189"
+  },
+  {
+    "file": "verified_candidates/Margaritaville.3.mid",
+    "bytes": 48596,
+    "sha256": "1d40aa9175d2d8ac80b9ee0838bc632be1953a96c328f4f52bf05f537410af4a"
+  },
+  {
+    "file": "verified_candidates/Mother's Little Helper.mid",
+    "bytes": 96438,
+    "sha256": "b60b24ec01c34a699691195cc1e0c82d42f2862a60ebc4b152cdc7fa2d5b44fb"
+  },
+  {
+    "file": "verified_candidates/Shout (Rio mix).mid",
+    "bytes": 106066,
+    "sha256": "a0476313f21b4ebb41080c0db71baaebdde365b2e285244a46cc1f2cbe148b3f"
+  },
+  {
+    "file": "verified_candidates/Tu Estas Aqui.mid",
+    "bytes": 48903,
+    "sha256": "96e8b7d9befc018a6375cd31a83538f7ec7a3a27ade989c49753eca655403a93"
+  },
+  {
+    "file": "verified_candidates/Tu sei, tu sai.1.mid",
+    "bytes": 41749,
+    "sha256": "326bfc82a561476f799734022787fc905852b747c70b15454ba446b331f4b4e1"
+  },
+  {
+    "file": "verified_candidates/Two Step.mid",
+    "bytes": 51180,
+    "sha256": "673c79955e521a9e0ad1026d1cb94635c66fb2499e12ffa3244b3f2e8eeb3fa9"
+  },
+  {
+    "file": "verify_lakh_hits.py",
+    "bytes": 2020,
+    "sha256": "6cd3851796959c805c1fca5565f4d2254bec2bd47ce7dcfc0d447558ca3f0bcc"
+  }
+]

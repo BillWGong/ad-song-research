@@ -1,0 +1,8 @@
+{
+  "median_relative_residual": 0.6259628339984701,
+  "frames": 1809,
+  "method": "harmonic-comb NNLS + harmonic-sum salience; no patch spectra used",
+  "nfft": 8192,
+  "hop": 480,
+  "sr": 48000
+}

@@ -1,0 +1,743 @@
+[
+  {
+    "file": "clean_midi/Nek/Tu Estas Aqui.mid",
+    "sha256": "96e8b7d9befc018a6375cd31a83538f7ec7a3a27ade989c49753eca655403a93",
+    "ngram": 9,
+    "candidate_tick_gaps": [
+      240.0,
+      240.0,
+      240.0,
+      240.0,
+      240.0,
+      240.0,
+      240.0,
+      240.0,
+      240.0
+    ],
+    "matches": [
+      {
+        "query_index": 20,
+        "rhythm_normalized_rmse": 0.3535533905932738,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      73,
+      69,
+      73,
+      69,
+      73,
+      74,
+      78,
+      74,
+      78,
+      74
+    ]
+  },
+  {
+    "file": "clean_midi/Nek/Tu sei, tu sai.1.mid",
+    "sha256": "326bfc82a561476f799734022787fc905852b747c70b15454ba446b331f4b4e1",
+    "ngram": 9,
+    "candidate_tick_gaps": [
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0,
+      96.0
+    ],
+    "matches": [
+      {
+        "query_index": 20,
+        "rhythm_normalized_rmse": 0.3535533905932738,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      73,
+      69,
+      73,
+      69,
+      73,
+      74,
+      78,
+      74,
+      78,
+      74
+    ]
+  },
+  {
+    "file": "clean_midi/Erasure/I Love Saturday.mid",
+    "sha256": "31b8848d021b045539898baf40a609e95f890963d914747ad066aa9d975c417f",
+    "ngram": 9,
+    "candidate_tick_gaps": [
+      54.0,
+      6.0,
+      54.0,
+      6.0,
+      54.0,
+      6.0,
+      54.0,
+      6.0,
+      54.0
+    ],
+    "matches": [
+      {
+        "query_index": 20,
+        "rhythm_normalized_rmse": 0.7592618458765823,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      67,
+      63,
+      67,
+      63,
+      67,
+      68,
+      72,
+      68,
+      72,
+      68
+    ]
+  },
+  {
+    "file": "clean_midi/Dave Matthews Band/Two Step.mid",
+    "sha256": "673c79955e521a9e0ad1026d1cb94635c66fb2499e12ffa3244b3f2e8eeb3fa9",
+    "ngram": 9,
+    "candidate_tick_gaps": [
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0
+    ],
+    "matches": [
+      {
+        "query_index": 20,
+        "rhythm_normalized_rmse": 0.3535533905932738,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      69,
+      65,
+      69,
+      65,
+      69,
+      70,
+      74,
+      70,
+      74,
+      70
+    ]
+  },
+  {
+    "file": "clean_midi/The Beatles/I'll Be on My Way.mid",
+    "sha256": "ebddf2d9620f8e8e4bad4ac8d80dc26a2978c83c613d97dd590d84666d93c777",
+    "ngram": 9,
+    "candidate_tick_gaps": [
+      2.0,
+      118.0,
+      107.0,
+      9.0,
+      4.0,
+      115.0,
+      5.0,
+      116.0,
+      4.0
+    ],
+    "matches": [
+      {
+        "query_index": 22,
+        "rhythm_normalized_rmse": 1.0393874967225627,
+        "query_grid_gaps": [
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      64,
+      60,
+      64,
+      65,
+      69,
+      65,
+      69,
+      65,
+      64,
+      67
+    ]
+  },
+  {
+    "file": "clean_midi/The Beatles/I'm A Loser.1.mid",
+    "sha256": "f308c826771e78d8437df4dd12a6b8ff50df3149554cf7c3a638d82f82a40480",
+    "ngram": 9,
+    "candidate_tick_gaps": [
+      63.0,
+      1.0,
+      31.0,
+      1.0,
+      98.0,
+      91.0,
+      5.0,
+      59.0,
+      37.0
+    ],
+    "matches": [
+      {
+        "query_index": 20,
+        "rhythm_normalized_rmse": 1.074213043417674,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      66,
+      62,
+      66,
+      62,
+      66,
+      67,
+      71,
+      67,
+      71,
+      67
+    ]
+  },
+  {
+    "file": "clean_midi/The Beatles/I'm A Loser.mid",
+    "sha256": "b37bded3dd416a0962e4bac7ffa82a1ec4e4102e0ab3e1675614014259666927",
+    "ngram": 9,
+    "candidate_tick_gaps": [
+      63.0,
+      1.0,
+      31.0,
+      1.0,
+      98.0,
+      91.0,
+      5.0,
+      59.0,
+      37.0
+    ],
+    "matches": [
+      {
+        "query_index": 20,
+        "rhythm_normalized_rmse": 1.074213043417674,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      66,
+      62,
+      66,
+      62,
+      66,
+      67,
+      71,
+      67,
+      71,
+      67
+    ]
+  },
+  {
+    "file": "clean_midi/Robert Palmer/I'll Be Your Baby Tonight.mid",
+    "sha256": "5cf5fe1d665b2ab970f2a359e19d913fb248d864c72706a2653404798b6732e4",
+    "ngram": 9,
+    "candidate_tick_gaps": [
+      72.0,
+      68.0,
+      84.0,
+      80.0,
+      856.0,
+      64.0,
+      72.0,
+      80.0,
+      60.0
+    ],
+    "matches": [
+      {
+        "query_index": 20,
+        "rhythm_normalized_rmse": 1.6619821568694904,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      69,
+      65,
+      69,
+      65,
+      69,
+      70,
+      74,
+      70,
+      74,
+      70
+    ]
+  },
+  {
+    "file": "clean_midi/The Rolling Stones/Mother's Little Helper.mid",
+    "sha256": "b60b24ec01c34a699691195cc1e0c82d42f2862a60ebc4b152cdc7fa2d5b44fb",
+    "ngram": 9,
+    "candidate_tick_gaps": [
+      118.0,
+      2.0,
+      118.0,
+      1.0,
+      117.0,
+      120.0,
+      120.0,
+      120.0,
+      120.0
+    ],
+    "matches": [
+      {
+        "query_index": 20,
+        "rhythm_normalized_rmse": 0.6876544470433497,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      64,
+      60,
+      64,
+      60,
+      64,
+      65,
+      69,
+      65,
+      69,
+      65
+    ]
+  },
+  {
+    "file": "clean_midi/The Beach Boys/Kokomo.1.mid",
+    "sha256": "ccc146403fa51db23a82a1111531eb2181d015d7dd23ec93e4f38b2445bb5690",
+    "ngram": 8,
+    "candidate_tick_gaps": [
+      13.0,
+      26.0,
+      13.0,
+      4.0,
+      36.0,
+      18.0,
+      12.0,
+      15.0
+    ],
+    "matches": [
+      {
+        "query_index": 20,
+        "rhythm_normalized_rmse": 0.8051879973739027,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      64,
+      60,
+      64,
+      60,
+      64,
+      65,
+      69,
+      65,
+      69
+    ]
+  },
+  {
+    "file": "clean_midi/Todd Rundgren/I Saw the Light.mid",
+    "sha256": "416a23885cd988e25982badfca2f8b537ba11467b83ab05cc170c24da3ce2b54",
+    "ngram": 8,
+    "candidate_tick_gaps": [
+      2.0,
+      115.0,
+      57.0,
+      178.0,
+      3.0,
+      120.0,
+      1.0,
+      173.0
+    ],
+    "matches": [
+      {
+        "query_index": 21,
+        "rhythm_normalized_rmse": 0.8785715713383279,
+        "query_grid_gaps": [
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      61,
+      65,
+      61,
+      65,
+      66,
+      70,
+      66,
+      70,
+      66
+    ]
+  },
+  {
+    "file": "clean_midi/Celine Dion/A New Day Has Come.mid",
+    "sha256": "a66b0c22ee948687af0461694ed0e350c4a49cd5b2f95846e7bb39e71cd5b696",
+    "ngram": 8,
+    "candidate_tick_gaps": [
+      160.0,
+      80.0,
+      80.0,
+      40.0,
+      119.0,
+      1.0,
+      242.0,
+      238.0
+    ],
+    "matches": [
+      {
+        "query_index": 25,
+        "rhythm_normalized_rmse": 0.6493185530487584,
+        "query_grid_gaps": [
+          0.25,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25,
+          0.75
+        ]
+      }
+    ],
+    "pitches": [
+      66,
+      70,
+      66,
+      70,
+      66,
+      65,
+      68,
+      61,
+      65
+    ]
+  },
+  {
+    "file": "clean_midi/John Elton/I Want Love.mid",
+    "sha256": "b939ec3a31935756cef4dd84456b50c8801bd7a63d935f04c12b1bd4f5b8f3f4",
+    "ngram": 8,
+    "candidate_tick_gaps": [
+      1.0,
+      1.0,
+      94.0,
+      4.0,
+      93.0,
+      1.0,
+      97.0,
+      47.0
+    ],
+    "matches": [
+      {
+        "query_index": 20,
+        "rhythm_normalized_rmse": 0.9324939609595994,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      64,
+      60,
+      64,
+      60,
+      64,
+      65,
+      69,
+      65,
+      69
+    ]
+  },
+  {
+    "file": "clean_midi/Bad Company/Can't Get Enough.mid",
+    "sha256": "a0606ae5e8b8f8d0003a36f48daa78cfc54bb7bd87134bbfed3fdba6647c5786",
+    "ngram": 8,
+    "candidate_tick_gaps": [
+      188.0,
+      2.0,
+      1.0,
+      316.0,
+      2.0,
+      1.0,
+      189.0,
+      3.0
+    ],
+    "matches": [
+      {
+        "query_index": 21,
+        "rhythm_normalized_rmse": 1.5608045858298452,
+        "query_grid_gaps": [
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      60,
+      64,
+      60,
+      64,
+      65,
+      69,
+      65,
+      69,
+      65
+    ]
+  },
+  {
+    "file": "clean_midi/Depeche Mode/Shout (Rio mix).mid",
+    "sha256": "a0476313f21b4ebb41080c0db71baaebdde365b2e285244a46cc1f2cbe148b3f",
+    "ngram": 8,
+    "candidate_tick_gaps": [
+      120.0,
+      240.0,
+      120.0,
+      120.0,
+      120.0,
+      120.0,
+      120.0,
+      120.0
+    ],
+    "matches": [
+      {
+        "query_index": 4,
+        "rhythm_normalized_rmse": 0.4444444444444444,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.25,
+          0.5,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      60,
+      67,
+      62,
+      60,
+      60,
+      64,
+      67,
+      64,
+      60
+    ]
+  },
+  {
+    "file": "clean_midi/Jimmy Buffett/Margaritaville.2.mid",
+    "sha256": "7ac654a1b01378fdebb803974418a5b1c8417e04813c040f2e1d8ed570b4b189",
+    "ngram": 8,
+    "candidate_tick_gaps": [
+      20.0,
+      11.0,
+      21.0,
+      10.0,
+      13638.0,
+      3.0,
+      52.0,
+      3.0
+    ],
+    "matches": [
+      {
+        "query_index": 20,
+        "rhythm_normalized_rmse": 2.7426009195675416,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      66,
+      62,
+      66,
+      62,
+      66,
+      67,
+      71,
+      67,
+      71
+    ]
+  },
+  {
+    "file": "clean_midi/Jimmy Buffett/Margaritaville.3.mid",
+    "sha256": "1d40aa9175d2d8ac80b9ee0838bc632be1953a96c328f4f52bf05f537410af4a",
+    "ngram": 8,
+    "candidate_tick_gaps": [
+      20.0,
+      11.0,
+      21.0,
+      10.0,
+      13638.0,
+      3.0,
+      52.0,
+      3.0
+    ],
+    "matches": [
+      {
+        "query_index": 20,
+        "rhythm_normalized_rmse": 2.7426009195675416,
+        "query_grid_gaps": [
+          0.25,
+          0.25,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.5,
+          0.25
+        ]
+      }
+    ],
+    "pitches": [
+      66,
+      62,
+      66,
+      62,
+      66,
+      67,
+      71,
+      67,
+      71
+    ]
+  }
+]

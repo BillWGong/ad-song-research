@@ -1,0 +1,402 @@
+[
+  {
+    "patch": "acpiano",
+    "mode": "tim_dry",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_acpiano_tim_dry_v90.wav",
+    "sha256": "7e984525451b6c2c9073419936b08913d9d96ae9f63c15325e48955f42d605ea"
+  },
+  {
+    "patch": "acpiano",
+    "mode": "tim_dry",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_acpiano_tim_dry_vmap.wav",
+    "sha256": "a8249467d299c9c39f244c1f1a4ee8d35fc5ae42a202b300b7ce94598dea9772"
+  },
+  {
+    "patch": "acpiano",
+    "mode": "tim_rev32",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_acpiano_tim_rev32_v90.wav",
+    "sha256": "8f5f0174dc7c7253f7de688e63a7e5ffc01ac2d079cca5412e28d14f0a9a55fe"
+  },
+  {
+    "patch": "acpiano",
+    "mode": "tim_rev32",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_acpiano_tim_rev32_vmap.wav",
+    "sha256": "d657826dfebd8684e0fe7c9c1361e8a545563f6f0a0454d7e93d715ff2003198"
+  },
+  {
+    "patch": "acpiano",
+    "mode": "tim_rev96",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_acpiano_tim_rev96_v90.wav",
+    "sha256": "e73d21b46a8d671ee859a78517978ce41c91f927df7cf32499801f6423c5d057"
+  },
+  {
+    "patch": "acpiano",
+    "mode": "tim_rev96",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_acpiano_tim_rev96_vmap.wav",
+    "sha256": "f96e41728613636ead6730a8dbfd7a8ef8c4aaafdb52ac179da9ebd4344c027a"
+  },
+  {
+    "patch": "acpiano",
+    "mode": "wm_dry",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_acpiano_wm_dry_v90.wav",
+    "sha256": "4434db9d218e2e0144ae2c2fc3cfc807b348c6df2f0f76fe27e92cb8f02607b7"
+  },
+  {
+    "patch": "acpiano",
+    "mode": "wm_dry",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_acpiano_wm_dry_vmap.wav",
+    "sha256": "283d6fdc5285262a331bc37b9317bede69a412ea2db552f18ce85295d11f481e"
+  },
+  {
+    "patch": "acpiano",
+    "mode": "wm_rev",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_acpiano_wm_rev_v90.wav",
+    "sha256": "84a4260b2975676dbcf4366150b8558ead5ea1adf912816c2d539a16da564576"
+  },
+  {
+    "patch": "acpiano",
+    "mode": "wm_rev",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_acpiano_wm_rev_vmap.wav",
+    "sha256": "9676ae57144bb05c3d0bf3124940bccb10ff1fe32d5e102c6bfa3b3996f01b9c"
+  },
+  {
+    "patch": "britepno",
+    "mode": "tim_dry",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_britepno_tim_dry_v90.wav",
+    "sha256": "24b88d9cc9b855906c0b34f357596a42f66e32c3bafd309ca33ea58e86edb4fb"
+  },
+  {
+    "patch": "britepno",
+    "mode": "tim_dry",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_britepno_tim_dry_vmap.wav",
+    "sha256": "a2ee83802d7cba63f8b043d40d496fc21bcda7c3b3cab7bcb192623398b479fc"
+  },
+  {
+    "patch": "britepno",
+    "mode": "tim_rev32",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_britepno_tim_rev32_v90.wav",
+    "sha256": "ee5f118c1e7a48b04a281f76a3179058b941d90ef17b4e8588db29296131abe4"
+  },
+  {
+    "patch": "britepno",
+    "mode": "tim_rev32",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_britepno_tim_rev32_vmap.wav",
+    "sha256": "3c3d73a63e5e6831eb46946868f77b1e3c6d8678c7b03e7041cc3e7b09df82ad"
+  },
+  {
+    "patch": "britepno",
+    "mode": "tim_rev96",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_britepno_tim_rev96_v90.wav",
+    "sha256": "18cbb8ab13787d09e7e67ad473c75e469d2c0425e9d41b0c3e0b25f2435d0ea5"
+  },
+  {
+    "patch": "britepno",
+    "mode": "tim_rev96",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_britepno_tim_rev96_vmap.wav",
+    "sha256": "53aa95de5d63d927194319db4e6ea2bb997b30e4cc83a1795e9008d1f7f83fc4"
+  },
+  {
+    "patch": "britepno",
+    "mode": "wm_dry",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_britepno_wm_dry_v90.wav",
+    "sha256": "87da0987f0abb36705882a2f92dee2c4867596bb7c3b09bd305aa84e0228e3ab"
+  },
+  {
+    "patch": "britepno",
+    "mode": "wm_dry",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_britepno_wm_dry_vmap.wav",
+    "sha256": "67e55b94b17854875d09ac7711bf97324ac195f52d83de59c8baaf5927859572"
+  },
+  {
+    "patch": "britepno",
+    "mode": "wm_rev",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_britepno_wm_rev_v90.wav",
+    "sha256": "0386787938227bdc8cab95f1cee719d33717a967e210f5c365a72d4d4c48b7dc"
+  },
+  {
+    "patch": "britepno",
+    "mode": "wm_rev",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_britepno_wm_rev_vmap.wav",
+    "sha256": "f95d10d478e42f1a683fa404823cfac6eefd629db906bf043b445bd035f203f7"
+  },
+  {
+    "patch": "epiano1",
+    "mode": "tim_dry",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_epiano1_tim_dry_v90.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "epiano1",
+    "mode": "tim_dry",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_epiano1_tim_dry_vmap.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "epiano1",
+    "mode": "tim_rev32",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_epiano1_tim_rev32_v90.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "epiano1",
+    "mode": "tim_rev32",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_epiano1_tim_rev32_vmap.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "epiano1",
+    "mode": "tim_rev96",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_epiano1_tim_rev96_v90.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "epiano1",
+    "mode": "tim_rev96",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_epiano1_tim_rev96_vmap.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "epiano1",
+    "mode": "wm_dry",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_epiano1_wm_dry_v90.wav",
+    "sha256": "bcb827faf19d6915e190e399065086e817b4f0d374335daa9ae938056a85df8d"
+  },
+  {
+    "patch": "epiano1",
+    "mode": "wm_dry",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_epiano1_wm_dry_vmap.wav",
+    "sha256": "bcb827faf19d6915e190e399065086e817b4f0d374335daa9ae938056a85df8d"
+  },
+  {
+    "patch": "epiano1",
+    "mode": "wm_rev",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_epiano1_wm_rev_v90.wav",
+    "sha256": "bcb827faf19d6915e190e399065086e817b4f0d374335daa9ae938056a85df8d"
+  },
+  {
+    "patch": "epiano1",
+    "mode": "wm_rev",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_epiano1_wm_rev_vmap.wav",
+    "sha256": "bcb827faf19d6915e190e399065086e817b4f0d374335daa9ae938056a85df8d"
+  },
+  {
+    "patch": "epiano2",
+    "mode": "tim_dry",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_epiano2_tim_dry_v90.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "epiano2",
+    "mode": "tim_dry",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_epiano2_tim_dry_vmap.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "epiano2",
+    "mode": "tim_rev32",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_epiano2_tim_rev32_v90.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "epiano2",
+    "mode": "tim_rev32",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_epiano2_tim_rev32_vmap.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "epiano2",
+    "mode": "tim_rev96",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_epiano2_tim_rev96_v90.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "epiano2",
+    "mode": "tim_rev96",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_epiano2_tim_rev96_vmap.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "epiano2",
+    "mode": "wm_dry",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_epiano2_wm_dry_v90.wav",
+    "sha256": "bcb827faf19d6915e190e399065086e817b4f0d374335daa9ae938056a85df8d"
+  },
+  {
+    "patch": "epiano2",
+    "mode": "wm_dry",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_epiano2_wm_dry_vmap.wav",
+    "sha256": "bcb827faf19d6915e190e399065086e817b4f0d374335daa9ae938056a85df8d"
+  },
+  {
+    "patch": "epiano2",
+    "mode": "wm_rev",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_epiano2_wm_rev_v90.wav",
+    "sha256": "bcb827faf19d6915e190e399065086e817b4f0d374335daa9ae938056a85df8d"
+  },
+  {
+    "patch": "epiano2",
+    "mode": "wm_rev",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_epiano2_wm_rev_vmap.wav",
+    "sha256": "bcb827faf19d6915e190e399065086e817b4f0d374335daa9ae938056a85df8d"
+  },
+  {
+    "patch": "synpiano",
+    "mode": "tim_dry",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_synpiano_tim_dry_v90.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "synpiano",
+    "mode": "tim_dry",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_synpiano_tim_dry_vmap.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "synpiano",
+    "mode": "tim_rev32",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_synpiano_tim_rev32_v90.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "synpiano",
+    "mode": "tim_rev32",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_synpiano_tim_rev32_vmap.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "synpiano",
+    "mode": "tim_rev96",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_synpiano_tim_rev96_v90.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "synpiano",
+    "mode": "tim_rev96",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_synpiano_tim_rev96_vmap.wav",
+    "sha256": "39f9174c00b8d4362a4e89c246696b35723174dfe82901bcd41da52077512fbb"
+  },
+  {
+    "patch": "synpiano",
+    "mode": "wm_dry",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_synpiano_wm_dry_v90.wav",
+    "sha256": "bcb827faf19d6915e190e399065086e817b4f0d374335daa9ae938056a85df8d"
+  },
+  {
+    "patch": "synpiano",
+    "mode": "wm_dry",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_synpiano_wm_dry_vmap.wav",
+    "sha256": "bcb827faf19d6915e190e399065086e817b4f0d374335daa9ae938056a85df8d"
+  },
+  {
+    "patch": "synpiano",
+    "mode": "wm_rev",
+    "velocity": "v90",
+    "exit": 0,
+    "path": "full_indep_synpiano_wm_rev_v90.wav",
+    "sha256": "bcb827faf19d6915e190e399065086e817b4f0d374335daa9ae938056a85df8d"
+  },
+  {
+    "patch": "synpiano",
+    "mode": "wm_rev",
+    "velocity": "vmap",
+    "exit": 0,
+    "path": "full_indep_synpiano_wm_rev_vmap.wav",
+    "sha256": "bcb827faf19d6915e190e399065086e817b4f0d374335daa9ae938056a85df8d"
+  }
+]

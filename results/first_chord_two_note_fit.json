@@ -1,0 +1,56 @@
+[
+  {
+    "patch": "acpiano.pat",
+    "relative_residual": 0.720317065676366,
+    "tuning_multiplier": 1.0,
+    "coefficients": [
+      3.808249655036673,
+      0.8151587321119289
+    ]
+  },
+  {
+    "patch": "britepno.pat",
+    "relative_residual": 0.9659624796828262,
+    "tuning_multiplier": 0.995,
+    "coefficients": [
+      0.8187174760818059,
+      1.1873123524653506
+    ]
+  },
+  {
+    "patch": "synpiano.pat",
+    "relative_residual": 0.9691825736427334,
+    "tuning_multiplier": 0.99625,
+    "coefficients": [
+      0.9834725235239086,
+      -0.9591940697303184
+    ]
+  },
+  {
+    "patch": "honky.pat",
+    "relative_residual": 0.9821207875320077,
+    "tuning_multiplier": 1.0025,
+    "coefficients": [
+      0.99890652137152,
+      0.27375088219161087
+    ]
+  },
+  {
+    "patch": "epiano1.pat",
+    "relative_residual": 0.9703233605276768,
+    "tuning_multiplier": 0.999,
+    "coefficients": [
+      1.2960780684218953,
+      0.40283683740955817
+    ]
+  },
+  {
+    "patch": "epiano2.pat",
+    "relative_residual": 0.9837893509901057,
+    "tuning_multiplier": 0.9997499999999999,
+    "coefficients": [
+      -0.8868926390287626,
+      0.4903020144734876
+    ]
+  }
+]
