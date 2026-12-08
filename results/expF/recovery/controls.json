@@ -1,0 +1,18 @@
+{
+  "positive_embedded_noise": {
+    "ncc": 0.9899871195987088,
+    "offset_s": 1.0,
+    "local_rms": 0.06084979857283172
+  },
+  "negative_noise": {
+    "ncc": 0.039006240469799655,
+    "offset_s": 1.317875,
+    "local_rms": 0.08634872673745408
+  },
+  "self": {
+    "ncc": 0.9999999999999951,
+    "offset_s": 0.0,
+    "local_rms": 0.0861601567393219
+  },
+  "target_sha256": "44c139d9ccd6096ce729ebee8109d57d40c00aef5beea6fe62796ad12008177e"
+}

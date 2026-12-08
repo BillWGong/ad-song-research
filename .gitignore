@@ -8,3 +8,27 @@ data_external/
 *.zip
 __pycache__/
 .DS_Store
+
+# experiment D raw third-party captures (renderer JS, mock video, archived pages)
+experiments/D/raw/
+
+# experiment E raw third-party captures (renderer JS/HTML, mock assets, official CG/MV)
+experiments/E/raw/
+
+# experiment F raw third-party captures (Bilibili/community audio and video)
+experiments/F/raw/
+
+# third-party MIDI/audio review excerpts from the Lakh dataset
+results/expG/review/*
+# keep only our own candidate index (names/hashes/metrics, no third-party media)
+!results/expG/review/index.json
+
+# V.Fine candidate list contains signed/expiring download URLs
+results/expF/vfine_candidates.json
+
+# common media containers; derived data stays as JSON/JSONL/PNG
+*.m4a
+*.mp4
+*.mov
+*.flac
+*.ogg

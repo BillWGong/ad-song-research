@@ -1,0 +1,22 @@
+[
+  {
+    "video_seconds": 38.220625,
+    "channel": 0,
+    "direct_numpy_pearson": 0.9623620835487785
+  },
+  {
+    "video_seconds": 38.220625,
+    "channel": 1,
+    "direct_numpy_pearson": 0.9626353960298811
+  },
+  {
+    "video_seconds": 79.97,
+    "channel": 0,
+    "direct_numpy_pearson": 0.9927459066239289
+  },
+  {
+    "video_seconds": 79.97,
+    "channel": 1,
+    "direct_numpy_pearson": 0.993002939556453
+  }
+]

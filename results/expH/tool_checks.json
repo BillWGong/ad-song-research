@@ -1,0 +1,154 @@
+{
+  "generated": "2026-12-08",
+  "versions": {
+    "mma": "v16.06, GitHub tag commit date 2016-06-17 (checked via api.github.com)",
+    "chordpulse": "2.6 installer, 2020 (per Experiment G record); styles predate the 2022 target"
+  },
+  "target": {
+    "file": "experiments/D/raw/sg_audio_material.mp3",
+    "sha256": "44c139d9ccd6096ce729ebee8109d57d40c00aef5beea6fe62796ad12008177e",
+    "duration_s": 18.084,
+    "tempo_bpm": 120.0,
+    "meter": "4/4",
+    "bar_s": 2.0,
+    "grid_s": 0.25,
+    "quantisation": "all 42 detected attacks within 0-6 ms of the 0.25 s grid; IOIs are 0.25 s or 0.50 s; no 16th-note attacks detected",
+    "chords": {
+      "bars_1_2": "Dm7/Dm9 (D F A C, E as 9th)",
+      "bars_3_4": "G7/G9 (G B D F, A as 9th)",
+      "bars_5_8": "Cmaj7/C6 (C E G B, A/D as 6/9)",
+      "final": "Cmaj7 with B on top; sparse final voicing C4+B4"
+    },
+    "bar_attack_patterns_16ths": {
+      "1": [4, 8, 12],
+      "2": [0, 4, 6, 8, 12, 14],
+      "3": [0, 4, 8, 10, 12],
+      "4": [0, 4, 6, 10, 12],
+      "5": [0, 2, 4, 8, 12],
+      "6": [0, 4, 6, 8, 12, 14],
+      "7": [0, 2, 6, 8, 10, 12],
+      "8": [0, 4, 8, 10, 12, 14]
+    },
+    "note": "bar 1 beat 1 is truncated at the start of the file; bar 4 beat 3 may be a soft attack below the detector threshold"
+  },
+  "mma_checks": [
+    {
+      "style": "evansish",
+      "url": "https://raw.githubusercontent.com/infojunkie/mma/v16.06/lib/stdlib/evansish.mma",
+      "sha256": "5fd2503db3677111409fc212a808117b0dda24c4b4447a3cbb2d4b27491a336e",
+      "relevant": "rootless voicings; Chord-Piano sequence { C13; $PUSH4 8 0 80 } { C13; $PUSH2 8 0 70 }",
+      "match": "no",
+      "reason": "about 3 chord attacks/bar; target has 5-6/bar and attacks on every beat; default PUSH0 is swing (0.666), target is straight 0.75 feel"
+    },
+    {
+      "style": "bossanova",
+      "url": "https://raw.githubusercontent.com/infojunkie/mma/v16.06/lib/stdlib/bossanova.mma",
+      "sha256": "10c684959957dd6cf61fddc64376dca294f0f18fc842cb8c7c8107aea9b5ac92",
+      "relevant": "Begin Chord Sequence C1233'4' C1'2'34 (fixed two-bar pattern)",
+      "match": "partial",
+      "reason": "about 4.5 chord attacks/bar and straight 16th grid, but fixed two-bar pattern; target has seven distinct patterns in eight bars. MMA bass pattern B13/Basic also differs from the target's low-voice movement"
+    },
+    {
+      "style": "modernjazz",
+      "url": "https://raw.githubusercontent.com/infojunkie/mma/v16.06/lib/stdlib/modernjazz.mma",
+      "sha256": "e137d4435b4dd0c008f87dc30f4f66ee73d90848a3e62a2d3c607982778e3ef3",
+      "relevant": "Chord-Piano Sequence C24 Sync34 C2 Sync33",
+      "match": "no",
+      "reason": "sparse syncopated pattern, not the target's dense quarter-note pulse"
+    },
+    {
+      "style": "pianoballad",
+      "url": "https://raw.githubusercontent.com/infojunkie/mma/v16.06/lib/stdlib/pianoballad.mma",
+      "sha256": "ac34ca0435bd5bb9d3ab4cedb2460a762d67e7b7d2bb70eadd0e5db87312f25e",
+      "relevant": "Sequence C1 C13 C3 C1",
+      "match": "no",
+      "reason": "very sparse"
+    },
+    {
+      "style": "jazzcombo",
+      "url": "https://raw.githubusercontent.com/infojunkie/mma/v16.06/lib/stdlib/jazzcombo.mma",
+      "sha256": "af3ac06a1fcc33bf82a8e6b10d643a99a49348e2f85001e5a2032191af5c2465",
+      "relevant": "Sequence C13 {C13; C4 Shift .66}",
+      "match": "no",
+      "reason": "sparse, swing-shifted"
+    },
+    {
+      "style": "slowjazz",
+      "url": "https://raw.githubusercontent.com/infojunkie/mma/v16.06/lib/stdlib/slowjazz.mma",
+      "sha256": "6a47ee2fbb5c371ff952e7ef2d1c732c0c63bb9906ecdfa5973f43200584578c",
+      "relevant": "R1 R2 / Swing8; sparse ballad patterns",
+      "match": "no",
+      "reason": "not dense quarter-note comping"
+    }
+  ],
+  "chordpulse_checks": [
+    {
+      "file": "block_190.bin",
+      "name": "Bossa Nova",
+      "sha256": "c08aa21f25c00fa3e9070426c2edda09fef8f324068760e420361c6588d6e31a",
+      "bpm_default": 140,
+      "steps_per_bar": 16,
+      "piano_bars_16ths": [[0, 4, 8, 10, 14], [0, 2, 6, 8, 12], [0, 4, 8, 10, 14], [0, 6, 8, 10, 14]],
+      "best_mean_jaccard_vs_target_8_bars": 0.551,
+      "per_target_bar_jaccard": [0.333, 0.571, 0.429, 0.429, 0.667, 0.571, 0.571, 0.833],
+      "match": "partial",
+      "reason": "closest fixed style; the C-section matches better than the Dm/G sections, but the pattern is fixed and the default tempo is 140"
+    },
+    {
+      "file": "block_376.bin",
+      "name": "Steady Beat",
+      "sha256": "585446df1790256ad12784c84f85afeffe28886e68d75482959556aebf9d2909",
+      "bpm_default": 105,
+      "steps_per_bar": 16,
+      "piano_bars_16ths": [[0, 2, 4, 6, 8, 10, 12, 14]],
+      "best_mean_jaccard_vs_target_8_bars": 0.656,
+      "match": "not meaningful",
+      "reason": "every 8th note is triggered; dense-pattern Jaccard is not discriminative"
+    },
+    {
+      "file": "block_350.bin",
+      "name": "Quarter Rock",
+      "sha256": "3afa878760a0b17150fc464bcf094b672841c12d4173813fa68901da371e6d57",
+      "bpm_default": 115,
+      "steps_per_bar": 16,
+      "piano_bars_16ths": [[0, 2, 4, 6, 7, 8, 10, 12, 14]],
+      "best_mean_jaccard_vs_target_8_bars": 0.583,
+      "match": "no",
+      "reason": "almost every 8th plus a 16th; not the target's quarter-note skeleton"
+    },
+    {
+      "file": "block_333.bin",
+      "name": "Swing - 2 Feel",
+      "sha256": "2adb7b314c98cbaf2c78b183282534527504520cc17470ad6d5bb70c00182cc6",
+      "bpm_default": 140,
+      "steps_per_bar": 12,
+      "piano_bars_16ths": "12-step swing grid; not comparable one-to-one with the target's straight 16ths",
+      "best_mean_jaccard_vs_target_8_bars": 0.207,
+      "match": "no",
+      "reason": "swing 12-step grid, default 140 BPM; target is straight 16ths at 120"
+    },
+    {
+      "file": "block_188.bin",
+      "name": "Simple Way",
+      "sha256": "26ce20dc43f2d6c830757b5d8ce673d97d0777b102b27addcf3f69e3ce2ec6c1",
+      "bpm_default": 120,
+      "steps_per_bar": 16,
+      "piano_bars_16ths": [[0]],
+      "best_mean_jaccard_vs_target_8_bars": 0.158,
+      "match": "no",
+      "reason": "one chord per bar"
+    }
+  ],
+  "other_checks": {
+    "chordpulse_session_block_118": {
+      "sha256": "7cdb5ad02c0acb66c6c14f2a2eebb7ba211d86e51e8c9bc755aacb8c01c0ac7b",
+      "observation": "the bundled Jazz Loop session uses rootlessVoicing=true, autoBass=true, chords D-G-C-A and 140 BPM; this confirms ChordPulse has the rootless-voicing feature but is not a match to the target's D-G-C-C / 120 BPM"
+    },
+    "proprietary_tools": {
+      "band_in_a_box": "not tested; style files and default outputs are not available in this environment",
+      "ireal_pro": "not tested; internal styles and default outputs are not available",
+      "conclusion": "not claimed as candidates without actual output comparison"
+    }
+  },
+  "conclusion": "No checked default style reproduces the target's combination of an eight-bar ii-V-I, per-bar rhythm variation, rootless voicings, straight 8th-note quantisation and bass approach notes. MMA and ChordPulse contain compatible features but no concrete match. The audio alone does not identify a specific generator."
+}

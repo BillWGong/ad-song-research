@@ -1,0 +1,45 @@
+{
+  "file": "experiments/E/raw/bili_BV1Gs4y1d7t6_360p.mp4",
+  "sha256": "2753c658297cc73403a46666d852161cb62abd2a402a3c16d1919188ae5b2ea0",
+  "duration": 96.23475,
+  "results": [
+    {
+      "ncc": 0.9949576169795327,
+      "offset_s": 79.97,
+      "local_rms": 0.002767113817023254,
+      "query_seconds": 0.5
+    },
+    {
+      "ncc": 0.9954057430572459,
+      "offset_s": 79.97,
+      "local_rms": 0.003021239498719083,
+      "query_seconds": 1.0
+    },
+    {
+      "ncc": 0.8814651411287519,
+      "offset_s": 38.220625,
+      "local_rms": 0.0036928586986533034,
+      "query_seconds": 1.5
+    },
+    {
+      "ncc": 0.12083188224445254,
+      "offset_s": 38.22075,
+      "local_rms": 0.002534009024860716,
+      "query_seconds": 18.0
+    },
+    {
+      "ncc": 0.9649527750941413,
+      "offset_s": 0.300625,
+      "local_rms": 0.0030210457181644476,
+      "claimed_position": 38.22,
+      "absolute_offset_s": 38.220625
+    },
+    {
+      "ncc": 0.9954057430595353,
+      "offset_s": 0.3,
+      "local_rms": 0.003021239498712135,
+      "claimed_position": 79.97,
+      "absolute_offset_s": 79.97
+    }
+  ]
+}

@@ -1,0 +1,1426 @@
+{
+  "experiment": "E",
+  "generated": "2026-12-07",
+  "target": {
+    "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/audio_material.mp3",
+    "sha256": "44c139d9ccd6096ce729ebee8109d57d40c00aef5beea6fe62796ad12008177e",
+    "md5": "c6289c44f81267ac6a5b0b99053c61ed"
+  },
+  "raw_gitignored": true,
+  "note": "experiments/E/raw and experiments/D/raw are intentionally not tracked by Git; they contain third-party/large media. This manifest records their hashes and sources.",
+  "files": [
+    {
+      "path": "experiments/E/raw/bili_BV14E411x719.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 1770,
+      "md5": "4281230191698ea810a5f847976015cd",
+      "sha256": "755aa021911025a7271fbb4e2cabc7d07f041cd00a3ea4055cf305450fbf334a",
+      "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV14E411x719",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/bili_BV1Gs4y1d7t6.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 1980,
+      "md5": "fd61335f5f1b44e366ede65801be8352",
+      "sha256": "2fcda0a8c6814be21de06f26545f591a83b213981fc0dd6018274fca00c4cfcf",
+      "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Gs4y1d7t6",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/bili_BV1Gs4y1d7t6_360p.mp4",
+      "category": "experiment_E_raw",
+      "size_bytes": 2667137,
+      "md5": "d78b7d744127b372613e63c190a5158a",
+      "sha256": "2753c658297cc73403a46666d852161cb62abd2a402a3c16d1919188ae5b2ea0",
+      "source": "Bilibili public 360p playurl (BV1Gs4y1d7t6)",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/bili_BV1whNR6uEAa.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 26197,
+      "md5": "36a98dddea2dcad650dda15018dbae20",
+      "sha256": "c53811f68bd08a3ca302453c66e50443f6f029dc70583bd9c69a5b92b092cc52",
+      "source": "https://api.bilibili.com/x/web-interface/view?bvid=BV1whNR6uEAa",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/bili_comp_8k.wav",
+      "category": "experiment_E_raw",
+      "size_bytes": 1539834,
+      "md5": "5e429adfbb62bb47c2c0863d9de283c2",
+      "sha256": "d67a1e0811aeaf59a6091a44512cc7a12e397f8b755d8dc591783fe563439fd7",
+      "source": "derived: 2023 ad compilation audio -> 8k mono PCM",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/bili_playurl_BV1Gs4y1d7t6.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 3349,
+      "md5": "b0677e98c5c3a1cc060ea0f150c2925f",
+      "sha256": "f1139bf01809c576a528ca8e1159b877c57ba4ce39de4898f5a9a452c9ca6af0",
+      "source": "https://api.bilibili.com/x/player/playurl?bvid=BV1Gs4y1d7t6&cid=1101452047&qn=16&fnval=1",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/black.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 125,
+      "md5": "f1ea06860462fbedba24d9850058478a",
+      "sha256": "2ea7dade067c0763f3555f342ee732346be670bd2c5b7d0cc50d01f05836e098",
+      "source": "http://sf6-be-pack.pglstatp-toutiao.com/obj/ad-pattern/vendor/images/black.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/build_2512_vendors_lp_sdk.js",
+      "category": "experiment_E_raw",
+      "size_bytes": 147043,
+      "md5": "d326c42c98250f3b304eed213ea6831c",
+      "sha256": "191c61d86fc33877cd475f9def23540c45e487dd34d19085675e37e9d50f56b3",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/build/renderer/1.0.0.2512/vendors~lp-sdk.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/build_renderer_1.0.0.2512_fallback.js",
+      "category": "experiment_E_raw",
+      "size_bytes": 507387,
+      "md5": "38509dbe7c5314754112593b97f23abc",
+      "sha256": "23e097b18fa8f9a6f2d763504fa581b361b7f2f64fd6ed81206050b33088695e",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/build/renderer/1.0.0.2512/fallback.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/build_renderer_1.0.0.2512_index.html",
+      "category": "experiment_E_raw",
+      "size_bytes": 388742,
+      "md5": "cad3cb8506f0352311ba5cf89ba9a699",
+      "sha256": "df99cd0cbb41a97d354645c9711d7b67825cb7419a7047b1eedd83e0330c5a8b",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/build/renderer/1.0.0.2512/index.html",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/cc_CC-MAIN-2022-40.jsonl",
+      "category": "experiment_E_raw",
+      "size_bytes": 168,
+      "md5": "4a6d550ca45f64f12786046bcecea63c",
+      "sha256": "2b7214512864827a96e72c8d54f2f9e69010617e3b3155484240bac3f0da8857",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/cc_CC-MAIN-2023-06.jsonl",
+      "category": "experiment_E_raw",
+      "size_bytes": 168,
+      "md5": "4a6d550ca45f64f12786046bcecea63c",
+      "sha256": "2b7214512864827a96e72c8d54f2f9e69010617e3b3155484240bac3f0da8857",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/cc_CC-MAIN-2023-50.jsonl",
+      "category": "experiment_E_raw",
+      "size_bytes": 168,
+      "md5": "4a6d550ca45f64f12786046bcecea63c",
+      "sha256": "2b7214512864827a96e72c8d54f2f9e69010617e3b3155484240bac3f0da8857",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/cc_CC-MAIN-2024-33.jsonl",
+      "category": "experiment_E_raw",
+      "size_bytes": 168,
+      "md5": "4a6d550ca45f64f12786046bcecea63c",
+      "sha256": "2b7214512864827a96e72c8d54f2f9e69010617e3b3155484240bac3f0da8857",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/cdx_0b9824_prefix.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 2430,
+      "md5": "02bacba3db67ccd3acba2f617940e38a",
+      "sha256": "c3017cf4d120d4762c232337ac6b08686db8f8ec3a2cf639354e4233f12e1793",
+      "source": "Wayback CDX: renderer/0b9824/*",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/cdx_d06c8018.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 6453,
+      "md5": "1b269ef955af5c1149394b520e3533a4",
+      "sha256": "a8e46a02a17663c63bacb8f928a46ae30dc3e0e776fe3a12aa43b1120bfdaaef",
+      "source": "Wayback CDX: static/*",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/cdx_e985b6b2.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 734,
+      "md5": "cba34ec53e088a56c423e3d51c2f2054",
+      "sha256": "c94dff25655b1dc80506a423cd56a7a6a1f99ff3d7ac9c2f80be78dbf9385e0d",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/fanshu_anim.webp",
+      "category": "experiment_E_raw",
+      "size_bytes": 518668,
+      "md5": "adf45926fedc6272fd18544f8855febf",
+      "sha256": "3c5efb34618a3acde4dc870afe756702b5a6503ca293d44098e34d8176604440",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/%E7%BF%BB%E4%B9%A6%E5%8A%A8%E6%80%81%E5%8A%A8%E7%94%BB.webp",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/fanshu_arrow.webp",
+      "category": "experiment_E_raw",
+      "size_bytes": 80850,
+      "md5": "7e6ef7b158d60bb765e20167db78cf7b",
+      "sha256": "eebdf807eda8c02e4651ef71bd6848c7df572ea4e161cbef04fd9b2feae7f7d5",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/%E7%BF%BB%E4%B9%A6%E5%8A%A8%E6%80%81%E7%AE%AD%E5%A4%B4.webp",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/float-layer.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 166513,
+      "md5": "5fe8ff32bf55306cbe3a6b1a4e3d897c",
+      "sha256": "7eaa46cc71d56b5378e162d5cdf5664f19d72d6f0bc2d0b84e64d58233b58687",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/float-layer.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/game_8k.wav",
+      "category": "experiment_E_raw",
+      "size_bytes": 2040462,
+      "md5": "b51c36dbaeb4ab01fc7167cce1309f61",
+      "sha256": "1844d08f125724f0ac6ed1d00d3b5412e2953d22ed09fdfe586c772d26517819",
+      "source": "derived: mock_game.mp4 audio -> 8k mono PCM",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/game_audio.wav",
+      "category": "experiment_E_raw",
+      "size_bytes": 24484686,
+      "md5": "e04ea8c03655b89e26daf08368af194e",
+      "sha256": "62c8c44903d9411c4fc21d5d44050a4967f7ca4f46664ed0496899e67c7f7397",
+      "source": "derived: mock_game.mp4 audio -> 48k stereo PCM",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/game_cover.jpeg",
+      "category": "experiment_E_raw",
+      "size_bytes": 63955,
+      "md5": "9f95a666e252406e52b30d4082d29604",
+      "sha256": "c50cbad58d63d6c07dbdf9392f193ac564dcbcc43dcbd70ecf3b3ad1a5fee359",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/img/ad.union.api/4ed2b1ad2286d35c27e823dd09f68637~tplv-resize:690:0.jpeg",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/game_frame_100s.jpg",
+      "category": "experiment_E_raw",
+      "size_bytes": 33512,
+      "md5": "28100c191f5820a96051562cc636ae88",
+      "sha256": "25c3ff526667fd06b5758fac0b25c5b925217e61669c647c9daf2b631934284e",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/game_frame_120s.jpg",
+      "category": "experiment_E_raw",
+      "size_bytes": 86542,
+      "md5": "6d9da971373ec7a09b08775a102e4919",
+      "sha256": "fda43caff4422f8b6ac38ef799f98138310edcf9b34192f148dd0f4c7e02ed45",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/game_frame_1s.jpg",
+      "category": "experiment_E_raw",
+      "size_bytes": 119282,
+      "md5": "b57f0b279e21cf87785ed8fda054ad85",
+      "sha256": "4f8d17ffd236d45beb010814175ba096a5797d3dc51ef52052e99401041e9ff6",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/game_frame_20s.jpg",
+      "category": "experiment_E_raw",
+      "size_bytes": 121263,
+      "md5": "befe821f8687a85cfbe15deb80000d17",
+      "sha256": "90fd245a531891f2920474fc55cf978ffb3c0a328d093015c10ff5e503d47c35",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/game_frame_40s.jpg",
+      "category": "experiment_E_raw",
+      "size_bytes": 53659,
+      "md5": "b078f5ee3ce1fd3bdc2977a0ecabc0bc",
+      "sha256": "037ea0ff1d950712e324030125e3d944503470eee74405c5129decaeff953e3e",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/game_frame_60s.jpg",
+      "category": "experiment_E_raw",
+      "size_bytes": 67030,
+      "md5": "bb9d88cf6ebac74d2f82f403c0e37f1f",
+      "sha256": "5abf6eb7efe0138061490d9fefa7a48950a8e292acc3abdff02ad4fe5e2b25d1",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/game_frame_80s.jpg",
+      "category": "experiment_E_raw",
+      "size_bytes": 21193,
+      "md5": "24504dc00267130872a611835d6d5190",
+      "sha256": "e1bd9352b79b7101a178958765fcbc5cf6a68ee43faa182370cf3af00a845479",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/game_mono48.wav",
+      "category": "experiment_E_raw",
+      "size_bytes": 12242382,
+      "md5": "1553259fc1d412c8ab257815f624b636",
+      "sha256": "9b1f19fb44faab78588aa341665ab9f1750957c19ee11d0919327f22079acdbd",
+      "source": "derived: mock_game.mp4 audio -> 48k mono PCM",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/game_mp4_ffprobe.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 4463,
+      "md5": "7777408b044a6556d925babcc1e21d92",
+      "sha256": "2e3e54a6d7eae5f84491069f51912fabf7126eaf5cee48628284b0fa5d9c620e",
+      "source": "derived: ffprobe of mock_game.mp4",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/grepapp_SDKINJECTDATA.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 25122,
+      "md5": "d10f671078432103a5c6fcffa2f909b7",
+      "sha256": "0c78bf0c8d049f12b7d84dd75a9d3ffec70eb35f779b08e819e7b00bdbbf851d",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/grepapp_adpatternrenderer.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 25117,
+      "md5": "c2914a144780cc64c6f2fa50f709ec37",
+      "sha256": "edac5530034a4a11ccb9487853a19b9c773b613e1ee7163ce5e201e059fdb942",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/grepapp_aiMaterialList.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 25117,
+      "md5": "b87ed37f17dba700109ddb121197ba11",
+      "sha256": "428ec21654e825d18e6555cce964533f3bae1738655bdbde5891a1679b9404ae",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/grepapp_audiomaterialmp3.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 25122,
+      "md5": "93659d1834ac107e0e29aa85687ad69d",
+      "sha256": "821ae7eae621705828d01bb449878acd6a7f4d89242ba035b141bf668503b69d",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/grepapp_useMockData20materia.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 25117,
+      "md5": "110a80a6ce52f0ab3c0ede7ca6e313cc",
+      "sha256": "99dea0d64303363bedc3e972d4a36d319061eeba6c54e3c0edc724eb4703e12d",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/headers_audio_full.txt",
+      "category": "experiment_E_raw",
+      "size_bytes": 1137,
+      "md5": "a0553cf0ced68a4977970692a3217a0e",
+      "sha256": "ea09ad88c5e813890e5a2d3cb75c217631354b1e29e760d6f441a21a0d6ae647",
+      "source": "HEAD target audio",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/headers_avatar.txt",
+      "category": "experiment_E_raw",
+      "size_bytes": 1599,
+      "md5": "0fc61cea6e39f91974d1300bac293969",
+      "sha256": "e9a4d5da657e0dbf7cbf995fe9c425e5f1e5e5f6cb8fa327577199fb03646f0a",
+      "source": "HEAD demo avatar (403)",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/headers_game_full.txt",
+      "category": "experiment_E_raw",
+      "size_bytes": 1138,
+      "md5": "c6a19a46b21d13a869d4847c6009712b",
+      "sha256": "ab13a0516de162efe2ef9380a9d1cb0c089be435dfc1cf4e6c591208c1959624",
+      "source": "HEAD mock game.mp4",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/live_2512_index.js",
+      "category": "experiment_E_raw",
+      "size_bytes": 1518867,
+      "md5": "47c2294b730ce3a15538251f2cfbeab0",
+      "sha256": "7ba2897e62a3e541f2fa20ad0808f6e3ea5685578bc74ed35eaa54e21028de33",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/build/renderer/1.0.0.2512/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/mock_playable_index.html",
+      "category": "experiment_E_raw",
+      "size_bytes": 8785,
+      "md5": "2affe5c92abccf8ad90725a5198b13d9",
+      "sha256": "88e373582db10edaca78f4c0f009c396dd3cbd891683164e0bf23a1f2ce41964",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/mock/playable-mock/index.html",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/mock_playable_index.js",
+      "category": "experiment_E_raw",
+      "size_bytes": 230764,
+      "md5": "afa6725881a8f0609a63bfa3f2d8e1f6",
+      "sha256": "4ba95f63b5e18a8869d1fb55cb4619df2853618b378923d4cb7ceafc8fc6e1a9",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/mock/playable-mock/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/renderer_0b9824_fallback.js",
+      "category": "experiment_E_raw",
+      "size_bytes": 496353,
+      "md5": "f23166d3c1d74a53f14e4370353f5c58",
+      "sha256": "62260fb49a93fbb9e5b65a13808fbcaa35d95efecc199838932a46429afbb8ae",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer/0b9824/fallback.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/renderer_0b9824_index.html",
+      "category": "experiment_E_raw",
+      "size_bytes": 154994,
+      "md5": "3610043095edfae0fde800376f4f63b0",
+      "sha256": "b37b20aef8aedef7f952401b48d8d2da271ab65c8acbc1c6a296b244875ed088",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer/0b9824/index.html",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/renderer_0b9824_index.js",
+      "category": "experiment_E_raw",
+      "size_bytes": 1286455,
+      "md5": "c1af1755b44c18c6a139efaadcaaddad",
+      "sha256": "9842cdfc1931aac4d9a7b457ff19a70601da3468f462aec2993e05026f2651de",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer/0b9824/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/renderer_0b9824_vendors_lp_sdk.js",
+      "category": "experiment_E_raw",
+      "size_bytes": 147043,
+      "md5": "3cb18addbd563508da9d8b24af3e9bad",
+      "sha256": "9614a250c3921ab426426cf2df2a3f5d5741449de032a053e40ff056bba9d8d3",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer/0b9824/vendors~lp-sdk.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_baoxiang.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 54283,
+      "md5": "773f709df403963730d0c9f1b28e0eb6",
+      "sha256": "35e2c3cbadba64173da63de71f52edf2f8246809b092fec6e4640d13b61b7dce",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/baoxiang.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_icon.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 7796,
+      "md5": "2c756aaf54a1c443cd327443d6778a31",
+      "sha256": "82a2cd4bd7c4f9349b6ad78ff21f3a428bdacf94ec17ae72e82fa4c1da4d1aac",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/icon.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_images_%E9%95%BF%E6%8C%89%E6%8F%90%E7%A4%BA%E5%B0%8F%E6%89%8B%E5%9C%86%E5%9C%88.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 51785,
+      "md5": "24b4d5e959e165ad105bd77f3d51af02",
+      "sha256": "cfd0e2021b656c4b5adb3fb5826d298bb456afbc077aa751fce4f1f9141688d0",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/%E9%95%BF%E6%8C%89%E6%8F%90%E7%A4%BA%E5%B0%8F%E6%89%8B%E5%9C%86%E5%9C%88.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_images_2025107close_loop_prize.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 4647,
+      "md5": "505dfd92f6a1eec79c11ce63f18d2a41",
+      "sha256": "46c1c52edeb1b1872ab98c15454915aa9e91e9c3bc9a2e0da0cdde4df360b912",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/2025107close_loop_prize.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_images_2025317ai_human_2.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 4002365,
+      "md5": "ba30d7c863779529f698e349bc0d0fba",
+      "sha256": "7b80f5fb533e11be3548c9602209f7549458de47b8a08c6672f844c7017f93bf",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/2025317ai_human_2.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_images_2025324ai_human_placeholder.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 17666,
+      "md5": "648ab567d151d8918ce7bdfc16f090c5",
+      "sha256": "086beb199f908df3a4de27939cb7a03351cfd5da7f94825dbdc9f36bdf71d769",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/2025324ai_human_placeholder.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_images_ecommerce_flip_card_guide_1.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 273367,
+      "md5": "2cf4775057ce7dcef336093bde2e1b1d",
+      "sha256": "7badd95ba3fafb8ae60b106abf0e37c31a22c91c7dafd11327e80748a837ce55",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/ecommerce_flip_card_guide_1.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_images_icon-close.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 1180,
+      "md5": "c5a624e7e1b9bc8de64cddf3f6ea78d9",
+      "sha256": "a9cdf554f4fb0f2fc84c3da0a2f7504bd043b5bdd2487d534bb087ae2d7287c4",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/icon-close.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_images_img_placeholder.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 303983,
+      "md5": "102383347077c8e424109ee7fbeedc62",
+      "sha256": "53411bda9f5a1ae6171ee30f76a377c222c306e65d11ccc5113bd7b8f4f9ed8b",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/img_placeholder.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_images_shouji111.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 174701,
+      "md5": "fc3bcdc8be799f1b04591930c954ad61",
+      "sha256": "2667fb40b23efad3ee75fea9df72455f9bab75476719e40e0ff8075ade355aa0",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/shouji111.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_images_slide_right_to_fullScreen.gif",
+      "category": "experiment_E_raw",
+      "size_bytes": 1090630,
+      "md5": "d8d2b505f0cf50d29efb51dc384a28e9",
+      "sha256": "74bcf1cb2551fff73b3d6cc664e42eddb4d096b23481eb81dcab4ad81b0a2adc",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/slide_right_to_fullScreen.gif",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_images_slide_right_to_fullScreen.webp",
+      "category": "experiment_E_raw",
+      "size_bytes": 846784,
+      "md5": "a493460fc04e4363d0c2a73d01124266",
+      "sha256": "b9e6041e275ed22a90f5719ae027012446058df4688cf126f967489b7fd5ee74",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/slide_right_to_fullScreen.webp",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_images_tiger-rect-1.gif",
+      "category": "experiment_E_raw",
+      "size_bytes": 11366,
+      "md5": "d89eb7f595257b05a11bfea0b8ccff7d",
+      "sha256": "0c798cb08d1505e7fc6c15b1b02c3e4698f4daaa7b0f835e919c6cd87150a3f3",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/tiger-rect-1.gif",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_lotties_glass-swipe_RectangleBackground.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 2779,
+      "md5": "2fab17ce812911d6a058418d0383998b",
+      "sha256": "514e0ca0f919e37acdea6635cfe9504a6faa3d7845805f3b00cfbadf1ec7571c",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/glass-swipe/RectangleBackground.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_lotties_glass-swipe_WaterBackground.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 195686,
+      "md5": "dbce1bfca797821e8c21c08fc9c14725",
+      "sha256": "5a116e505caf5e76a2806d6bb2c4c69dbbba879ae04618e80e83278b0208d236",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/glass-swipe/WaterBackground.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_lotties_glass-swipe_fingerPointer.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 9908,
+      "md5": "c63b7aaf0a02f53746ca4d08b543312c",
+      "sha256": "9a469fd5a51d6e119fcbe1c012b2699a3f969a6fa0550443c6c91d9132a45da5",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/glass-swipe/fingerPointer.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_lotties_hand-down.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 17898,
+      "md5": "6fffd255faf586e03ea1243ed8f076fa",
+      "sha256": "eb2c58b17f4b1eb6b389a44314a2f8b21d2c952719d3743ec45ece112309c0d6",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/hand-down.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_lotties_hand.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 34623,
+      "md5": "9e24d08b9c7b346909cbba4b944c6d5d",
+      "sha256": "437ef421c43c16f5b4e0d519cad99c72ea767c9c5abfac9a7b5a688bd6de039b",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/hand.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_lotties_playable_gamepad.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 764,
+      "md5": "26593c7c8969135af2274d5ccecee792",
+      "sha256": "056f0501d8a8eecb869bbc3039986575d3cffc71ed786001a776cf84ff7d5d71",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/playable/gamepad.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_lotties_playable_line-gamepad.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 303,
+      "md5": "97d12595f9fa974a7f893d7002431493",
+      "sha256": "ac5b7def337e43bd20a68ba228b5659ad7884b76de613ab25e343a809ec9c1a1",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/playable/line-gamepad.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_lotties_shake-phone_img_0.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 23423,
+      "md5": "d6f7889c66360573fcc669aa42917935",
+      "sha256": "78576749829e48c51ad3405f7a014d851c6a470a1982dff62738d138ba2b823d",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/shake-phone/img_0.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/static_recommend_app.png",
+      "category": "experiment_E_raw",
+      "size_bytes": 49173,
+      "md5": "8936e1708954850e35f64f280e7f6013",
+      "sha256": "dbcd794a9d35549d81f238049f7dbc18683a7c7334d121b14aafb2da547e9b68",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/recommend_app.png",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/target_8k.wav",
+      "category": "experiment_E_raw",
+      "size_bytes": 289246,
+      "md5": "94364c441a80ab895d8a1e4a331906fb",
+      "sha256": "a37f9ddcfa3e768b4e07e3f53326b68fecf28032dab1e21993a89165211f686f",
+      "source": "derived: target mp3 -> 8k mono PCM",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/target_mono48.wav",
+      "category": "experiment_E_raw",
+      "size_bytes": 1735084,
+      "md5": "ff5e543f02235549f93af21657de7a2f",
+      "sha256": "183c5f0ddf091481ccbbe11dfcf5cc90becbde190c8caffaae6ca45993160823",
+      "source": "derived: target mp3 -> 48k mono PCM",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/temai_5fee3ed947e01b894bbeea043101626ewww750-668",
+      "category": "experiment_E_raw",
+      "size_bytes": 189375,
+      "md5": "5fee3ed947e01b894bbeea043101626e",
+      "sha256": "e6bbc4aca32bfd43fda36e3f8ab9b05ac5f95fd44b28ab0ff7a4aec6a2d3aa98",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/obj/temai/5fee3ed947e01b894bbeea043101626ewww750-668",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/temai_f7635051ff345c188b2887b606106dfdwww800-800",
+      "category": "experiment_E_raw",
+      "size_bytes": 428190,
+      "md5": "f7635051ff345c188b2887b606106dfd",
+      "sha256": "4e450781365e861743fc6fb425385ae7329346c33dcfaafaf9f5d14475c511d0",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/obj/temai/f7635051ff345c188b2887b606106dfdwww800-800",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/urlscan_audio.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 101,
+      "md5": "0af489770db560670741574eb631b6ea",
+      "sha256": "1971678960c3acddda7429e493de3c3bd36a39e57492d0ac9f678960f0329f0d",
+      "source": "urlscan search (negative)",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/vendor_images_image-to-video-cover.webp",
+      "category": "experiment_E_raw",
+      "size_bytes": 915676,
+      "md5": "d02c5956bc68f4f7c0e049a28dae5899",
+      "sha256": "6701de8f8b588e6a641065ea0f4c4174f27f7b2ac79f23b3b492dd1ba10d5636",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/vendor/images/image-to-video-cover.webp",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_8k.wav",
+      "category": "experiment_E_raw",
+      "size_bytes": 2029310,
+      "md5": "2fa67cf629cfb0a5def8d67eedd3e072",
+      "sha256": "3feebb447e95ce9ca579ab3828d2d4d5e60071743ee11235782973eb79d2a7f3",
+      "source": "derived: official CG audio -> 8k mono PCM",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_dameng_mv.html",
+      "category": "experiment_E_raw",
+      "size_bytes": 10022,
+      "md5": "1d7fe2f6045cb36ffdb963677c0d3d51",
+      "sha256": "9a93f476ecc60fe388fd499bd849c837e82daff8f2622b504c69ec828bfeeb3a",
+      "source": "https://zx.wanmei.com/appreciate/video/20200102/221636.shtml",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_dameng_mv.mp4",
+      "category": "experiment_E_raw",
+      "size_bytes": 21114028,
+      "md5": "b9a8f580d99cee2220f7b9ae15b145de",
+      "sha256": "db65ae4639cb8f40cd3f32119b03538347c81c06d8bad1886803533926d98b79",
+      "source": "https://zxsyvmg.wmupd.com/game/zxsy/zx/240430news/zx_dmth_0102.mp4",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_frame_100s.jpg",
+      "category": "experiment_E_raw",
+      "size_bytes": 35010,
+      "md5": "0f5fd96aaf7e00a92339b90709dbe6b9",
+      "sha256": "aa63379aa11d9902313d026c9eaf5cbd2ac60608037e02b36a67ffbe66e8f420",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_frame_120s.jpg",
+      "category": "experiment_E_raw",
+      "size_bytes": 76075,
+      "md5": "4fe247c8bdf4398a9f77974521bfeca9",
+      "sha256": "598c02fa46cfe2e4c5ea1d0a17cb6b3e98c7c523f6bfe9e2c5d6bf93ad188ff9",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_frame_1s.jpg",
+      "category": "experiment_E_raw",
+      "size_bytes": 11770,
+      "md5": "be074e08ea6964e8ba1b55758e743fe5",
+      "sha256": "87903796823338b3e1869d018453e447251922a61bab5c0ed7e8ec964f1d91d1",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_frame_20s.jpg",
+      "category": "experiment_E_raw",
+      "size_bytes": 97202,
+      "md5": "8e6a994d1e5a539cec12988470e4b208",
+      "sha256": "0cb519b12d1cc667ff8795506785ed8995e1b230f3d435b7627c6328c30013f6",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_frame_60s.jpg",
+      "category": "experiment_E_raw",
+      "size_bytes": 65866,
+      "md5": "2eb1d702c0eebd62bb02218950f348fe",
+      "sha256": "4e4283ba13987efcb29fd38c27644afda1b338b12fcbd571ebf586997d1ce782",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_mono48.wav",
+      "category": "experiment_E_raw",
+      "size_bytes": 12175472,
+      "md5": "a0535bdbf6982d057750c59cfdf0c443",
+      "sha256": "ba019d19bf47b69ca4e94b18a7f692eaa5d63b4114a12a1f17dd58a2ce955ddf",
+      "source": "derived: official CG audio -> 48k mono PCM",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_mv_8k.wav",
+      "category": "experiment_E_raw",
+      "size_bytes": 5129262,
+      "md5": "c455c709467075cbc2cc78a2bb896e8f",
+      "sha256": "f23f6f69c78ce1c34b5514c87c9ad58257a13a8341f0b18f0beebc3949ce14a6",
+      "source": "derived: official MV audio -> 8k mono PCM",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_thcg_ffprobe.json",
+      "category": "experiment_E_raw",
+      "size_bytes": 4320,
+      "md5": "eaa9cf2b9c1772e7456dd4ec393fe73d",
+      "sha256": "f6b95d4ff44a34f2c169a141619e6d860f8a7be7e5b246dbe196a6b6e826ddb6",
+      "source": "derived: ffprobe of official CG",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_tianhua_cg.html",
+      "category": "experiment_E_raw",
+      "size_bytes": 9996,
+      "md5": "0d638249c4fad7b31833b04c3535fcd5",
+      "sha256": "bc848545328df586b57185d24f2633f7339bdea5d2f32f705943eda12142f3b9",
+      "source": "https://zx.wanmei.com/appreciate/video/20200102/221637.shtml",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_video.html",
+      "category": "experiment_E_raw",
+      "size_bytes": 15991,
+      "md5": "bfd05fa8a068ffc18c59f69915525b3c",
+      "sha256": "cc9d89cf27efc3655f07e7a1ae758bb1879e7c6c3b4e721e595c99626e92f135",
+      "source": "https://zx.wanmei.com/appreciate/video/video.html",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wanmei_zx_thcg_0102.mp4",
+      "category": "experiment_E_raw",
+      "size_bytes": 20283955,
+      "md5": "52fc9dc301bc544bac308176798d286e",
+      "sha256": "bb3629e94678286d6c7ad0ec152744d4bd3afde2b7a2ae61342f10a8c57e3bb7",
+      "source": "https://webdownload.wmupd.com/webdownload/client/zx_thcg_0102.mp4",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/raw/wb_8c569b_index_20200618.html",
+      "category": "experiment_E_raw",
+      "size_bytes": 72198,
+      "md5": "abb1239cfb96cc15d8313a947eec48ed",
+      "sha256": "394335fa51f55173a3c89a2575877a244d5d041bdbceaf800119f92a2e098603",
+      "source": "https://web.archive.org/web/20200618115141id_/http://sf3-ttcdn-tos.pstatp.com:80/obj/ad-pattern/renderer/8c569b/index.html",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/bili_BV1rQM66uEoQ.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1936,
+      "md5": "85d605c22ba89a6acf6a27ccacb50ea2",
+      "sha256": "54d547906c90e6fc57699e2843e99665e28710690748895560c07c98bb60f09c",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/bitdefender_zoom_blog.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 83549,
+      "md5": "8a646541b3aa45726c406a2e6c37cc88",
+      "sha256": "67a49f3d449c8980d9ce90de5d0fd3f9d7aec0503bf455b3fe312035f8248e6c",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/build_hashes.tsv",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1216,
+      "md5": "a932489e162bbf11ac603208f262ec2a",
+      "sha256": "ea250d69017fe7430fa74969eb994aad1a84302357628bcfc0cf8ea7bf852271",
+      "source": "derived: build MD5 table",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/cc_adpattern.jsonl",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 0,
+      "md5": "d41d8cd98f00b204e9800998ecf8427e",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/cc_collinfo.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 35777,
+      "md5": "c809467c7306d6000432be19a534ab69",
+      "sha256": "8ab76edc881188f77e2a5d4564cf9472c0a469c935fa733737cbb25265749da2",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/cc_scan.log",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 407,
+      "md5": "2debbf6ba2393e192be41928b0592bbd",
+      "sha256": "ed276c70bb0eeb744e642f4cd2da86fc0e87888fe21164be29523b543b121f72",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/cdx_sf3fetos.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 18787,
+      "md5": "4e7cbe94010128eccd1a9928b6b0bb2a",
+      "sha256": "dfe0c7068fcb063fc8ea6c81c090419fae77c30a0e8448e1b6eaf2db1946edf7",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/cdx_sf3ttcdn.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 532,
+      "md5": "5c06ec562a1bd49f1f16cb4b59c402aa",
+      "sha256": "c2bf4410aad64a2e61d146b45bfc9e98bff69d80d1100b73c27496bb3f64ebac",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/cdx_solmire.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1021562,
+      "md5": "618d60668662ef65c158f22195b60eac",
+      "sha256": "1b88d7f899c9bbe6960193b61425c4d09723cb67861d7db3a145f1725e7be025",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/cdx_solmire_mp3.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 160,
+      "md5": "ffa9475f398844d16f4a91e02f030583",
+      "sha256": "c9c89d274726b86306e1c97d80360f820bce86042c34c9bb2487aac4ada6d606",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/code_context_0b9824.txt",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 15004,
+      "md5": "e6d7a3206c50d8076bc107d132ecfe27",
+      "sha256": "a8ed5d7936f74f2749d4395e351eae0306058b8f4f50066b12ee866dc9c03203",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/code_context_1aff91.txt",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 12547,
+      "md5": "60e1bc456a9a7eb5a42118039c15b94c",
+      "sha256": "cc022ec9f95dbccafb047470598bf7d91848344f644804b52b04994ea40eec50",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/code_context_2512.txt",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 14997,
+      "md5": "65ac63fe8c89b9731af1e646aa2e3f72",
+      "sha256": "8a16d8343992cb52f3187ae16c6563a072d8860ace32eb5c0bff3cd1cf9d3bae",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/control_ffmpeg_current.mp3",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 48812,
+      "md5": "2460b20fdf0d51c1126f924803298c84",
+      "sha256": "036c426bfa8a8db7888dfcc8fe906d45bce2998df1832652ea995b53ce7c3ed0",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/easylist_8119.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 4204,
+      "md5": "3f66cfedc755a7c9c07a054f6546b869",
+      "sha256": "713d79f8b2011a7106c209f97c4dfffd947789318d975f3f651ce9772ee9fe0a",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/easylist_8119_comments.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 17720,
+      "md5": "24ad811609fd18c894989ade86c184bc",
+      "sha256": "9169ba1f7e36864143cd5393fb473432b126b7bae7452c751fd13d4bdf865c13",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/headers_mock_audio.txt",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 6619,
+      "md5": "494fa2c89f1641b2ef8298c7527dd99e",
+      "sha256": "98ce98e74e4a3177fd9ca312c0fccf7c44d50b39d93a40cf7825a0bd695f32ad",
+      "source": "HEAD target audio",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/live_0b9824_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1286455,
+      "md5": "c1af1755b44c18c6a139efaadcaaddad",
+      "sha256": "9842cdfc1931aac4d9a7b457ff19a70601da3468f462aec2993e05026f2651de",
+      "source": "sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer/0b9824/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/live_0b9824_package.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1273,
+      "md5": "2d04181f8f589416cc757bc2abd47b34",
+      "sha256": "f561aa31aa89684dde88b08706ed81aa449cce2913a309aa04bd08825a953e40",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/live_2512_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1518867,
+      "md5": "47c2294b730ce3a15538251f2cfbeab0",
+      "sha256": "7ba2897e62a3e541f2fa20ad0808f6e3ea5685578bc74ed35eaa54e21028de33",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/live_8c569b_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 330942,
+      "md5": "d457986a1e067f6a4f42de608e4ba5a7",
+      "sha256": "ca89c03d31f93df0eb93d2d2ee2b91f9ae39d843d3bc428d9522bcc639aae021",
+      "source": "sf3-ttcdn-tos.pstatp.com/obj/ad-pattern/renderer/8c569b/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/live_99093f_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 245135,
+      "md5": "0f4eeff8f4ebfa230471c43dbf2e8bae",
+      "sha256": "9447dbc68a6b84d81a2f2a794f8be753d553ec581e9055f4c30c054a873571dc",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/live_a1aa15_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 937309,
+      "md5": "1abc31f8e73e99e6be32feef58cffc97",
+      "sha256": "6e5707b97f0dc50c0acc4de41f95c454c82acd98138de80b21219c9955e52971",
+      "source": "sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer/a1aa15/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/live_c1855e_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1286050,
+      "md5": "c92f5fc7425dacf38483b7af63d74529",
+      "sha256": "ae27767b5485f608d86abec27b717fa1bb875cb02db529abdce3396ff2f7b5a6",
+      "source": "sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer/c1855e/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/live_c1855e_package.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1273,
+      "md5": "4c828114b8bf2cb69dc6060de7998442",
+      "sha256": "8608061f8454cd78ddda2fa58e3a21eef9bf7116ea249d68e8107b1312c24dc9",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/live_ec5e2b_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1283172,
+      "md5": "3635d1f849075ef333f78d609509cfc7",
+      "sha256": "f1480555d3bd1cfc47f13714fc39eb74d98ed5632ffa040f63d39dfeecc85f93",
+      "source": "sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer/ec5e2b/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/live_ec5e2b_package.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1273,
+      "md5": "abaf00a788bbd7cb9bfe75ec726bd497",
+      "sha256": "5c73dd7023361e354d8777e1f72ad228730e73e8f03635847b1769670c0affca",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/live_v3_3024_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 137181,
+      "md5": "4dab511d2b2f812d153fbb6e675cd4cf",
+      "sha256": "139073fe9c167a5013d541371952baf473e4f02d309e7ad5c869c37525832770",
+      "source": "sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer-v3-test/3.0.24/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/live_v3_31065_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 2051718,
+      "md5": "e85c45907139060f3e5e8d4720da2b11",
+      "sha256": "c92b3a6734e389c5f4d0d8c868614384a3fad758af97e6ac1e13cd7ddba83dbf",
+      "source": "sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer-v3/3.1.0.1065/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/midishow_download_257671.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 47410,
+      "md5": "349c0fab48722ea4eb7720f35ad92efb",
+      "sha256": "c38e67aabe1fea4df2b0b02d32182e4e75d2fa78f26ef0614f2ca8401ac3f568",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/mock_game.mp4",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 66406909,
+      "md5": "847ba7af9a759e958f01701144ada633",
+      "sha256": "b47a5df7447bef60f5667b82f93a589b4bc979b53e13ad708ad86d562887e2f1",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/vendor/images/game.mp4",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/package_current.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1833,
+      "md5": "47d20c23daa24a3b2d276e669e6c394a",
+      "sha256": "2becc9bbbeaacea3e2602fd53d19bed67b5daee6c90d90883bf3883d6c9fda31",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/renderer_0b9824_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1286455,
+      "md5": "c1af1755b44c18c6a139efaadcaaddad",
+      "sha256": "9842cdfc1931aac4d9a7b457ff19a70601da3468f462aec2993e05026f2651de",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/renderer_99093f_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 245135,
+      "md5": "0f4eeff8f4ebfa230471c43dbf2e8bae",
+      "sha256": "9447dbc68a6b84d81a2f2a794f8be753d553ec581e9055f4c30c054a873571dc",
+      "source": "sf3-ttcdn-tos.pstatp.com/obj/ad-pattern/renderer/99093f/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/renderer_bd0d24_fallback.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 461957,
+      "md5": "859c8cd7de1113c55bb618617b1618c3",
+      "sha256": "865d4dc91c3cdf0feb611ca7b453ed5c5562bdad28e6ce551e5212ef453b9bcf",
+      "source": "sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer/bd0d24/fallback.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/renderer_bd0d24_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1079691,
+      "md5": "e256d3f55569081f3ba96b2e92ffa4d1",
+      "sha256": "7c9fe1655b0852c7a2ce082a9cc138afea2ce6df3383c0be08b1e3fae62541d5",
+      "source": "sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer/bd0d24/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/renderer_bd0d24_package.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 790,
+      "md5": "57498262e278c970721b7319fb576910",
+      "sha256": "2243b8dfcd5f2ea2b800b2ebd3fd947bef1c60ea58995d981023d55275bd90f1",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/sf16-static.i18n-pglstatp.com_obj_ad-pattern-sg_renderer_1aff91_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1145816,
+      "md5": "51aa146c5667132c2ad6810deedfd3a3",
+      "sha256": "839ff5c8a71e34225a05e357ca102c8f3a848772ec28c0e511ab85c13c8e3764",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/sf16-static.i18n-pglstatp.com_obj_ad-pattern-va_renderer_1aff91_index.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1145816,
+      "md5": "51aa146c5667132c2ad6810deedfd3a3",
+      "sha256": "839ff5c8a71e34225a05e357ca102c8f3a848772ec28c0e511ab85c13c8e3764",
+      "source": "sf16-static.i18n-pglstatp.com/obj/ad-pattern-va/renderer/1aff91/index.js",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/sg_audio_material.mp3",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 289965,
+      "md5": "c6289c44f81267ac6a5b0b99053c61ed",
+      "sha256": "44c139d9ccd6096ce729ebee8109d57d40c00aef5beea6fe62796ad12008177e",
+      "source": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/audio_material.mp3",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/tweasel_datasets.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 5989,
+      "md5": "2df82fa66f5af0cb06c0a2556f94322d",
+      "sha256": "beae4bae5b6815f23566cfd33c909d97bc35ad2c1e13c3afb4cbfb6d4a2e78ec",
+      "source": "https://github.com/tweaselORG/experiments (datasets metadata)",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/tweasel_datasets_api.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 9186,
+      "md5": "aa74f210e755e53c83617df841fe6084",
+      "sha256": "96085638f74b53f5236baa60729473474a39c2a030c8880e388aaa3e0d0ca38e",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_0b9824_index_20240706.js",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1286455,
+      "md5": "c1af1755b44c18c6a139efaadcaaddad",
+      "sha256": "9842cdfc1931aac4d9a7b457ff19a70601da3468f462aec2993e05026f2651de",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_audio_material_20261129.mp3",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 289965,
+      "md5": "c6289c44f81267ac6a5b0b99053c61ed",
+      "sha256": "44c139d9ccd6096ce729ebee8109d57d40c00aef5beea6fe62796ad12008177e",
+      "source": "https://web.archive.org/web/20261129130833id_/https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/audio_material.mp3",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_package_20240703.json",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 1273,
+      "md5": "4d479717272af2de6d1760155af2dc8c",
+      "sha256": "b501fa699f5a71780fac422dac5b866a89517f02a93cea9462edfd194bce194d",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_solmire_1.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 4449,
+      "md5": "b4527d36e47b4aa7b9c2d4b8ab580a8b",
+      "sha256": "5162923515d936014081ddf865810bdea5143e68a77e915da3cac87e1de7dcc4",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_solmire_2.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 26209,
+      "md5": "724ed1a0787cf28e04f2ed81639b48d8",
+      "sha256": "33f485e19ccd51e55b72f31dde23155028d35f5ab4bbfac13a0292e92bf773ef",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_solmire_3.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 19159,
+      "md5": "ce99966870954d043e92638c14ce0002",
+      "sha256": "196ec5395437730026b6ab0c9f9e14e8d3281a2c6abd63651ce1c77d4d8c28c1",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_solmire_4.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 26551,
+      "md5": "184c0bf3b721ea111dbfad540862f953",
+      "sha256": "171b329ee7c8743a22146af129138594db2d26d766568913b54cd67b1e09440f",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_solmire_5.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 26720,
+      "md5": "7881251dd80f529be788fd2dbdc07f7d",
+      "sha256": "e683465a025ab7b7036bf9228f90dc2fb02138af37df5c69fa3a6827a8dba79a",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_solmire_6.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 12352,
+      "md5": "0f4561308ff4860320f0898021106a0f",
+      "sha256": "88486d5f171aab0fbcc0215c9f94695e42fec7dfa1246d19a3ff913e06d6ecae",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_solmire_converted.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 14191,
+      "md5": "f3417e0a1f7a6dfd36cbf810a0fc41a1",
+      "sha256": "069deca7167b858b30f9f40a2b95b402c2dff387a0b18e68a4b827377fb0bd79",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_solmire_help.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 15998,
+      "md5": "f95e8e3b0db0fe106735b0f38663f700",
+      "sha256": "23d9deb7b01b8c6a8b6190a64892f726804a03cb27996dbd221e3b44481c207b",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_solmire_mi_2016.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 17502,
+      "md5": "a81cd4d1bfd306e41cbb0dba07a81169",
+      "sha256": "716de5ffb54a59c16ca7d9768e56f61ced1c4ea48eae31ce9ec2026b9e6a1f47",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_solmire_mp3download.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 5599,
+      "md5": "946dc30e7320a2181661a016e9f5d802",
+      "sha256": "098981e63e403e13f551784116b2db9528a3c040a0692503c086bc5937d4cdd0",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_solmire_result_u1.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 6114,
+      "md5": "6027e828b3836f95882a839fc685b396",
+      "sha256": "7670ab10be81eabdde9129838cfca184896034d1d925c41bf39067a86428db67",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/D/raw/wb_solmire_rt_2011.html",
+      "category": "experiment_D_raw_reused",
+      "size_bytes": 5684,
+      "md5": "8b456e0d20946203bcf792f760cebc28",
+      "sha256": "5ade34971e0300da18a6ecff1618dcd73d985de482c3338ffff0817875237600",
+      "source": "experiment input / derived",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/REPORT_E.md",
+      "category": "deliverable",
+      "size_bytes": 33447,
+      "md5": "3eeaff677c0c09e52c58a8bcbf2dfddd",
+      "sha256": "1acb6cdc606f2c144ec7f54b4fb17c2044dfe31d179196b3b4618fd9282927ce",
+      "source": "generated by Experiment E",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/FINDINGS.md",
+      "category": "deliverable",
+      "size_bytes": 8642,
+      "md5": "41d16905d1aa1ac46d850026e55dfc8d",
+      "sha256": "1bd3be98c11f228302755aaee10ab2c866a6e2d531c24504086263751bce8e7d",
+      "source": "generated by Experiment E",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/EVIDENCE.md",
+      "category": "deliverable",
+      "size_bytes": 22284,
+      "md5": "b321643f3c5dbeb1b1f614e7710e01e0",
+      "sha256": "a9e6358533180840a0ff8e3c8b75a42a7ccc1d68a4d8ac6b976f1a47edd71ebc",
+      "source": "generated by Experiment E",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/search_log.md",
+      "category": "deliverable",
+      "size_bytes": 12015,
+      "md5": "28e44a98bfeb8eb28505ec3410d7a23e",
+      "sha256": "efb699fea8843384c8a83401677cbd56599df8beeaca6aaf688be5dd957df04a",
+      "source": "generated by Experiment E",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/build_results.py",
+      "category": "deliverable",
+      "size_bytes": 40244,
+      "md5": "cfce2d09844095532ae804e5a954a8ae",
+      "sha256": "1dba6142852c20f4b69c7fc3af618a2728648492336a9190840a7fc71e03cf69",
+      "source": "generated by Experiment E",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "experiments/E/audio_compare.py",
+      "category": "deliverable",
+      "size_bytes": 3741,
+      "md5": "6f19575b3d0ca8924121fda16029d8b7",
+      "sha256": "ee21cc4495884a15d05503191256451a2268808d0be7a9ecdea0ea44cd07a559",
+      "source": "generated by Experiment E",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "results/expE/asset_inventory.json",
+      "category": "deliverable",
+      "size_bytes": 74488,
+      "md5": "9cbcdf9c8538b52b30181fc679ff0ccd",
+      "sha256": "14ab9f28dab6a05caeaa29dc6f47cdb36b0a8c3c389653cab62246b463225495",
+      "source": "generated by Experiment E",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "results/expE/asset_provenance.json",
+      "category": "deliverable",
+      "size_bytes": 8698,
+      "md5": "cb54430a45ebba7966ddc004bce647fa",
+      "sha256": "e320c78c011685ba6bd7058e36c26241922401610fd366560752ff8076dcde72",
+      "source": "generated by Experiment E",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "results/expE/renderer_history.json",
+      "category": "deliverable",
+      "size_bytes": 12428,
+      "md5": "bcd12d48ea39a70969c7a3c9d04e6b1a",
+      "sha256": "840240c01051081635ca1e7d796502aac62752424f2da8ba2f15f1dc470fb232",
+      "source": "generated by Experiment E",
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "path": "results/expE/audio_comparison.json",
+      "category": "deliverable",
+      "size_bytes": 3408,
+      "md5": "4a2170a0a392bf9e66bc457e13279e79",
+      "sha256": "425912adfddc15532b45a46e816d7e4b0d9fd561e2e1efbd560322999eb85f33",
+      "source": "generated by Experiment E",
+      "fetched_at": "2026-12-07"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "experiment": "E",
+  "generated": "2026-12-07",
+  "target": {
+    "name": "audio_material.mp3",
+    "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/audio_material.mp3",
+    "sha256": "44c139d9ccd6096ce729ebee8109d57d40c00aef5beea6fe62796ad12008177e",
+    "md5": "c6289c44f81267ac6a5b0b99053c61ed",
+    "role": "Pangle renderer v1 Material Center AUDIO mock/placeholder asset",
+    "provenance_status": "unknown_upstream"
+  },
+  "legend": {
+    "verified": "Direct file/code/hash/measurement evidence; no speculation.",
+    "candidate": "Consistent metadata or visual evidence, but no independent source confirmation.",
+    "unknown": "No evidence for an upstream; open question.",
+    "negative": "Checked and not found / not matching."
+  },
+  "nodes": [
+    {"id": "T", "label": "audio_material.mp3 (target)", "type": "asset", "status": "unknown", "notes": "18.084 s, 48 kHz stereo, 128 kbps, Lavf55.10.100 + LAME3.98.2; no title/artist."},
+    {"id": "M", "label": "Material Center mock branch (v1 renderer)", "type": "code", "status": "verified", "notes": "0b9824/1aff91/1.0.2512; case dt.AUDIO returns base + /static/audio_material.mp3."},
+    {"id": "P", "label": "Pangle ad-pattern CDN/platform", "type": "platform", "status": "verified", "notes": "ad-pattern, ad-pattern-sg, ad-pattern-va buckets; ByteDance/Pangle."},
+    {"id": "U", "label": "useMockData flag + external editor/preview host", "type": "code", "status": "verified", "notes": "Default false in every bundle; no in-bundle true assignment; host injects via materialCenterManager / SDK_INJECT_DATA."},
+    {"id": "V", "label": "game.mp4 (mock video)", "type": "asset", "status": "verified", "notes": "127.52 s, 1080p, Lavf56.25.101; 66,406,909 bytes; Last-Modified 2022-03-11."},
+    {"id": "CG", "label": "official 天华职业CG (zx_thcg_0102.mp4)", "type": "upstream_asset", "status": "verified", "notes": "126.96 s, 720x576, 20,283,955 bytes, Lavf57.82.101; Last-Modified 2020-01-02."},
+    {"id": "ZX", "label": "新诛仙手游 / 大梦天华 campaign", "type": "product", "status": "verified", "notes": "Perfect World; 天华 class launched 2019-06-06; official site video pages."},
+    {"id": "I", "label": "icon.png", "type": "asset", "status": "verified", "notes": "840x870 Pangle logo; Last-Modified 2022-03-11 04:25:04."},
+    {"id": "D", "label": "editor-mode demo creative", "type": "code", "status": "verified", "notes": "ad_id 1621166703661095, app_name 穿山甲App, title 穿山甲，让全球app更有价值; present 2020-03/06 and 1.0.317/1.0.377."},
+    {"id": "A0", "label": "2020 internal audit video 31962d0000b1d49478bc42", "type": "asset", "status": "unknown", "notes": "29.861 s; URL voffline.pstatp.com/audit/m/31962d00...; DNS private 10.8.9.202; no Wayback capture; not publicly retrievable."},
+    {"id": "G30", "label": "original 30 s game.mp4 (MD5 37e40f...)", "type": "asset", "status": "unknown", "notes": "2,356,696 bytes, 29.861 s, 1280x720; metadata carried in demo data; current URL overwritten by 127 s file."},
+    {"id": "S", "label": "shouji111.png", "type": "asset", "status": "candidate", "notes": "Three-phone product photo; stock/e-commerce demo image; no EXIF/upstream."},
+    {"id": "H", "label": "img_placeholder.png", "type": "asset", "status": "candidate", "notes": "Snowy mountain placeholder; stock-photo style; used as mock IMAGE fallback in 1.0.317/1.0.377."},
+    {"id": "R", "label": "recommend_app.png", "type": "asset", "status": "verified", "notes": "Visually identified as Monument Valley app icon; used in demo as '小狐狸2'."},
+    {"id": "MV", "label": "大梦天华 MV", "type": "upstream_asset", "status": "verified", "notes": "320.6 s official MV; checked as audio source; no match to target."},
+    {"id": "V3", "label": "v3 digital-human (aiHuman) components", "type": "code", "status": "verified", "notes": "APNG-based AI-human lottery UI; no audio_material reference."},
+    {"id": "AD23", "label": "earliest public ad compilation BV1Gs4y1d7t6 (2023-04-19)", "type": "community", "status": "negative", "notes": "Downloaded 360p; target audio not present in its audio track (NCC -0.02)."}
+  ],
+  "edges": [
+    {"from": "T", "to": "M", "relation": "referenced as AUDIO mock default", "status": "verified", "evidence": ["E-E03", "E-E39"], "notes": "Only code reference to audio_material.mp3 in v1 bundles; one occurrence per file."},
+    {"from": "M", "to": "P", "relation": "served from", "status": "verified", "evidence": ["E-E03", "E-E05", "E-E06"], "notes": "getDefaultCDNBaseUrl() -> //sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern; regional buckets for international."},
+    {"from": "M", "to": "U", "relation": "gated by", "status": "verified", "evidence": ["E-E04", "E-E13"], "notes": "useMockData default false; no true assignment in bundle; external host."},
+    {"from": "V", "to": "M", "relation": "VIDEO mock default", "status": "verified", "evidence": ["E-E03", "E-E13"], "notes": "case dt.VIDEO -> /vendor/images/game.mp4."},
+    {"from": "V", "to": "CG", "relation": "re-encode of", "status": "verified", "evidence": ["E-E20", "E-E21", "E-E22"], "notes": "Waveform NCC 0.9425 at +0.0745 s; chroma 0.9707; same scenes; 1080p 16:9 crop of 720x576 4:3 CG."},
+    {"from": "CG", "to": "ZX", "relation": "official campaign video", "status": "verified", "evidence": ["E-E20", "E-E22"], "notes": "天华职业CG; 大梦天华 version launched 2019-06-06; official page dated 2020-01-02."},
+    {"from": "I", "to": "P", "relation": "platform brand asset", "status": "verified", "evidence": ["E-E23"], "notes": "Pangle logo; not advertiser asset."},
+    {"from": "D", "to": "A0", "relation": "demo video URL", "status": "verified", "evidence": ["E-E09", "E-E10", "E-E36"], "notes": "2020 editor-mode build uses internal audit video 31962d00..., 29.861 s."},
+    {"from": "D", "to": "G30", "relation": "metadata continuity", "status": "candidate", "evidence": ["E-E14", "E-E24"], "notes": "29.861 s / 2,356,696 bytes / MD5 37e40f... carried into 1.0.317 game.mp4 demo data; current game.mp4 is a later 127 s overwrite."},
+    {"from": "D", "to": "V", "relation": "video_url migrated to", "status": "verified", "evidence": ["E-E10", "E-E14"], "notes": "1.0.317 demo object points to game.mp4 but keeps 29.861 s metadata."},
+    {"from": "D", "to": "S", "relation": "dpa demo image", "status": "verified", "evidence": ["E-E25"], "notes": "shouji111.png repeated 4x in dpa_images."},
+    {"from": "D", "to": "H", "relation": "default demo image", "status": "verified", "evidence": ["E-E25"], "notes": "img_placeholder.png used as mock image fallback in 1.0.317/1.0.377."},
+    {"from": "D", "to": "R", "relation": "relative_recommend icon", "status": "verified", "evidence": ["E-E26"], "notes": "Monument Valley icon used with fake app name 小狐狸2."},
+    {"from": "R", "to": "Monument Valley", "relation": "third-party app icon", "status": "candidate", "evidence": ["E-E26"], "notes": "Visual identification; no file-level source."},
+    {"from": "T", "to": "CG", "relation": "same audio recording?", "status": "negative", "evidence": ["E-E21", "E-E34"], "notes": "Waveform NCC 0.0108; not the CG audio."},
+    {"from": "T", "to": "MV", "relation": "same audio recording?", "status": "negative", "evidence": ["E-E34"], "notes": "Waveform NCC 0.0097; chroma 0.6935 (generic similarity), not a segment."},
+    {"from": "T", "to": "AD23", "relation": "present in earliest compilation?", "status": "negative", "evidence": ["E-E35"], "notes": "Waveform NCC -0.0203; not present in downloaded audio track."},
+    {"from": "T", "to": "A0", "relation": "extracted from 2020 demo video?", "status": "unknown", "evidence": ["E-E36"], "notes": "Cannot test: internal host inaccessible, no archive. No positive evidence."},
+    {"from": "V3", "to": "T", "relation": "audio reference?", "status": "negative", "evidence": ["E-E08", "E-E33"], "notes": "v3 has no audio_material; aiHuman components are APNG UI only."}
+  ],
+  "unresolved": [
+    "Original composer / MIDI / recording source of audio_material.mp3.",
+    "Whether audio_material.mp3 was extracted from the inaccessible 2020 30 s demo video or created separately for the 2022 audio feature.",
+    "Whether any real production ad actually used the mock AUDIO branch, or whether observed uses are editor/preview renders or direct asset-URL use.",
+    "The exact 2020 audit video content/audio (private host; no archive)."
+  ],
+  "summary": {
+    "S": 0,
+    "A_for_target_audio": 0,
+    "B_for_sibling_asset": 1,
+    "mock_to_real_ad_path": "partially closed: code shows mock is host-gated, not normal ad config; production use cannot be triggered by ad payload alone"
+  }
+}

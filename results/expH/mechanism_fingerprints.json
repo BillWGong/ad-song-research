@@ -1,0 +1,2055 @@
+{
+  "n_attacks": 42,
+  "n_events": 179,
+  "timing": {
+    "step_s": 0.125,
+    "raw_residual": {
+      "median_ms": 3.0,
+      "p90_ms": 3.0,
+      "frac_under_30ms": 1.0
+    },
+    "ioi_16th_counts": {
+      "2": 21,
+      "4": 20
+    },
+    "metrical": {
+      "beat": 29,
+      "8th_offbeat": 13
+    },
+    "ioi_multiple_of_2_16ths": 1.0,
+    "ioi_multiple_of_4_16ths": 0.488
+  },
+  "bars": {
+    "1": {
+      "attacks": [
+        0.5,
+        1.0,
+        1.5
+      ],
+      "grid_bits": "0001000100010000",
+      "positions": [
+        4,
+        8,
+        12
+      ],
+      "union": [
+        53,
+        57,
+        60,
+        62,
+        65,
+        69
+      ],
+      "pitch_classes": [
+        "C",
+        "D",
+        "F",
+        "A"
+      ],
+      "chord": "Dm7",
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "non_chord": [],
+      "bass_pcs": [
+        "F",
+        "A",
+        "F"
+      ],
+      "top_pcs": [
+        "F",
+        "F",
+        "A"
+      ],
+      "n_attacks": 3
+    },
+    "2": {
+      "attacks": [
+        2.0,
+        2.5,
+        2.75,
+        3.0,
+        3.5,
+        3.75
+      ],
+      "grid_bits": "0101000101010001",
+      "positions": [
+        0,
+        4,
+        6,
+        8,
+        12,
+        14
+      ],
+      "union": [
+        38,
+        45,
+        50,
+        57,
+        60,
+        62,
+        65,
+        69,
+        72,
+        74,
+        76
+      ],
+      "pitch_classes": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "A"
+      ],
+      "chord": "Dm7",
+      "chord_tone_ratio": 0.909,
+      "extension_ratio": 0.091,
+      "non_chord": [],
+      "bass_pcs": [
+        "D",
+        "A",
+        "A",
+        "D",
+        "A",
+        "A"
+      ],
+      "top_pcs": [
+        "E",
+        "E",
+        "D",
+        "C",
+        "D",
+        "A"
+      ],
+      "n_attacks": 6
+    },
+    "3": {
+      "attacks": [
+        4.0,
+        4.5,
+        5.0,
+        5.25,
+        5.5
+      ],
+      "grid_bits": "0001010100010001",
+      "positions": [
+        0,
+        4,
+        8,
+        10,
+        12
+      ],
+      "union": [
+        43,
+        47,
+        50,
+        55,
+        62,
+        65,
+        67,
+        69,
+        71,
+        74
+      ],
+      "pitch_classes": [
+        "D",
+        "F",
+        "G",
+        "A",
+        "B"
+      ],
+      "chord": "G7",
+      "chord_tone_ratio": 0.9,
+      "extension_ratio": 0.1,
+      "non_chord": [],
+      "bass_pcs": [
+        "G",
+        "D",
+        "D",
+        "D",
+        "B"
+      ],
+      "top_pcs": [
+        "F",
+        "G",
+        "D",
+        "B",
+        "A"
+      ],
+      "n_attacks": 5
+    },
+    "4": {
+      "attacks": [
+        6.0,
+        6.5,
+        6.75,
+        7.25,
+        7.5
+      ],
+      "grid_bits": "0001010001010001",
+      "positions": [
+        0,
+        4,
+        6,
+        10,
+        12
+      ],
+      "union": [
+        43,
+        47,
+        50,
+        53,
+        55,
+        59,
+        62,
+        65,
+        71,
+        72,
+        74,
+        77
+      ],
+      "pitch_classes": [
+        "C",
+        "D",
+        "F",
+        "G",
+        "B"
+      ],
+      "chord": "G7",
+      "chord_tone_ratio": 0.917,
+      "extension_ratio": 0.0,
+      "non_chord": [
+        "C"
+      ],
+      "bass_pcs": [
+        "G",
+        "B",
+        "D",
+        "D",
+        "B"
+      ],
+      "top_pcs": [
+        "D",
+        "F",
+        "F",
+        "B",
+        "F"
+      ],
+      "n_attacks": 5
+    },
+    "5": {
+      "attacks": [
+        8.0,
+        8.25,
+        8.5,
+        9.0,
+        9.5
+      ],
+      "grid_bits": "0001000100010101",
+      "positions": [
+        0,
+        2,
+        4,
+        8,
+        12
+      ],
+      "union": [
+        36,
+        52,
+        55,
+        59,
+        60,
+        64,
+        67,
+        71
+      ],
+      "pitch_classes": [
+        "C",
+        "E",
+        "G",
+        "B"
+      ],
+      "chord": "Cmaj7",
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "non_chord": [],
+      "bass_pcs": [
+        "C",
+        "E",
+        "E",
+        "B",
+        "G"
+      ],
+      "top_pcs": [
+        "B",
+        "G",
+        "B",
+        "G",
+        "B"
+      ],
+      "n_attacks": 5
+    },
+    "6": {
+      "attacks": [
+        10.0,
+        10.5,
+        10.75,
+        11.0,
+        11.5,
+        11.75
+      ],
+      "grid_bits": "0101000101010001",
+      "positions": [
+        0,
+        4,
+        6,
+        8,
+        12,
+        14
+      ],
+      "union": [
+        36,
+        47,
+        52,
+        59,
+        60,
+        64,
+        67,
+        69,
+        71,
+        72,
+        74,
+        75,
+        76
+      ],
+      "pitch_classes": [
+        "C",
+        "D",
+        "D#",
+        "E",
+        "G",
+        "A",
+        "B"
+      ],
+      "chord": "Cmaj7",
+      "chord_tone_ratio": 0.769,
+      "extension_ratio": 0.154,
+      "non_chord": [
+        "D#"
+      ],
+      "bass_pcs": [
+        "C",
+        "B",
+        "A",
+        "E",
+        "B",
+        "E"
+      ],
+      "top_pcs": [
+        "E",
+        "C",
+        "E",
+        "C",
+        "D#",
+        "D"
+      ],
+      "n_attacks": 6
+    },
+    "7": {
+      "attacks": [
+        12.0,
+        12.25,
+        12.75,
+        13.0,
+        13.25,
+        13.5
+      ],
+      "grid_bits": "0001010101000101",
+      "positions": [
+        0,
+        2,
+        6,
+        8,
+        10,
+        12
+      ],
+      "union": [
+        36,
+        47,
+        48,
+        52,
+        55,
+        60,
+        64,
+        67,
+        71,
+        72
+      ],
+      "pitch_classes": [
+        "C",
+        "E",
+        "G",
+        "B"
+      ],
+      "chord": "Cmaj7",
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "non_chord": [],
+      "bass_pcs": [
+        "C",
+        "E",
+        "C",
+        "E",
+        "C",
+        "B"
+      ],
+      "top_pcs": [
+        "G",
+        "E",
+        "B",
+        "C",
+        "C",
+        "B"
+      ],
+      "n_attacks": 6
+    },
+    "8": {
+      "attacks": [
+        14.0,
+        14.5,
+        15.0,
+        15.25,
+        15.5,
+        15.75
+      ],
+      "grid_bits": "0101010100010001",
+      "positions": [
+        0,
+        4,
+        8,
+        10,
+        12,
+        14
+      ],
+      "union": [
+        36,
+        47,
+        48,
+        52,
+        55,
+        59,
+        60,
+        64,
+        67,
+        71,
+        72,
+        76
+      ],
+      "pitch_classes": [
+        "C",
+        "E",
+        "G",
+        "B"
+      ],
+      "chord": "Cmaj7",
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "non_chord": [],
+      "bass_pcs": [
+        "C",
+        "B",
+        "B",
+        "C",
+        "B",
+        "C"
+      ],
+      "top_pcs": [
+        "C",
+        "E",
+        "E",
+        "G",
+        "B",
+        "B"
+      ],
+      "n_attacks": 6
+    }
+  },
+  "voicings": [
+    {
+      "attack_id": 0,
+      "t": 0.5,
+      "bar": 1,
+      "pos": 4,
+      "notes": [
+        53,
+        60,
+        65
+      ],
+      "n": 3,
+      "bass": 53,
+      "top": 65,
+      "span": 12,
+      "interval_set": [
+        5,
+        7
+      ],
+      "doubled_pcs": [
+        "F"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "third",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 1,
+      "t": 1.0,
+      "bar": 1,
+      "pos": 8,
+      "notes": [
+        57,
+        62,
+        65
+      ],
+      "n": 3,
+      "bass": 57,
+      "top": 65,
+      "span": 8,
+      "interval_set": [
+        3,
+        5
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "fifth",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 2,
+      "t": 1.5,
+      "bar": 1,
+      "pos": 12,
+      "notes": [
+        53,
+        62,
+        65,
+        69
+      ],
+      "n": 4,
+      "bass": 53,
+      "top": 69,
+      "span": 16,
+      "interval_set": [
+        3,
+        4,
+        9
+      ],
+      "doubled_pcs": [
+        "F"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "third",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 3,
+      "t": 2.0,
+      "bar": 2,
+      "pos": 0,
+      "notes": [
+        38,
+        62,
+        69,
+        72,
+        76
+      ],
+      "n": 5,
+      "bass": 38,
+      "top": 76,
+      "span": 38,
+      "interval_set": [
+        3,
+        4,
+        7,
+        24
+      ],
+      "doubled_pcs": [
+        "D"
+      ],
+      "chord_tone_ratio": 0.8,
+      "extension_ratio": 0.2,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": false,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 4,
+      "t": 2.5,
+      "bar": 2,
+      "pos": 4,
+      "notes": [
+        57,
+        72,
+        76
+      ],
+      "n": 3,
+      "bass": 57,
+      "top": 76,
+      "span": 19,
+      "interval_set": [
+        4,
+        15
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 0.667,
+      "extension_ratio": 0.333,
+      "inversion": "fifth",
+      "root_in_bass": false,
+      "third_present": false,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 5,
+      "t": 2.75,
+      "bar": 2,
+      "pos": 6,
+      "notes": [
+        69,
+        74
+      ],
+      "n": 2,
+      "bass": 69,
+      "top": 74,
+      "span": 5,
+      "interval_set": [
+        5
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "fifth",
+      "root_in_bass": false,
+      "third_present": false,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 6,
+      "t": 3.0,
+      "bar": 2,
+      "pos": 8,
+      "notes": [
+        50,
+        60,
+        65,
+        72
+      ],
+      "n": 4,
+      "bass": 50,
+      "top": 72,
+      "span": 22,
+      "interval_set": [
+        5,
+        7,
+        10
+      ],
+      "doubled_pcs": [
+        "C"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 7,
+      "t": 3.5,
+      "bar": 2,
+      "pos": 12,
+      "notes": [
+        45,
+        60,
+        62,
+        74
+      ],
+      "n": 4,
+      "bass": 45,
+      "top": 74,
+      "span": 29,
+      "interval_set": [
+        2,
+        12,
+        15
+      ],
+      "doubled_pcs": [
+        "D"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "fifth",
+      "root_in_bass": false,
+      "third_present": false,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 8,
+      "t": 3.75,
+      "bar": 2,
+      "pos": 14,
+      "notes": [
+        69
+      ],
+      "n": 1,
+      "bass": 69,
+      "top": 69,
+      "span": 0,
+      "interval_set": [],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "fifth",
+      "root_in_bass": false,
+      "third_present": false,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 9,
+      "t": 4.0,
+      "bar": 3,
+      "pos": 0,
+      "notes": [
+        43,
+        50,
+        55,
+        65
+      ],
+      "n": 4,
+      "bass": 43,
+      "top": 65,
+      "span": 22,
+      "interval_set": [
+        5,
+        7,
+        10
+      ],
+      "doubled_pcs": [
+        "G"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": false,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 10,
+      "t": 4.5,
+      "bar": 3,
+      "pos": 4,
+      "notes": [
+        50,
+        65,
+        67
+      ],
+      "n": 3,
+      "bass": 50,
+      "top": 67,
+      "span": 17,
+      "interval_set": [
+        2,
+        15
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "fifth",
+      "root_in_bass": false,
+      "third_present": false,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 11,
+      "t": 5.0,
+      "bar": 3,
+      "pos": 8,
+      "notes": [
+        62,
+        65,
+        74
+      ],
+      "n": 3,
+      "bass": 62,
+      "top": 74,
+      "span": 12,
+      "interval_set": [
+        3,
+        9
+      ],
+      "doubled_pcs": [
+        "D"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "fifth",
+      "root_in_bass": false,
+      "third_present": false,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 12,
+      "t": 5.25,
+      "bar": 3,
+      "pos": 10,
+      "notes": [
+        50,
+        67,
+        69,
+        71
+      ],
+      "n": 4,
+      "bass": 50,
+      "top": 71,
+      "span": 21,
+      "interval_set": [
+        2,
+        2,
+        17
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 0.75,
+      "extension_ratio": 0.25,
+      "inversion": "fifth",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 13,
+      "t": 5.5,
+      "bar": 3,
+      "pos": 12,
+      "notes": [
+        47,
+        65,
+        67,
+        69
+      ],
+      "n": 4,
+      "bass": 47,
+      "top": 69,
+      "span": 22,
+      "interval_set": [
+        2,
+        2,
+        18
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 0.75,
+      "extension_ratio": 0.25,
+      "inversion": "third",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 14,
+      "t": 6.0,
+      "bar": 4,
+      "pos": 0,
+      "notes": [
+        43,
+        62,
+        65,
+        71,
+        74
+      ],
+      "n": 5,
+      "bass": 43,
+      "top": 74,
+      "span": 31,
+      "interval_set": [
+        3,
+        3,
+        6,
+        19
+      ],
+      "doubled_pcs": [
+        "D"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 15,
+      "t": 6.5,
+      "bar": 4,
+      "pos": 4,
+      "notes": [
+        59,
+        71,
+        72,
+        74,
+        77
+      ],
+      "n": 5,
+      "bass": 59,
+      "top": 77,
+      "span": 18,
+      "interval_set": [
+        1,
+        2,
+        3,
+        12
+      ],
+      "doubled_pcs": [
+        "B"
+      ],
+      "chord_tone_ratio": 0.8,
+      "extension_ratio": 0.0,
+      "inversion": "third",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 16,
+      "t": 6.75,
+      "bar": 4,
+      "pos": 6,
+      "notes": [
+        62,
+        65
+      ],
+      "n": 2,
+      "bass": 62,
+      "top": 65,
+      "span": 3,
+      "interval_set": [
+        3
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "fifth",
+      "root_in_bass": false,
+      "third_present": false,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 17,
+      "t": 7.25,
+      "bar": 4,
+      "pos": 10,
+      "notes": [
+        50,
+        71
+      ],
+      "n": 2,
+      "bass": 50,
+      "top": 71,
+      "span": 21,
+      "interval_set": [
+        21
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "fifth",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 18,
+      "t": 7.5,
+      "bar": 4,
+      "pos": 12,
+      "notes": [
+        47,
+        53,
+        55,
+        62,
+        65
+      ],
+      "n": 5,
+      "bass": 47,
+      "top": 65,
+      "span": 18,
+      "interval_set": [
+        2,
+        3,
+        6,
+        7
+      ],
+      "doubled_pcs": [
+        "F"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "third",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 19,
+      "t": 8.0,
+      "bar": 5,
+      "pos": 0,
+      "notes": [
+        36,
+        71
+      ],
+      "n": 2,
+      "bass": 36,
+      "top": 71,
+      "span": 35,
+      "interval_set": [
+        35
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": false,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 20,
+      "t": 8.25,
+      "bar": 5,
+      "pos": 2,
+      "notes": [
+        52,
+        67
+      ],
+      "n": 2,
+      "bass": 52,
+      "top": 67,
+      "span": 15,
+      "interval_set": [
+        15
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "third",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 21,
+      "t": 8.5,
+      "bar": 5,
+      "pos": 4,
+      "notes": [
+        52,
+        55,
+        60,
+        71
+      ],
+      "n": 4,
+      "bass": 52,
+      "top": 71,
+      "span": 19,
+      "interval_set": [
+        3,
+        5,
+        11
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "third",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 22,
+      "t": 9.0,
+      "bar": 5,
+      "pos": 8,
+      "notes": [
+        59,
+        64,
+        67
+      ],
+      "n": 3,
+      "bass": 59,
+      "top": 67,
+      "span": 8,
+      "interval_set": [
+        3,
+        5
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "seventh",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 23,
+      "t": 9.5,
+      "bar": 5,
+      "pos": 12,
+      "notes": [
+        55,
+        64,
+        67,
+        71
+      ],
+      "n": 4,
+      "bass": 55,
+      "top": 71,
+      "span": 16,
+      "interval_set": [
+        3,
+        4,
+        9
+      ],
+      "doubled_pcs": [
+        "G"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "fifth",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 24,
+      "t": 10.0,
+      "bar": 6,
+      "pos": 0,
+      "notes": [
+        36,
+        52,
+        64,
+        71,
+        72,
+        76
+      ],
+      "n": 6,
+      "bass": 36,
+      "top": 76,
+      "span": 40,
+      "interval_set": [
+        1,
+        4,
+        7,
+        12,
+        16
+      ],
+      "doubled_pcs": [
+        "C",
+        "E"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 25,
+      "t": 10.5,
+      "bar": 6,
+      "pos": 4,
+      "notes": [
+        59,
+        71,
+        72
+      ],
+      "n": 3,
+      "bass": 59,
+      "top": 72,
+      "span": 13,
+      "interval_set": [
+        1,
+        12
+      ],
+      "doubled_pcs": [
+        "B"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "seventh",
+      "root_in_bass": false,
+      "third_present": false,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 26,
+      "t": 10.75,
+      "bar": 6,
+      "pos": 6,
+      "notes": [
+        69,
+        71,
+        76
+      ],
+      "n": 3,
+      "bass": 69,
+      "top": 76,
+      "span": 7,
+      "interval_set": [
+        2,
+        5
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 0.667,
+      "extension_ratio": 0.333,
+      "inversion": "other",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 27,
+      "t": 11.0,
+      "bar": 6,
+      "pos": 8,
+      "notes": [
+        52,
+        60,
+        67,
+        72
+      ],
+      "n": 4,
+      "bass": 52,
+      "top": 72,
+      "span": 20,
+      "interval_set": [
+        5,
+        7,
+        8
+      ],
+      "doubled_pcs": [
+        "C"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "third",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 28,
+      "t": 11.5,
+      "bar": 6,
+      "pos": 12,
+      "notes": [
+        47,
+        64,
+        71,
+        75
+      ],
+      "n": 4,
+      "bass": 47,
+      "top": 75,
+      "span": 28,
+      "interval_set": [
+        4,
+        7,
+        17
+      ],
+      "doubled_pcs": [
+        "B"
+      ],
+      "chord_tone_ratio": 0.75,
+      "extension_ratio": 0.0,
+      "inversion": "seventh",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 29,
+      "t": 11.75,
+      "bar": 6,
+      "pos": 14,
+      "notes": [
+        64,
+        71,
+        74
+      ],
+      "n": 3,
+      "bass": 64,
+      "top": 74,
+      "span": 10,
+      "interval_set": [
+        3,
+        7
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 0.667,
+      "extension_ratio": 0.333,
+      "inversion": "third",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 30,
+      "t": 12.0,
+      "bar": 7,
+      "pos": 0,
+      "notes": [
+        36,
+        55,
+        60,
+        64,
+        67
+      ],
+      "n": 5,
+      "bass": 36,
+      "top": 67,
+      "span": 31,
+      "interval_set": [
+        3,
+        4,
+        5,
+        19
+      ],
+      "doubled_pcs": [
+        "C",
+        "G"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": true,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 31,
+      "t": 12.25,
+      "bar": 7,
+      "pos": 2,
+      "notes": [
+        52
+      ],
+      "n": 1,
+      "bass": 52,
+      "top": 52,
+      "span": 0,
+      "interval_set": [],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "third",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 32,
+      "t": 12.75,
+      "bar": 7,
+      "pos": 6,
+      "notes": [
+        60,
+        71
+      ],
+      "n": 2,
+      "bass": 60,
+      "top": 71,
+      "span": 11,
+      "interval_set": [
+        11
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": false,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 33,
+      "t": 13.0,
+      "bar": 7,
+      "pos": 8,
+      "notes": [
+        64,
+        72
+      ],
+      "n": 2,
+      "bass": 64,
+      "top": 72,
+      "span": 8,
+      "interval_set": [
+        8
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "third",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 34,
+      "t": 13.25,
+      "bar": 7,
+      "pos": 10,
+      "notes": [
+        48,
+        67,
+        71,
+        72
+      ],
+      "n": 4,
+      "bass": 48,
+      "top": 72,
+      "span": 24,
+      "interval_set": [
+        1,
+        4,
+        19
+      ],
+      "doubled_pcs": [
+        "C"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": false,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 35,
+      "t": 13.5,
+      "bar": 7,
+      "pos": 12,
+      "notes": [
+        47,
+        64,
+        67,
+        71
+      ],
+      "n": 4,
+      "bass": 47,
+      "top": 71,
+      "span": 24,
+      "interval_set": [
+        3,
+        4,
+        17
+      ],
+      "doubled_pcs": [
+        "B"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "seventh",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 36,
+      "t": 14.0,
+      "bar": 8,
+      "pos": 0,
+      "notes": [
+        36,
+        60,
+        72
+      ],
+      "n": 3,
+      "bass": 36,
+      "top": 72,
+      "span": 36,
+      "interval_set": [
+        12,
+        24
+      ],
+      "doubled_pcs": [
+        "C"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": false,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 37,
+      "t": 14.5,
+      "bar": 8,
+      "pos": 4,
+      "notes": [
+        59,
+        71,
+        72,
+        76
+      ],
+      "n": 4,
+      "bass": 59,
+      "top": 76,
+      "span": 17,
+      "interval_set": [
+        1,
+        4,
+        12
+      ],
+      "doubled_pcs": [
+        "B"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "seventh",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 38,
+      "t": 15.0,
+      "bar": 8,
+      "pos": 8,
+      "notes": [
+        71,
+        76
+      ],
+      "n": 2,
+      "bass": 71,
+      "top": 76,
+      "span": 5,
+      "interval_set": [
+        5
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "seventh",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 39,
+      "t": 15.25,
+      "bar": 8,
+      "pos": 10,
+      "notes": [
+        48,
+        67
+      ],
+      "n": 2,
+      "bass": 48,
+      "top": 67,
+      "span": 19,
+      "interval_set": [
+        19
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": false,
+      "seventh_present": false
+    },
+    {
+      "attack_id": 40,
+      "t": 15.5,
+      "bar": 8,
+      "pos": 12,
+      "notes": [
+        47,
+        52,
+        55,
+        64,
+        71
+      ],
+      "n": 5,
+      "bass": 47,
+      "top": 71,
+      "span": 24,
+      "interval_set": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "doubled_pcs": [
+        "B",
+        "E"
+      ],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "seventh",
+      "root_in_bass": false,
+      "third_present": true,
+      "seventh_present": true
+    },
+    {
+      "attack_id": 41,
+      "t": 15.75,
+      "bar": 8,
+      "pos": 14,
+      "notes": [
+        60,
+        71
+      ],
+      "n": 2,
+      "bass": 60,
+      "top": 71,
+      "span": 11,
+      "interval_set": [
+        11
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": false,
+      "seventh_present": true
+    }
+  ],
+  "same_root_comparison": [
+    {
+      "bars": [
+        1,
+        2
+      ],
+      "rhythm_jaccard": 0.5,
+      "pc_jaccard": 0.8,
+      "exact_note_jaccard": 0.417,
+      "n_attacks": [
+        3,
+        6
+      ]
+    },
+    {
+      "bars": [
+        3,
+        4
+      ],
+      "rhythm_jaccard": 0.667,
+      "pc_jaccard": 0.667,
+      "exact_note_jaccard": 0.571,
+      "n_attacks": [
+        5,
+        5
+      ]
+    },
+    {
+      "bars": [
+        5,
+        6
+      ],
+      "rhythm_jaccard": 0.571,
+      "pc_jaccard": 0.571,
+      "exact_note_jaccard": 0.5,
+      "n_attacks": [
+        5,
+        6
+      ]
+    },
+    {
+      "bars": [
+        5,
+        7
+      ],
+      "rhythm_jaccard": 0.571,
+      "pc_jaccard": 1.0,
+      "exact_note_jaccard": 0.636,
+      "n_attacks": [
+        5,
+        6
+      ]
+    },
+    {
+      "bars": [
+        6,
+        8
+      ],
+      "rhythm_jaccard": 0.714,
+      "pc_jaccard": 0.571,
+      "exact_note_jaccard": 0.667,
+      "n_attacks": [
+        6,
+        6
+      ]
+    },
+    {
+      "bars": [
+        7,
+        8
+      ],
+      "rhythm_jaccard": 0.5,
+      "pc_jaccard": 1.0,
+      "exact_note_jaccard": 0.833,
+      "n_attacks": [
+        6,
+        6
+      ]
+    }
+  ],
+  "repeats": {
+    "exact_voicing_sets_repeated": {
+      "(60, 71)": 2
+    },
+    "n_distinct_voicings": 41,
+    "n_distinct_pc_sets": 30,
+    "most_common_pc_sets": [
+      {
+        "pcs": [
+          "C",
+          "B"
+        ],
+        "n": 4
+      },
+      {
+        "pcs": [
+          "E",
+          "G",
+          "B"
+        ],
+        "n": 4
+      },
+      {
+        "pcs": [
+          "D",
+          "F",
+          "A"
+        ],
+        "n": 2
+      },
+      {
+        "pcs": [
+          "D",
+          "F",
+          "G"
+        ],
+        "n": 2
+      },
+      {
+        "pcs": [
+          "D",
+          "F"
+        ],
+        "n": 2
+      }
+    ]
+  },
+  "ending": {
+    "last_attack": {
+      "attack_id": 41,
+      "t": 15.75,
+      "bar": 8,
+      "pos": 14,
+      "notes": [
+        60,
+        71
+      ],
+      "n": 2,
+      "bass": 60,
+      "top": 71,
+      "span": 11,
+      "interval_set": [
+        11
+      ],
+      "doubled_pcs": [],
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "inversion": "root",
+      "root_in_bass": true,
+      "third_present": false,
+      "seventh_present": true
+    },
+    "last_bar": {
+      "attacks": [
+        14.0,
+        14.5,
+        15.0,
+        15.25,
+        15.5,
+        15.75
+      ],
+      "grid_bits": "0101010100010001",
+      "positions": [
+        0,
+        4,
+        8,
+        10,
+        12,
+        14
+      ],
+      "union": [
+        36,
+        47,
+        48,
+        52,
+        55,
+        59,
+        60,
+        64,
+        67,
+        71,
+        72,
+        76
+      ],
+      "pitch_classes": [
+        "C",
+        "E",
+        "G",
+        "B"
+      ],
+      "chord": "Cmaj7",
+      "chord_tone_ratio": 1.0,
+      "extension_ratio": 0.0,
+      "non_chord": [],
+      "bass_pcs": [
+        "C",
+        "B",
+        "B",
+        "C",
+        "B",
+        "C"
+      ],
+      "top_pcs": [
+        "C",
+        "E",
+        "E",
+        "G",
+        "B",
+        "B"
+      ],
+      "n_attacks": 6
+    },
+    "tail_attacks": [
+      {
+        "t": 14.0,
+        "notes": [
+          36,
+          60,
+          72
+        ]
+      },
+      {
+        "t": 14.5,
+        "notes": [
+          59,
+          71,
+          72,
+          76
+        ]
+      },
+      {
+        "t": 15.0,
+        "notes": [
+          71,
+          76
+        ]
+      },
+      {
+        "t": 15.25,
+        "notes": [
+          48,
+          67
+        ]
+      },
+      {
+        "t": 15.5,
+        "notes": [
+          47,
+          52,
+          55,
+          64,
+          71
+        ]
+      },
+      {
+        "t": 15.75,
+        "notes": [
+          60,
+          71
+        ]
+      }
+    ],
+    "final_notes": [
+      60,
+      71
+    ],
+    "final_pcs": [
+      "C",
+      "B"
+    ],
+    "last_two_rhythm": [
+      0,
+      4,
+      8,
+      10,
+      12,
+      14
+    ]
+  },
+  "controls": {
+    "random_rhythm_pair_jaccard_mean": 0.238,
+    "target_rhythm_pair_jaccard_mean": 0.587,
+    "random_voicing_span_mean": 11.17,
+    "target_span_mean": 17.98,
+    "random_voicing_chord_tone_mean": 0.499,
+    "target_chord_tone_mean": 0.949,
+    "rule_voicing_span_mean": 14.0,
+    "rule_voicing_chord_tone_mean": 0.581,
+    "human_jitter_10ms": {
+      "median_ms": 5.7,
+      "p90_ms": 13.5,
+      "frac_under_30ms": 1.0
+    },
+    "human_jitter_20ms": {
+      "median_ms": 13.8,
+      "p90_ms": 37.0,
+      "frac_under_30ms": 0.81
+    },
+    "target_raw_grid_residual": {
+      "median_ms": 3.0,
+      "p90_ms": 3.0,
+      "frac_under_30ms": 1.0
+    }
+  },
+  "chord_labels": {
+    "1": {
+      "root": "D",
+      "quality": "m7",
+      "chord_tones": [
+        "D",
+        "F",
+        "A",
+        "C"
+      ],
+      "extensions": [
+        "E"
+      ]
+    },
+    "2": {
+      "root": "D",
+      "quality": "m7",
+      "chord_tones": [
+        "D",
+        "F",
+        "A",
+        "C"
+      ],
+      "extensions": [
+        "E"
+      ]
+    },
+    "3": {
+      "root": "G",
+      "quality": "7",
+      "chord_tones": [
+        "G",
+        "B",
+        "D",
+        "F"
+      ],
+      "extensions": [
+        "A"
+      ]
+    },
+    "4": {
+      "root": "G",
+      "quality": "7",
+      "chord_tones": [
+        "G",
+        "B",
+        "D",
+        "F"
+      ],
+      "extensions": [
+        "A"
+      ]
+    },
+    "5": {
+      "root": "C",
+      "quality": "maj7",
+      "chord_tones": [
+        "C",
+        "E",
+        "G",
+        "B"
+      ],
+      "extensions": [
+        "A",
+        "D"
+      ]
+    },
+    "6": {
+      "root": "C",
+      "quality": "maj7",
+      "chord_tones": [
+        "C",
+        "E",
+        "G",
+        "B"
+      ],
+      "extensions": [
+        "A",
+        "D"
+      ]
+    },
+    "7": {
+      "root": "C",
+      "quality": "maj7",
+      "chord_tones": [
+        "C",
+        "E",
+        "G",
+        "B"
+      ],
+      "extensions": [
+        "A",
+        "D"
+      ]
+    },
+    "8": {
+      "root": "C",
+      "quality": "maj7",
+      "chord_tones": [
+        "C",
+        "E",
+        "G",
+        "B"
+      ],
+      "extensions": [
+        "A",
+        "D"
+      ]
+    }
+  }
+}

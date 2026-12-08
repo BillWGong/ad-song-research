@@ -1,0 +1,214 @@
+{
+  "experiment": "D",
+  "generated": "2026-12-07",
+  "target": {
+    "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/audio_material.mp3",
+    "sha256": "44c139d9ccd6096ce729ebee8109d57d40c00aef5beea6fe62796ad12008177e",
+    "md5": "c6289c44f81267ac6a5b0b99053c61ed",
+    "size": 289965
+  },
+  "grade_scale": {
+    "S": "直接确认原始 MIDI、作者或素材来源",
+    "A": "直接关联目标文件与某个历史软件、服务或资源包",
+    "B": "进一步缩小候选范围的独立技术证据",
+    "C": "只有技术相容性或间接关联的线索"
+  },
+  "candidates": [
+    {
+      "id": "C1",
+      "name": "Pangle 物料中心 AUDIO mock 默认素材（平台内部）",
+      "type": "platform_internal_asset",
+      "hypothesis": "目标文件是穿山甲 Renderer 物料中心的 AUDIO 类型 mock/预览默认素材，由平台作为演示资源维护，而非广告主上传的普通素材。",
+      "status": "supported",
+      "grade": "A",
+      "evidence_for": [
+        "E-D03: 1.0.553 renderer 的 mock 分支唯一引用 audio_material.mp3，URL 与目标完全一致",
+        "E-D04: 当前 1.0.2512 仍保留同一分支",
+        "E-D05: 1.0.542/1.0.550 也保留",
+        "E-D02: 目标文件在 2022-08-08 同时部署到国内/SG/VA 三桶",
+        "E-D06/E-D09: 2022-03-30 的 1.0.377 无音频；2023-07-25 的 1aff91 有音频"
+      ],
+      "evidence_against": [
+        "bundle 内 useMockData 默认 false，未发现设为 true 的代码路径；真实广告是否使用该文件仍未闭合",
+        "不能解释 B 站广告中该曲的具体触发路径（模板默认值/广告主复用/其他链路）"
+      ],
+      "next_test": "获取 2022-08 至 2022-12 的国内 renderer 构建或平台模板配置，确认 audio_material.mp3 在真实广告模板中的默认值地位。"
+    },
+    {
+      "id": "C2",
+      "name": "旧版 FFmpeg 2.0 + libmp3lame 3.98.2 转码链",
+      "type": "encoder_pipeline",
+      "hypothesis": "目标 MP3 由 FFmpeg lavf 55.10.100（2013-06-24/25 构建）调用 libmp3lame 3.98.2 一次性转码为 128 kbps CBR / 48 kHz 立体声。",
+      "status": "supported",
+      "grade": "B+",
+      "evidence_for": [
+        "E-D11: ID3 TSSE=Lavf55.10.100；Info 帧内偏移 197 也写入 Lavf55.10.100",
+        "E-D11: 尾部两个音频帧含 LAME3.98.2 + 0x55 填充（LAME tag 帧）",
+        "E-D11: 当前 FFmpeg 63 对照不写入 Info 帧编码器串，结构不同",
+        "E-D12: 同目录 mock 视频为 Lavf56.25.101 旧编码，2022-03-11 重传"
+      ],
+      "evidence_against": [
+        "编码器版本出现时间不等于编码时间；旧二进制可在多年后继续使用",
+        "无法仅凭编码器指纹区分在线服务、桌面软件或平台旧转码流程"
+      ],
+      "next_test": "收集同时具有 Lavf55.10.100 + LAME3.98.2 的公开样本或软件构建，比较变量帧/比特率/延迟等二级特征。"
+    },
+    {
+      "id": "C3",
+      "name": "SolMiRe（在线 MIDI→MP3 转换服务）",
+      "type": "online_conversion_service",
+      "hypothesis": "目标可能是 SolMiRe 使用 EAWPats 音色、128 kbps 立体声、混响/合唱设置转换出的 MP3。",
+      "status": "unresolved",
+      "grade": "B",
+      "evidence_for": [
+        "E-D14: SolMiRe 的 15 个 soundfont 中包含 EAWPats",
+        "E-D14: 支持 128 kbps Stereo、Reverb/Chorus、Tempo/Key",
+        "E-D14: 与目标‘EAWPATS acpiano + TiMidity 类引擎 + 混响/立体声’的能力完全相容"
+      ],
+      "evidence_against": [
+        "默认 soundfont 是 SGM V2.01，不是 EAWPats；需用户主动选择",
+        "没有取得任何 SolMiRe 输出 MP3（转换文件约 1 小时后删除，/uploads/* 无存档）",
+        "没有 SolMiRe 使用 FFmpeg/LAME 的文档、源码或服务器配置证据",
+        "无法用 Lavf55.10.100 + LAME3.98.2 指纹与 SolMiRe 绑定"
+      ],
+      "next_test": "寻找 2013-2015 年 SolMiRe 用户上传的转换成品（论坛/网盘/镜像），检查 TSSE/LAME/帧结构；若出现同一编码器指纹再升级。"
+    },
+    {
+      "id": "C4",
+      "name": "TiMidity++ + EAWPATS 的桌面/脚本渲染链",
+      "type": "desktop_or_script_pipeline",
+      "hypothesis": "目标 MIDI 用 TiMidity++ 类引擎 + EAWPATS acpiano 渲染为 WAV，再由旧 FFmpeg/LAME 编码。",
+      "status": "supported_partial",
+      "grade": "B",
+      "evidence_for": [
+        "实验 B/C 已验证 EAWPATS acpiano 与目标采样 10/10 同源（既有成果）",
+        "实验 B/C 已验证 TiMidity++ 2.15.0 起音最接近；FluidSynth 不符（既有成果）",
+        "E-D11: 目标 MP3 是 WAV/PCM 再编码形态，符合‘先渲染后编码’两段式流程"
+      ],
+      "evidence_against": [
+        "没有找到具体桌面软件产品名或版本",
+        "目标 48 kHz 采样率与 TiMidity 常见默认 44.1 kHz 不同，可能经过重采样"
+      ],
+      "next_test": "调查 2013 年前后同时内置 TiMidity++ 与 EAWPATS 的 Windows/Linux MIDI 播放器/转换器发行包，比较默认采样率与混响设置。"
+    },
+    {
+      "id": "C5",
+      "name": "广告模板/素材供应商的旧 BGM 库",
+      "type": "stock_or_template_library",
+      "hypothesis": "目标曲可能是某广告模板/素材供应商的旧 BGM 库中的 8 小节钢琴循环，被平台作为 mock 素材采用。",
+      "status": "unresolved",
+      "grade": "C",
+      "evidence_for": [
+        "E-D11/E-D12: 旧编码器指纹与 mock 资产包年代一致",
+        "目标结构为 8 小节、120 BPM、ii–V–I 的通用广告循环，符合素材库特征"
+      ],
+      "evidence_against": [
+        "没有任何供应商目录、文件名或授权记录",
+        "无法从公开侧检索到相同曲目"
+      ],
+      "next_test": "定向检索 2010-2015 年中文广告模板/音效素材站的钢琴 BGM 试听目录（不无差别扫描）。"
+    },
+    {
+      "id": "C6",
+      "name": "Noriaki 8039《Blue Moon》→《Piano No. 1》",
+      "type": "community_lead",
+      "hypothesis": "社区认为该曲来自 Noriaki 8039 的《Blue Moon》。",
+      "status": "deprioritized",
+      "grade": "C",
+      "evidence_for": [
+        "社区在 B 站视频描述中提出，称其评论区自 2023 年起有‘诡异/害怕’类评论"
+      ],
+      "evidence_against": [
+        "《Blue Moon》发行于 2023-05-19，晚于已知最早广告影像 2023-04-19",
+        "未取得音频做波形/结构比对"
+      ],
+      "next_test": "若可获得该曲试听，做 8 小节和声/旋律比对；仅作传播史候选。"
+    },
+    {
+      "id": "C7",
+      "name": "Games Station《Level 9 (Classic edition)》→《America》",
+      "type": "community_lead",
+      "hypothesis": "社区 2026-03-30 说法：该曲来自 Games Station 的《Level 9》。",
+      "status": "excluded_weak",
+      "grade": "C",
+      "evidence_for": [
+        "社区帖子提出"
+      ],
+      "evidence_against": [
+        "社区自查‘无重叠’",
+        "专辑疑为 AI 生成，缺乏可靠发行信息"
+      ],
+      "next_test": "不再优先；除非出现实体发行/版权记录。"
+    },
+    {
+      "id": "C8",
+      "name": "古筝曲《我如古城一般爱你》中的混入片段",
+      "type": "community_lead",
+      "hypothesis": "该古筝曲 1:27–1:30 混入本曲，可证明本曲更早存在。",
+      "status": "unresolved_lower_bound",
+      "grade": "C",
+      "evidence_for": [
+        "陈新《remember No.1》2024-12-31；2026-04-03 社区音频识别发现",
+        "可证明本曲不晚于 2024-12"
+      ],
+      "evidence_against": [
+        "发行晚于已知 2023-04-19 广告影像，不能提供更早来源",
+        "混入原因未知（采样/巧合/后期叠加）"
+      ],
+      "next_test": "取得该古筝曲工程/版权信息，确认混入片段的来源；优先级低。"
+    },
+    {
+      "id": "C9",
+      "name": "2019 年起源说",
+      "type": "community_lead",
+      "hypothesis": "有听众称 2019 年即听过本曲。",
+      "status": "unverified",
+      "grade": "C",
+      "evidence_for": [
+        "B 站视频标题 `[U|S?] \"广告の小曲\" (~2019/-2023)` 提及"
+      ],
+      "evidence_against": [
+        "无具体作品、链接、录音或可核验日期"
+      ],
+      "next_test": "寻找该说法的最早出处与具体广告/应用；否则不写入维基时间线。"
+    },
+    {
+      "id": "C10",
+      "name": "社区扒谱 MIDI（midishow 257671）",
+      "type": "transcription",
+      "hypothesis": "该 MIDI 可作为结构参考或检索种子。",
+      "status": "not_a_source",
+      "grade": "B",
+      "evidence_for": [
+        "E-D15: BPM 120、16 s、双钢琴轨，与既有分析一致"
+      ],
+      "evidence_against": [
+        "2026-08-25 由 小流汗黄豆 根据拂晓_Music 扒谱转成，不是原始 MIDI",
+        "下载需 3 积分/登录，未绕过"
+      ],
+      "next_test": "若获得授权下载，仅用于结构比对/旋律检索，不作为来源证据。"
+    }
+  ],
+  "excluded_or_deprioritized": [
+    {
+      "item": "FluidSynth 2.6.3 作为目标引擎",
+      "reason": "实验 C 已验证起音峰值比目标晚约 60 ms，不符（既有成果）",
+      "grade": "B"
+    },
+    {
+      "item": "立体声 SF2 采样变体解释目标宽度",
+      "reason": "实验 C 已否定：eawpats.sf2 579 条采样全部 mono（既有成果，ERRATA C-5）",
+      "grade": "B"
+    },
+    {
+      "item": "简单 Haas/固定延时解释立体声",
+      "reason": "实验 C 已否定：目标 M→S 可预测性 R²=0.139，无固定延时峰（ERRATA C-6b）",
+      "grade": "B"
+    },
+    {
+      "item": "SolMiRe 默认音色直接产出目标",
+      "reason": "默认 SGM V2.01，不是 EAWPats；需用户主动选择",
+      "grade": "C"
+    }
+  ]
+}

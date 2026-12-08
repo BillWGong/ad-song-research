@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-07",
+  "status": "recovery_and_local_priority_checks_complete; further_provenance_research_pending",
+  "files": [
+    {
+      "path": "experiments/F/CORRECTIONS.md",
+      "bytes": 690,
+      "sha256": "f7f49eaa757dbb9a5e4cff092bad0458f33c51380e837d38b92f7232f591fcf8"
+    },
+    {
+      "path": "experiments/F/EVIDENCE.md",
+      "bytes": 991,
+      "sha256": "4b21d8c684829edec49a9410ced565992c9cbc07cae34daae107b4d614886360"
+    },
+    {
+      "path": "experiments/F/GROUP_NOTE.md",
+      "bytes": 574,
+      "sha256": "9ae7919ff3c22deeaeef8d053c7dbc8c9b0d045388785ff6e818d0b45a376759"
+    },
+    {
+      "path": "experiments/F/RECOVERY.md",
+      "bytes": 3877,
+      "sha256": "19451ce7b1ffe2d5fd9a18264fe833b262a0c5e3a685f81b7ac5760570fe2c39"
+    },
+    {
+      "path": "experiments/F/FINDINGS.md",
+      "bytes": 345,
+      "sha256": "59e6e6e5ff7ab0c3e3d9384a01fb02c54fecbdb331d44f2dd0fb2fbf5893239c"
+    },
+    {
+      "path": "experiments/F/REPORT_F.md",
+      "bytes": 5152,
+      "sha256": "9e4089a55894afec69f395c3adb78a5fb2b6355bf55ed37445b4c40e47917cee"
+    },
+    {
+      "path": "experiments/F/BREAKTHROUGH.md",
+      "bytes": 981,
+      "sha256": "b9f0c180fdebe9ff0130fcdbc9dfed54516ca07329d7c35b467892eae49b97c6"
+    },
+    {
+      "path": "experiments/F/search_log.md",
+      "bytes": 469,
+      "sha256": "84c26bac5eea3ef23ef02c3f297d1562d76229c847b3cb5b660a71bf48ecb91f"
+    },
+    {
+      "path": "experiments/F/tools/freepd_download.py",
+      "bytes": 1546,
+      "sha256": "39f0f577231294d8b080cfef43ceb26000ae20cea996d0da47a53ea916c2d1fe"
+    },
+    {
+      "path": "experiments/F/tools/batch_match.py",
+      "bytes": 2071,
+      "sha256": "57874571298a3e10cd14a9851b69ae38b4d93b39649afc02d42fb249236f5a82"
+    },
+    {
+      "path": "experiments/F/tools/bili_space.py",
+      "bytes": 2502,
+      "sha256": "08379d565709f12221b0d1d0d86b8a19c36ecd9a4300af8720d3f06666f3bff9"
+    },
+    {
+      "path": "experiments/F/tools/verify_prior_top.py",
+      "bytes": 1283,
+      "sha256": "5e3aae19b07a087dae003f1dbcfbce3ee981e45f3d0d2dd82013e0fa4f9050fa"
+    },
+    {
+      "path": "experiments/F/tools/finalize_recovery.py",
+      "bytes": 10101,
+      "sha256": "8d3011d52c008c57bca1ef28d76c696a079f39c74965ecb46cb0a8476b600a2e"
+    },
+    {
+      "path": "experiments/F/tools/bili_batch.py",
+      "bytes": 4945,
+      "sha256": "2c4761f60999b5da19fc2154e099a9c29f259820e98e3e59cdcccc08a5fe7457"
+    },
+    {
+      "path": "experiments/F/tools/recover_f.py",
+      "bytes": 2498,
+      "sha256": "98bfb22309ed49b01f21791ae3481534412a4f65554def29c300e5b804f84326"
+    },
+    {
+      "path": "experiments/F/tools/vfine_download.py",
+      "bytes": 1970,
+      "sha256": "ebf2aecfa701cbce12c0786e79c9903c24088c9eb6eafac15446132a9619dec0"
+    },
+    {
+      "path": "experiments/F/tools/match_audio.py",
+      "bytes": 8612,
+      "sha256": "ce77c740300937c6159565f6f5c48c94df4768bb40c37efdbb97cc85ce1cfd11"
+    },
+    {
+      "path": "experiments/F/tools/verify_conflict_detail.py",
+      "bytes": 1729,
+      "sha256": "804dceaf50de6a4161c50b5e0e6cd338f133c095c634120aed14f8e68860238e"
+    },
+    {
+      "path": "experiments/F/tools/sting_match.py",
+      "bytes": 3419,
+      "sha256": "e7b2521dffdf78b8deb54b3b268243be23e02d2f9d4c2eefe001d42d44e2e978"
+    },
+    {
+      "path": "experiments/F/tools/bili_search.py",
+      "bytes": 3323,
+      "sha256": "f51e0cad5cb8847110017dfb21944519ac5ae1cc380be84808bed2a4f8528f5b"
+    },
+    {
+      "path": "experiments/F/tools/verify_recovery.py",
+      "bytes": 3004,
+      "sha256": "5d16f9d49cd8d71fabf8528b9c84183181b8d8429fd2dd8e0cddda831064ba7c"
+    },
+    {
+      "path": "results/expF/recovery/prior_top_recheck.json",
+      "bytes": 2618,
+      "sha256": "a0818c12b38fd9728b2a56f300d2617830d7dcb9a465a415c2c7c9a4d55efa74"
+    },
+    {
+      "path": "results/expF/recovery/controls.json",
+      "bytes": 442,
+      "sha256": "caeab73b3bbfa9b75c941f021b699cb29bc5ac4af7cec5fe655734bc242582b0"
+    },
+    {
+      "path": "results/expF/recovery/ranked_candidates.csv",
+      "bytes": 10983,
+      "sha256": "379a0e2afb7ea353c0121ccce3b439aaab2f225653669f9d75587066a2f88471"
+    },
+    {
+      "path": "results/expF/recovery/trae_log_presence.json",
+      "bytes": 998,
+      "sha256": "93aabebd1c51829a758f6822a2f54e8833649a0e2ea1f79ef29f5bec3f9c5cd6"
+    },
+    {
+      "path": "results/expF/recovery/versions.json",
+      "bytes": 398,
+      "sha256": "f922f921ec382f06cd11cd2e349fca3bfa6b03f5f6b18d347dd544b91bf4500e"
+    },
+    {
+      "path": "results/expF/recovery/new_short_scan.jsonl",
+      "bytes": 10756,
+      "sha256": "ca757aa70064124a53e130db3741cb646b0783b4789546ea5236122537c82dda"
+    },
+    {
+      "path": "results/expF/recovery/spectrum_79.97.png",
+      "bytes": 370944,
+      "sha256": "4e6cdcbd2b06a660eb2201d601273943e1b400218dc8bb59af42ffa9d84d96a9"
+    },
+    {
+      "path": "results/expF/recovery/channel_check.json",
+      "bytes": 417,
+      "sha256": "eb0e6af82ccc9ab13aec9b9969e85482fe51e9f6f3400ac7fa623e666afba7e3"
+    },
+    {
+      "path": "results/expF/recovery/conflict_38.220625_target.wav",
+      "bytes": 16044,
+      "sha256": "45ddb894e15485fcbb9ae77796c90eb94c5cdb4f34f6940a9052b1456b8e6ba2"
+    },
+    {
+      "path": "results/expF/recovery/conflict.json",
+      "bytes": 1111,
+      "sha256": "974d11b061cd8109ee6f7426cf462516db75a0db64ec5f22e054b64937bb0a38"
+    },
+    {
+      "path": "results/expF/recovery/conflict_detail.json",
+      "bytes": 2535,
+      "sha256": "3d07e97db729e81344ccc04a56b809f5c7f95733589d96756a4f3f273baa51dd"
+    },
+    {
+      "path": "results/expF/recovery/inventory.json",
+      "bytes": 85381,
+      "sha256": "ff86fc6bcb313298ec6832af3d0be0628bf02026091043e8936f203669d585f1"
+    },
+    {
+      "path": "results/expF/recovery/conflict_79.97_target.wav",
+      "bytes": 16044,
+      "sha256": "45ddb894e15485fcbb9ae77796c90eb94c5cdb4f34f6940a9052b1456b8e6ba2"
+    },
+    {
+      "path": "results/expF/recovery/musicshop_existing.json",
+      "bytes": 544,
+      "sha256": "2e49af8c00c947e78de54a316910238699e4c00165becd814b405ae64d9c88f7"
+    },
+    {
+      "path": "results/expF/recovery/conflict_38.220625_video.wav",
+      "bytes": 16044,
+      "sha256": "0d21a2bc1d627df71c67dcab39f5ea3a01c87ade53d0e6f665581702fb243252"
+    },
+    {
+      "path": "results/expF/recovery/spectrum_38.220625.png",
+      "bytes": 370664,
+      "sha256": "eca0da87a3d688b265613120e07447da33666279550eacdaacc7e7a56a6a8c8a"
+    },
+    {
+      "path": "results/expF/recovery/conflict_79.97_video.wav",
+      "bytes": 16044,
+      "sha256": "1e1b5b66c3834b1fad71a301d7c9f8dcfe492923d1d451f7d916a481afa9fad3"
+    }
+  ]
+}

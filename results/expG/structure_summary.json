@@ -1,0 +1,84 @@
+{
+  "events": 153,
+  "grid_median_abs_error_ms": 21.000000000000796,
+  "within_60ms": 146,
+  "comparison": [
+    {
+      "bars": [
+        1,
+        2
+      ],
+      "exact": 4,
+      "union": 34,
+      "lowest": [
+        38,
+        38
+      ]
+    },
+    {
+      "bars": [
+        3,
+        4
+      ],
+      "exact": 8,
+      "union": 33,
+      "lowest": [
+        43,
+        43
+      ]
+    },
+    {
+      "bars": [
+        5,
+        6
+      ],
+      "exact": 5,
+      "union": 32,
+      "lowest": [
+        36,
+        36
+      ]
+    },
+    {
+      "bars": [
+        5,
+        7
+      ],
+      "exact": 6,
+      "union": 29,
+      "lowest": [
+        36,
+        36
+      ]
+    },
+    {
+      "bars": [
+        6,
+        8
+      ],
+      "exact": 7,
+      "union": 32,
+      "lowest": [
+        36,
+        36
+      ]
+    },
+    {
+      "bars": [
+        7,
+        8
+      ],
+      "exact": 6,
+      "union": 31,
+      "lowest": [
+        36,
+        36
+      ]
+    }
+  ],
+  "last_group": [
+    60,
+    71
+  ],
+  "last_grid": 63
+}

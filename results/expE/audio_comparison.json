@@ -1,0 +1,123 @@
+{
+  "sample_rate": 8000,
+  "method": "mono 8 kHz; FFT normalized cross-correlation; 12-bin chroma STFT (n=2048, hop=256), per-frame L2 normalisation, sliding mean cosine",
+  "files": {
+    "target": {
+      "path": "experiments/E/raw/target_8k.wav",
+      "duration_s": 18.073
+    },
+    "game_mock": {
+      "path": "experiments/E/raw/game_8k.wav",
+      "duration_s": 127.524
+    },
+    "official_cg": {
+      "path": "experiments/E/raw/wanmei_8k.wav",
+      "duration_s": 126.827
+    },
+    "dameng_mv": {
+      "path": "experiments/E/raw/wanmei_mv_8k.wav",
+      "duration_s": 320.574
+    },
+    "ad_compilation_2023": {
+      "path": "experiments/E/raw/bili_comp_8k.wav",
+      "duration_s": 96.235
+    }
+  },
+  "results": [
+    {
+      "a": "target",
+      "b": "game_mock",
+      "wave_ncc_max": 0.0112,
+      "wave_lag_s": 76.225,
+      "chroma_max_mean_cosine": 0.7407,
+      "chroma_best_offset_s": 73.54,
+      "chroma_status": "ok"
+    },
+    {
+      "a": "target",
+      "b": "official_cg",
+      "wave_ncc_max": 0.0108,
+      "wave_lag_s": 75.6025,
+      "chroma_max_mean_cosine": 0.7407,
+      "chroma_best_offset_s": 73.47,
+      "chroma_status": "ok"
+    },
+    {
+      "a": "target",
+      "b": "dameng_mv",
+      "wave_ncc_max": 0.0097,
+      "wave_lag_s": 235.0241,
+      "chroma_max_mean_cosine": 0.6935,
+      "chroma_best_offset_s": 93.95,
+      "chroma_status": "ok"
+    },
+    {
+      "a": "target",
+      "b": "ad_compilation_2023",
+      "wave_ncc_max": -0.0203,
+      "wave_lag_s": -13.3769,
+      "chroma_max_mean_cosine": 0.6926,
+      "chroma_best_offset_s": 7.36,
+      "chroma_status": "ok"
+    },
+    {
+      "a": "game_mock",
+      "b": "official_cg",
+      "wave_ncc_max": 0.9425,
+      "wave_lag_s": 0.0745,
+      "chroma_max_mean_cosine": 0.9707,
+      "chroma_best_offset_s": 0.38,
+      "chroma_status": "ok"
+    },
+    {
+      "a": "game_mock",
+      "b": "dameng_mv",
+      "wave_ncc_max": 0.0167,
+      "wave_lag_s": 254.715,
+      "chroma_max_mean_cosine": 0.7291,
+      "chroma_best_offset_s": 63.1,
+      "chroma_status": "ok"
+    },
+    {
+      "a": "game_mock",
+      "b": "ad_compilation_2023",
+      "wave_ncc_max": 0.0115,
+      "wave_lag_s": 6.8005,
+      "chroma_max_mean_cosine": 0.725,
+      "chroma_best_offset_s": 15.04,
+      "chroma_status": "ok"
+    },
+    {
+      "a": "official_cg",
+      "b": "dameng_mv",
+      "wave_ncc_max": 0.0162,
+      "wave_lag_s": 253.9435,
+      "chroma_max_mean_cosine": 0.7476,
+      "chroma_best_offset_s": 63.23,
+      "chroma_status": "ok"
+    },
+    {
+      "a": "official_cg",
+      "b": "ad_compilation_2023",
+      "wave_ncc_max": 0.0111,
+      "wave_lag_s": 6.726,
+      "chroma_max_mean_cosine": 0.725,
+      "chroma_best_offset_s": 14.98,
+      "chroma_status": "ok"
+    },
+    {
+      "a": "dameng_mv",
+      "b": "ad_compilation_2023",
+      "wave_ncc_max": 0.0071,
+      "wave_lag_s": -319.4819,
+      "chroma_max_mean_cosine": 0.6163,
+      "chroma_best_offset_s": 73.09,
+      "chroma_status": "ok"
+    }
+  ],
+  "notes": {
+    "game_vs_official": "High waveform NCC and chroma confirm mock game.mp4 is a re-encode of the official 天华职业CG.",
+    "target_vs_others": "Near-zero waveform NCC: target audio is not the same recording as any checked video/MV.",
+    "chroma_caveat": "Chroma similarity alone is not provenance; target vs official CG chroma is moderate but waveform is near zero."
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "file": "control_ffmpeg_current.mp3",
+  "size": 48812,
+  "md5": "2460b20fdf0d51c1126f924803298c84",
+  "sha256": "036c426bfa8a8db7888dfcc8fe906d45bce2998df1832652ea995b53ce7c3ed0",
+  "id3v2": {
+    "version": [
+      4,
+      0
+    ],
+    "flags": 0,
+    "size": 34,
+    "tags": {
+      "TSSE": "Lavf63.1.102"
+    }
+  },
+  "id3v1": false,
+  "first_frame": {
+    "offset": 44,
+    "bitrate": 128000,
+    "sample_rate": 48000,
+    "padding": 0,
+    "channel_mode": "mono",
+    "frame_length": 384,
+    "crc": false
+  },
+  "xing": {
+    "tag": "Info",
+    "flags": 15,
+    "frames": 126,
+    "bytes": 48768,
+    "toc": [
+      0,
+      6,
+      8,
+      10,
+      14,
+      16,
+      18,
+      20,
+      24,
+      26,
+      28,
+      30,
+      34,
+      36,
+      38,
+      40,
+      44,
+      46,
+      48,
+      50,
+      54,
+      56,
+      58,
+      60,
+      64,
+      66,
+      68,
+      72,
+      74,
+      76,
+      78,
+      82,
+      84,
+      86,
+      88,
+      92,
+      94,
+      96,
+      98,
+      102,
+      104,
+      106,
+      108,
+      112,
+      114,
+      116,
+      118,
+      122,
+      124,
+      126,
+      131,
+      133,
+      135,
+      137,
+      141,
+      143,
+      145,
+      147,
+      151,
+      153,
+      155,
+      157,
+      161,
+      163,
+      165,
+      167,
+      171,
+      173,
+      175,
+      177,
+      181,
+      183,
+      185,
+      187,
+      191,
+      193,
+      195,
+      199,
+      201,
+      203,
+      205,
+      209,
+      211,
+      213,
+      215,
+      219,
+      221,
+      223,
+      225,
+      229,
+      231,
+      233,
+      235,
+      239,
+      241,
+      243,
+      245,
+      249,
+      251,
+      253
+    ],
+    "quality": 0
+  },
+  "frame_count": 127,
+  "frame_bytes": 48768,
+  "trailing_bytes": 0,
+  "duration_est_s": 3.048,
+  "last_frame": {
+    "offset": 48428,
+    "bitrate": 128000,
+    "sample_rate": 48000,
+    "padding": 0,
+    "channel_mode": "mono",
+    "frame_length": 384,
+    "crc": false
+  },
+  "lame_strings": [
+    {
+      "offset": 6042,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 6424,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 7192,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 9880,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 12575,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 12952,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 15647,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 16024,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 16792,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 19480,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 22175,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 22552,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 25247,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 25624,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 26392,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 29080,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 31775,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 32152,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 34847,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 35224,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 35992,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 38680,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 41375,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 41752,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 44447,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 44824,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 45592,
+      "string": "LAME4.0"
+    },
+    {
+      "offset": 48458,
+      "string": "LAME4.0"
+    }
+  ]
+}

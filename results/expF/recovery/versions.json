@@ -1,0 +1,8 @@
+{
+  "old": "<CODEX_WORK>/work/bili_277_audio.m4s",
+  "old_sha256": "586dfd0fc16c8e379d1a5b98bd4d830501e928ebb7ceae74a9ad6632cca7d185",
+  "new_sha256": "2753c658297cc73403a46666d852161cb62abd2a402a3c16d1919188ae5b2ea0",
+  "old_duration": 96.23475,
+  "new_duration": 96.23475,
+  "zero_lag_audio_cosine": 0.9977265270053858
+}

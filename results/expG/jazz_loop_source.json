@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Jazz Loop.cps",
+    "block": "block_118.bin",
+    "sha256": "7cdb5ad02c0acb66c6c14f2a2eebb7ba211d86e51e8c9bc755aacb8c01c0ac7b",
+    "installer_entry": 396,
+    "filetime_low": 4234254336,
+    "filetime_high": 30474384,
+    "chord_blocks": [
+      "key=2\nvariant=30\ninversion=0\nbass=10\nautoBass=true\nbassOctave=false\nlen=48\n",
+      "key=7\nvariant=35\ninversion=0\nbass=8\nautoBass=true\nbassOctave=false\nlen=48\n",
+      "key=0\nvariant=31\ninversion=0\nbass=10\nautoBass=true\nbassOctave=false\nlen=48\n",
+      "key=9\nvariant=33\ninversion=0\nbass=10\nautoBass=true\nbassOctave=false\nlen=48\n"
+    ]
+  },
+  {
+    "name": "305.cms",
+    "block": "block_333.bin",
+    "sha256": "2adb7b314c98cbaf2c78b183282534527504520cc17470ad6d5bb70c00182cc6",
+    "installer_entry": 614,
+    "filetime_low": 4158083072,
+    "filetime_high": 30599868
+  }
+]

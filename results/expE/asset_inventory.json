@@ -1,0 +1,2145 @@
+{
+  "experiment": "E",
+  "generated": "2026-12-07",
+  "target": {
+    "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/audio_material.mp3",
+    "sha256": "44c139d9ccd6096ce729ebee8109d57d40c00aef5beea6fe62796ad12008177e",
+    "md5": "c6289c44f81267ac6a5b0b99053c61ed"
+  },
+  "categories": {
+    "mock_branch": "assets returned by the Material Center mock switch",
+    "mock_demo_creative": "assets referenced by the built-in demo creative object (1.0.317/1.0.377)",
+    "ui_static": "renderer UI/interaction assets in the same CDN directories (not mock materials)",
+    "digital_human_ui": "v3 APNG digital-human UI defaults (not audio)",
+    "provenance_reference": "upstream/reference files used for provenance checks"
+  },
+  "assets": [
+    {
+      "id": "E-A01",
+      "category": "mock_branch",
+      "name": "audio_material.mp3",
+      "role": "AUDIO media-type placeholder returned by Ce() when useMockData=true",
+      "code_reference": "0b9824: Ce() -> case dt.AUDIO: return 'https://'+n+'/static/audio_material.mp3'",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/audio_material.mp3",
+      "local_file": "experiments/D/raw/sg_audio_material.mp3",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "audio/mpeg",
+        "content_length": 289965,
+        "etag": "\"c6289c44f81267ac6a5b0b99053c61ed\"",
+        "last_modified": "Mon, 08 Aug 2022 11:33:55 GMT",
+        "content_md5": "xiicRPgSZ6xqWwuZBTxh7Q==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "c6289c44f81267ac6a5b0b99053c61ed",
+        "sha256": "44c139d9ccd6096ce729ebee8109d57d40c00aef5beea6fe62796ad12008177e"
+      },
+      "size_bytes": 289965,
+      "media": {
+        "format_name": "mp3",
+        "duration_s": 18.084,
+        "bit_rate": 128274,
+        "format_tags": {
+          "encoder": "Lavf55.10.100"
+        },
+        "audio": {
+          "codec": "mp3",
+          "sample_rate": 48000,
+          "channels": 2,
+          "bit_rate": 128000,
+          "duration_s": 18.084,
+          "tags": {}
+        }
+      },
+      "provenance": {
+        "status": "unknown_upstream",
+        "evidence_ids": [
+          "E-E01",
+          "E-E02",
+          "E-E11",
+          "E-E12"
+        ],
+        "notes": "No pre-2022-08 copy found; no upstream asset package identified."
+      },
+      "notes": "Target file. Single audio reference in every v1 build that has AUDIO. No title/artist metadata; ID3 TSSE=Lavf55.10.100; LAME3.98.2 LAME-tag frames."
+    },
+    {
+      "id": "E-A02",
+      "category": "mock_branch",
+      "name": "game.mp4",
+      "role": "VIDEO media-type placeholder returned by Ce() when useMockData=true",
+      "code_reference": "0b9824: Ce() -> case dt.VIDEO: return 'http://'+n+'/vendor/images/game.mp4'",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/vendor/images/game.mp4",
+      "local_file": "experiments/D/raw/mock_game.mp4",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "video/mp4",
+        "content_length": 66406909,
+        "etag": "\"847ba7af9a759e958f01701144ada633\"",
+        "last_modified": "Fri, 11 Mar 2022 15:59:52 GMT",
+        "content_md5": "hHunr5p1npWPAXARRK2mMw==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "847ba7af9a759e958f01701144ada633",
+        "sha256": "b47a5df7447bef60f5667b82f93a589b4bc979b53e13ad708ad86d562887e2f1"
+      },
+      "size_bytes": 66406909,
+      "media": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration_s": 127.524,
+        "bit_rate": 4165924,
+        "format_tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf56.25.101"
+        },
+        "video": {
+          "codec": "h264",
+          "width": 1920,
+          "height": 1080,
+          "profile": "High",
+          "nb_frames": "3185",
+          "duration_s": 127.4,
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler"
+          }
+        },
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 44100,
+          "channels": 2,
+          "bit_rate": 127999,
+          "duration_s": 127.524,
+          "tags": {
+            "language": "eng",
+            "handler_name": "SoundHandler"
+          }
+        }
+      },
+      "provenance": {
+        "status": "verified_upstream",
+        "upstream": "https://webdownload.wmupd.com/webdownload/client/zx_thcg_0102.mp4",
+        "upstream_page": "https://zx.wanmei.com/appreciate/video/20200102/221637.shtml",
+        "evidence_ids": [
+          "E-E20",
+          "E-E21",
+          "E-E22"
+        ],
+        "notes": "Waveform NCC 0.9425 at +0.0745 s; chroma 0.9604; same scenes. B-level sibling provenance, not audio provenance."
+      },
+      "notes": "127.52 s 1080p H.264/AAC re-encode of the official 新诛仙手游 天华职业CG (126.96 s, 720x576). Demo metadata says 29.861 s / 2,356,696 bytes / MD5 37e40f... (stale or earlier cut)."
+    },
+    {
+      "id": "E-A03",
+      "category": "mock_branch",
+      "name": "icon.png",
+      "role": "IMAGE APP_ICON/DYNAMIC_ICON placeholder returned by Ce()",
+      "code_reference": "0b9824: Ce() -> case dt.IMAGE: APP_ICON|DYNAMIC_ICON -> 'https://'+n+'/static/icon.png'",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/icon.png",
+      "local_file": "experiments/E/raw/static_icon.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 7796,
+        "etag": "\"2c756aaf54a1c443cd327443d6778a31\"",
+        "last_modified": "Fri, 11 Mar 2022 04:25:04 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "2c756aaf54a1c443cd327443d6778a31",
+        "sha256": "82a2cd4bd7c4f9349b6ad78ff21f3a428bdacf94ec17ae72e82fa4c1da4d1aac"
+      },
+      "size_bytes": 7796,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 840,
+          "height": 870,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "platform_brand_asset",
+        "evidence_ids": [
+          "E-E23"
+        ],
+        "notes": "Visually identified as Pangle logo; no third-party upstream."
+      },
+      "notes": "840x870 Pangle/穿山甲 logo (four bars + wordmark). Last-Modified 2022-03-11 04:25:04 GMT. Not an advertiser asset."
+    },
+    {
+      "id": "E-A04",
+      "category": "mock_branch",
+      "name": "PROPERTY CALC_COLOR value",
+      "role": "mock value (not a file)",
+      "code_reference": "0b9824: case dt.PROPERTY: i===ft.CALC_COLOR -> '[200, 122, 133]'",
+      "value": "[200, 122, 133]",
+      "provenance": {
+        "status": "synthetic_placeholder",
+        "notes": "Mock colour value, not a file."
+      },
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "id": "E-A05",
+      "category": "mock_branch",
+      "name": "PROPERTY CALC_GRADIENT_COLOR value",
+      "role": "mock value (not a file)",
+      "code_reference": "0b9824: case dt.PROPERTY: i===ft.CALC_GRADIENT_COLOR -> gradient array",
+      "value": "[\"linear-gradient\",\"to right\",\"rgb(17,8,53)\",\"rgb(255,99,99)\"]",
+      "provenance": {
+        "status": "synthetic_placeholder",
+        "notes": "Mock gradient value, not a file."
+      },
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "id": "E-A06",
+      "category": "mock_branch",
+      "name": "TEXT value",
+      "role": "mock value (not a file)",
+      "code_reference": "0b9824: case dt.TEXT: return '物料中心文本物料'",
+      "value": "物料中心文本物料",
+      "provenance": {
+        "status": "synthetic_placeholder",
+        "notes": "Chinese test string used as mock text material."
+      },
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "id": "E-B01",
+      "category": "mock_demo_creative",
+      "name": "game.mp4 (demo creative reference)",
+      "role": "video_url in demo creative object j (1.0.317/1.0.377)",
+      "code_reference": "a1aa15: j.dynamic_creative.video.video_url = 'http://'+g.b+'/obj/ad-pattern/vendor/images/game.mp4'",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/vendor/images/game.mp4",
+      "local_file": "experiments/D/raw/mock_game.mp4",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "video/mp4",
+        "content_length": 66406909,
+        "etag": "\"847ba7af9a759e958f01701144ada633\"",
+        "last_modified": "Fri, 11 Mar 2022 15:59:52 GMT",
+        "content_md5": "hHunr5p1npWPAXARRK2mMw==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "847ba7af9a759e958f01701144ada633",
+        "sha256": "b47a5df7447bef60f5667b82f93a589b4bc979b53e13ad708ad86d562887e2f1"
+      },
+      "size_bytes": 66406909,
+      "media": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration_s": 127.524,
+        "bit_rate": 4165924,
+        "format_tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf56.25.101"
+        },
+        "video": {
+          "codec": "h264",
+          "width": 1920,
+          "height": 1080,
+          "profile": "High",
+          "nb_frames": "3185",
+          "duration_s": 127.4,
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler"
+          }
+        },
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 44100,
+          "channels": 2,
+          "bit_rate": 127999,
+          "duration_s": 127.524,
+          "tags": {
+            "language": "eng",
+            "handler_name": "SoundHandler"
+          }
+        }
+      },
+      "provenance": {
+        "status": "verified_upstream",
+        "duplicate_of": "E-A02",
+        "evidence_ids": [
+          "E-E20",
+          "E-E24",
+          "E-E36"
+        ],
+        "notes": "30 s variant hash 37e40f... not found publicly; original demo video host is internal."
+      },
+      "notes": "Demo metadata: size 2,356,696; duration 29.861; 1280x720; file_hash 37e40f9f577169d0e05293dced20e47c. The 29.861 s metadata matches the 2020 editor-mode demo video URL voffline.pstatp.com/audit/m/31962d00... (E-B16); the current object at this URL is a 66,406,909-byte / 127.52 s / 1920x1080 file (MD5 847ba7af9a759e958f01701144ada633), a later overwrite."
+    },
+    {
+      "id": "E-B02",
+      "category": "mock_demo_creative",
+      "name": "icon.png (demo creative reference)",
+      "role": "icon in demo creative object j",
+      "code_reference": "a1aa15: j.icon = 'https://'+g.b+'/obj/ad-pattern/static/icon.png'",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/icon.png",
+      "local_file": "experiments/E/raw/static_icon.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 7796,
+        "etag": "\"2c756aaf54a1c443cd327443d6778a31\"",
+        "last_modified": "Fri, 11 Mar 2022 04:25:04 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "2c756aaf54a1c443cd327443d6778a31",
+        "sha256": "82a2cd4bd7c4f9349b6ad78ff21f3a428bdacf94ec17ae72e82fa4c1da4d1aac"
+      },
+      "size_bytes": 7796,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 840,
+          "height": 870,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "platform_brand_asset",
+        "duplicate_of": "E-A03",
+        "evidence_ids": [
+          "E-E23"
+        ]
+      },
+      "notes": "Same Pangle logo as E-A03; demo app_name is '穿山甲App'."
+    },
+    {
+      "id": "E-B03",
+      "category": "mock_demo_creative",
+      "name": "shouji111.png",
+      "role": "DPA demo image (4x repeated in dpa_images)",
+      "code_reference": "a1aa15: dpa_images = ['https://'+g.b+'/obj/ad-pattern/static/images/shouji111.png', ...]",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/shouji111.png",
+      "local_file": "experiments/E/raw/static_images_shouji111.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 174701,
+        "etag": "\"fc3bcdc8be799f1b04591930c954ad61\"",
+        "last_modified": "Fri, 11 Mar 2022 04:25:07 GMT",
+        "content_md5": "/DvNyL55nxsEWRkwyVStYQ==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "fc3bcdc8be799f1b04591930c954ad61",
+        "sha256": "2667fb40b23efad3ee75fea9df72455f9bab75476719e40e0ff8075ade355aa0"
+      },
+      "size_bytes": 174701,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 690,
+          "height": 388,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "third_party_stock_or_demo",
+        "evidence_ids": [
+          "E-E25"
+        ],
+        "notes": "No upstream URL or EXIF; likely copied from an e-commerce listing."
+      },
+      "notes": "690x388 product photo of three smartphones (iPhone/OPPO/Huawei style). Generic name shouji111 = 'phone 111'. Stock/e-commerce demo image; no metadata."
+    },
+    {
+      "id": "E-B04",
+      "category": "mock_demo_creative",
+      "name": "img_placeholder.png",
+      "role": "default image placeholder (m = imageBase + 'img_placeholder.png')",
+      "code_reference": "a1aa15: m=b+'img_placeholder.png'; image:[{url:m,...}]",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/img_placeholder.png",
+      "local_file": "experiments/E/raw/static_images_img_placeholder.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 303983,
+        "etag": "\"102383347077c8e424109ee7fbeedc62\"",
+        "last_modified": "Fri, 11 Mar 2022 04:25:06 GMT",
+        "content_md5": "ECODNHB3yOQkEJ7n++7cYg==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "102383347077c8e424109ee7fbeedc62",
+        "sha256": "53411bda9f5a1ae6171ee30f76a377c222c306e65d11ccc5113bd7b8f4f9ed8b"
+      },
+      "size_bytes": 303983,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 680,
+          "height": 380,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "third_party_stock_or_demo",
+        "evidence_ids": [
+          "E-E25"
+        ],
+        "notes": "No EXIF/upstream; stock-photo style."
+      },
+      "notes": "680x380 snowy mountain photo, used as the demo image. Generic stock placeholder."
+    },
+    {
+      "id": "E-B05",
+      "category": "mock_demo_creative",
+      "name": "recommend_app.png",
+      "role": "relative_recommend app icon (demo '小狐狸2')",
+      "code_reference": "a1aa15: v='//'+g.b+'/obj/ad-pattern/static/recommend_app.png'; relative_recommend[].icon.url=v",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/recommend_app.png",
+      "local_file": "experiments/E/raw/static_recommend_app.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 49173,
+        "etag": "\"8936e1708954850e35f64f280e7f6013\"",
+        "last_modified": "Fri, 11 Mar 2022 04:25:08 GMT",
+        "content_md5": "iTbhcIlUhQ419k8oDn9gEw==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "8936e1708954850e35f64f280e7f6013",
+        "sha256": "dbcd794a9d35549d81f238049f7dbc18683a7c7334d121b14aafb2da547e9b68"
+      },
+      "size_bytes": 49173,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 248,
+          "height": 248,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "third_party_app_icon",
+        "upstream": "Monument Valley app icon (ustwo games)",
+        "evidence_ids": [
+          "E-E26"
+        ],
+        "notes": "Visual identification only; no file-level source URL."
+      },
+      "notes": "248x248 icon visually identifiable as Monument Valley (ustwo games). Demo app_name '小狐狸2' is fake; icon is a real third-party game icon."
+    },
+    {
+      "id": "E-B06",
+      "category": "mock_demo_creative",
+      "name": "black.png",
+      "role": "cover_blur placeholder for demo video",
+      "code_reference": "a1aa15: cover_blur:'http://sf6-be-pack.pglstatp-toutiao.com/obj/ad-pattern/vendor/images/black.png'",
+      "url": "http://sf6-be-pack.pglstatp-toutiao.com/obj/ad-pattern/vendor/images/black.png",
+      "local_file": "experiments/E/raw/black.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 125,
+        "etag": "\"f1ea06860462fbedba24d9850058478a\"",
+        "last_modified": "Fri, 11 Mar 2022 15:59:51 GMT",
+        "content_md5": "8eoGhgRi++26JNmFAFhHig==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "f1ea06860462fbedba24d9850058478a",
+        "sha256": "2ea7dade067c0763f3555f342ee732346be670bd2c5b7d0cc50d01f05836e098"
+      },
+      "size_bytes": 125,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 500,
+          "height": 500,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "synthetic_placeholder",
+        "evidence_ids": [
+          "E-E27"
+        ]
+      },
+      "notes": "125-byte black image; UI placeholder."
+    },
+    {
+      "id": "E-B07",
+      "category": "mock_demo_creative",
+      "name": "game cover JPEG",
+      "role": "video.cover_url for demo video",
+      "code_reference": "a1aa15: video.cover_url = 'https://'+g.b+'/img/ad.union.api/4ed2b1ad2286d35c27e823dd09f68637~tplv-resize:690:0.jpeg'",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/img/ad.union.api/4ed2b1ad2286d35c27e823dd09f68637~tplv-resize:690:0.jpeg",
+      "local_file": "experiments/E/raw/game_cover.jpeg",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/jpeg",
+        "content_length": 63955,
+        "etag": null,
+        "last_modified": "Mon, 07 Dec 2026 13:42:17 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": null
+      },
+      "hashes": {
+        "md5": "9f95a666e252406e52b30d4082d29604",
+        "sha256": "c50cbad58d63d6c07dbdf9392f193ac564dcbcc43dcbd70ecf3b3ad1a5fee359"
+      },
+      "size_bytes": 63955,
+      "media": {
+        "format_name": "image2",
+        "duration_s": 0.04,
+        "bit_rate": 12791000,
+        "format_tags": {},
+        "video": {
+          "codec": "mjpeg",
+          "width": 690,
+          "height": 319,
+          "profile": "Baseline",
+          "nb_frames": null,
+          "duration_s": 0.04
+        }
+      },
+      "provenance": {
+        "status": "derived_from_sibling_video_candidate",
+        "evidence_ids": [
+          "E-E28"
+        ],
+        "notes": "Visual/format consistent with a frame of the 诛仙 CG; not hash-matched."
+      },
+      "notes": "690x319 cover image; likely derived from the game video. CDN image-processing path."
+    },
+    {
+      "id": "E-B08",
+      "category": "mock_demo_creative",
+      "name": "float-layer.png",
+      "role": "component_info demo image",
+      "code_reference": "a1aa15: component_info[].image_infos[].url = 'https://sf3-fe-tos.../static/images/float-layer.png'",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/float-layer.png",
+      "local_file": "experiments/E/raw/float-layer.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 166513,
+        "etag": "\"5fe8ff32bf55306cbe3a6b1a4e3d897c\"",
+        "last_modified": "Wed, 07 Apr 2021 05:09:16 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "5fe8ff32bf55306cbe3a6b1a4e3d897c",
+        "sha256": "7eaa46cc71d56b5378e162d5cdf5664f19d72d6f0bc2d0b84e64d58233b58687"
+      },
+      "size_bytes": 166513,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 331,
+          "height": 430,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_demo_ui",
+        "evidence_ids": [
+          "E-E27"
+        ]
+      },
+      "notes": "Demo promo float layer; UI asset."
+    },
+    {
+      "id": "E-B09",
+      "category": "mock_demo_creative",
+      "name": "temai product image 1",
+      "role": "live_room_data.product_infos[0].image",
+      "code_reference": "a1aa15: live_room_data.product_infos[0].image = 'https://'+g.b+'/obj/temai/5fee3ed947e01b894bbeea043101626ewww750-668'",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/temai/5fee3ed947e01b894bbeea043101626ewww750-668",
+      "local_file": "experiments/E/raw/temai_5fee3ed947e01b894bbeea043101626ewww750-668",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/jpeg",
+        "content_length": 189375,
+        "etag": "\"5fee3ed947e01b894bbeea043101626e\"",
+        "last_modified": "Wed, 27 Jul 2022 01:44:44 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "5fee3ed947e01b894bbeea043101626e",
+        "sha256": "e6bbc4aca32bfd43fda36e3f8ab9b05ac5f95fd44b28ab0ff7a4aec6a2d3aa98"
+      },
+      "size_bytes": 189375,
+      "media": {
+        "format_name": "jpeg_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "mjpeg",
+          "width": 750,
+          "height": 668,
+          "profile": "Baseline",
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "third_party_ecommerce",
+        "evidence_ids": [
+          "E-E29"
+        ]
+      },
+      "notes": "E-commerce product image (dried fish). Third-party Temai asset; no link to audio."
+    },
+    {
+      "id": "E-B10",
+      "category": "mock_demo_creative",
+      "name": "temai product image 2",
+      "role": "live_room_data.product_infos[1].image",
+      "code_reference": "a1aa15: live_room_data.product_infos[1].image = 'https://'+g.b+'/obj/temai/f7635051ff345c188b2887b606106dfdwww800-800'",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/temai/f7635051ff345c188b2887b606106dfdwww800-800",
+      "local_file": "experiments/E/raw/temai_f7635051ff345c188b2887b606106dfdwww800-800",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/jpeg",
+        "content_length": 428190,
+        "etag": "\"f7635051ff345c188b2887b606106dfd\"",
+        "last_modified": "Tue, 26 Jul 2022 10:36:48 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "f7635051ff345c188b2887b606106dfd",
+        "sha256": "4e450781365e861743fc6fb425385ae7329346c33dcfaafaf9f5d14475c511d0"
+      },
+      "size_bytes": 428190,
+      "media": {
+        "format_name": "jpeg_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "mjpeg",
+          "width": 800,
+          "height": 800,
+          "profile": "Baseline",
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "third_party_ecommerce",
+        "evidence_ids": [
+          "E-E29"
+        ]
+      },
+      "notes": "E-commerce product image (crab roe can). Third-party Temai asset."
+    },
+    {
+      "id": "E-B11",
+      "category": "mock_demo_creative",
+      "name": "Douyin avatar (demo live room)",
+      "role": "live_room_data.avata_url",
+      "code_reference": "a1aa15: live_room_data.avata_url",
+      "url": "https://p29-dy.byteimg.com/img/tos-cn-i-0813/282f98eed8fc4f51a8e20b00da4b2903~c5_168x168.webp?from=4010531038",
+      "local_file": null,
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 403,
+        "content_type": "application/json; charset=utf-8",
+        "content_length": 40,
+        "etag": null,
+        "last_modified": "Mon, 07 Dec 2026 13:55:29 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": null
+      },
+      "hashes": {
+        "md5": null,
+        "sha256": null
+      },
+      "size_bytes": 40,
+      "media": {},
+      "provenance": {
+        "status": "expired_external_url",
+        "evidence_ids": [
+          "E-E30"
+        ]
+      },
+      "notes": "HTTP 403 at retrieval (2026-12-07); signed/expired URL. Demo avatar for '耀琦优选'."
+    },
+    {
+      "id": "E-B12",
+      "category": "mock_demo_creative",
+      "name": "playable-mock index.html",
+      "role": "endcard of demo creative",
+      "code_reference": "a1aa15: video.endcard = 'http://'+g.b+'/obj/ad-pattern/mock/playable-mock/index.html?is_dynamic_iframe=1'",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/mock/playable-mock/index.html",
+      "local_file": "experiments/E/raw/mock_playable_index.html",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "content_length": 8785,
+        "etag": "\"2affe5c92abccf8ad90725a5198b13d9\"",
+        "last_modified": "Fri, 11 Mar 2022 04:24:23 GMT",
+        "content_md5": "Kv/lySq8z4rZByWlGYsT2Q==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "2affe5c92abccf8ad90725a5198b13d9",
+        "sha256": "88e373582db10edaca78f4c0f009c396dd3cbd891683164e0bf23a1f2ce41964"
+      },
+      "size_bytes": 8785,
+      "media": {},
+      "provenance": {
+        "status": "internal_mock_demo",
+        "evidence_ids": [
+          "E-E31"
+        ]
+      },
+      "notes": "Generic interactive-story playable template; 8.6 KB; no audio controls (type 4 absent). Loads playable-sdk.js from sf3-ttcdn-tos."
+    },
+    {
+      "id": "E-B13",
+      "category": "mock_demo_creative",
+      "name": "playable-mock index.js",
+      "role": "playable runtime for demo endcard",
+      "code_reference": "index.html <script src=index.js>",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/mock/playable-mock/index.js",
+      "local_file": "experiments/E/raw/mock_playable_index.js",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "application/javascript",
+        "content_length": 230764,
+        "etag": "\"afa6725881a8f0609a63bfa3f2d8e1f6\"",
+        "last_modified": "Fri, 11 Mar 2022 04:24:23 GMT",
+        "content_md5": "r6ZyWIGo8GCaY7+j8tjh9g==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "afa6725881a8f0609a63bfa3f2d8e1f6",
+        "sha256": "4ba95f63b5e18a8869d1fb55cb4619df2853618b378923d4cb7ceafc8fc6e1a9"
+      },
+      "size_bytes": 230764,
+      "media": {},
+      "provenance": {
+        "status": "internal_mock_demo",
+        "evidence_ids": [
+          "E-E31"
+        ]
+      },
+      "notes": "230 KB React/playable runtime; supports AUDIO type in generic preload/render code, but the demo controlMap contains only images and 2 s videos, no audio."
+    },
+    {
+      "id": "E-B14",
+      "category": "mock_demo_creative",
+      "name": "playable-mock video/poster assets",
+      "role": "2-second interactive-story clips referenced by controlMap",
+      "code_reference": "mock_playable_index.html window.playable.controlMap",
+      "children": [
+        {
+          "src": "834439afd46c180ffad9e89c300397ef.mp4",
+          "name": "剧情选择1-0.mp4",
+          "size": 76402,
+          "duration_s": 2.006,
+          "mime": "video/mp4",
+          "poster": "3df78a85bdcaa9b513e171ac16dd34c8.jpeg"
+        },
+        {
+          "src": "f39294ef94445c0dc035c83e5f9a6f4b.mp4",
+          "name": "1-0成功.mp4",
+          "size": 68802,
+          "duration_s": 2.006,
+          "mime": "video/mp4",
+          "poster": "97465342f6bceb7f3a221163d1db6775.jpeg"
+        }
+      ],
+      "notes": "Relative to the mock/playable-mock/ directory. No audio entries in controlMap.",
+      "provenance": {
+        "status": "internal_mock_demo",
+        "evidence_ids": [
+          "E-E31"
+        ]
+      },
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "id": "E-B15",
+      "category": "mock_demo_creative",
+      "name": "demo creative text/config",
+      "role": "mock value (not a file)",
+      "code_reference": "a1aa15: demo creative object j",
+      "value": {
+        "ad_id": "1621166703661095",
+        "app_name": "穿山甲App",
+        "button_text": "点击下载",
+        "title": "穿山甲，让全球app更有价值",
+        "description": "穿山甲，让全球app更有价值",
+        "source": "穿山甲",
+        "dpa_product_name": "瓜瓜龙英语趣味启蒙动画课",
+        "dpa_brand_name": "瓜瓜龙英语",
+        "developer_name": "北京昆仑万维之剑创业游戏科技股份有限公司",
+        "app_version": "5.21",
+        "long_phrase": [
+          "投放策略中台能够提供更多的动态文本信息，并提供给穿山甲接入使用",
+          "可以作为副标题，或者是较大空间的场景，多个组合使用"
+        ],
+        "short_phrase": [
+          "惊喜红包免费领",
+          "生活太好用了",
+          "好的东西一定要买",
+          "不能再便宜了",
+          "好好照顾自己的身体"
+        ],
+        "danmu": [
+          "abc",
+          "111111111111111111",
+          "lll",
+          "kkk"
+        ],
+        "color": "#CC00FF",
+        "activity_title": "皇室战争 新用户专享礼包"
+      },
+      "provenance": {
+        "status": "synthetic_placeholder",
+        "notes": "Mixed real brands (皇室战争, 瓜瓜龙, 昆仑万维) and placeholder strings; confirms hand-assembled demo data, not a coherent advertiser creative."
+      },
+      "fetched_at": "2026-12-07"
+    },
+    {
+      "id": "E-B16",
+      "category": "mock_demo_creative",
+      "name": "2020 editor-mode demo video (internal audit upload)",
+      "role": "original 29.861 s demo video referenced by renderer editor mode before game.mp4 migration",
+      "url": "http://voffline.pstatp.com/audit/m/31962d0000b1d49478bc42/?mosaickey=31962d0000b1d49478bc42",
+      "code_reference": "8c569b (2020-06-18): init(10001) demo creative video.video_url; video_duration 29.861",
+      "local_file": null,
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": null,
+        "error": "connection timeout; DNS resolves to private 10.8.9.202"
+      },
+      "hashes": {
+        "md5": null,
+        "sha256": null
+      },
+      "size_bytes": null,
+      "media": {
+        "duration_s": 29.861
+      },
+      "provenance": {
+        "status": "internal_private_unreachable",
+        "evidence_ids": [
+          "E-E36"
+        ],
+        "notes": "Internal audit host; no Wayback capture; exact video ID search returned no public copy. Its 29.861 s duration and 2,356,696-byte metadata were carried into later game.mp4 demo data (file_hash 37e40f9f577169d0e05293dced20e47c), showing asset migration and later overwrite."
+      },
+      "notes": "This is the strongest code-level link between the 2020 editor demo and the later Material Center mock package, but the file itself is not publicly retrievable."
+    },
+    {
+      "id": "E-C01",
+      "category": "ui_static",
+      "name": "baoxiang.png",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/baoxiang.png",
+      "local_file": "experiments/E/raw/static_baoxiang.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 54283,
+        "etag": "\"773f709df403963730d0c9f1b28e0eb6\"",
+        "last_modified": "Thu, 12 Aug 2021 05:31:58 GMT",
+        "content_md5": "dz9wnfQDljcw0Mnxso4Otg==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "773f709df403963730d0c9f1b28e0eb6",
+        "sha256": "35e2c3cbadba64173da63de71f52edf2f8246809b092fec6e4640d13b61b7dce"
+      },
+      "size_bytes": 54283,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 240,
+          "height": 207,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C02",
+      "category": "ui_static",
+      "name": "tiger-rect-1.gif",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/tiger-rect-1.gif",
+      "local_file": "experiments/E/raw/static_images_tiger-rect-1.gif",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/gif",
+        "content_length": 11366,
+        "etag": "\"d89eb7f595257b05a11bfea0b8ccff7d\"",
+        "last_modified": "Fri, 21 Jan 2022 06:11:23 GMT",
+        "content_md5": "2J639ZUlewWhG/6guMz/fQ==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "d89eb7f595257b05a11bfea0b8ccff7d",
+        "sha256": "0c798cb08d1505e7fc6c15b1b02c3e4698f4daaa7b0f835e919c6cd87150a3f3"
+      },
+      "size_bytes": 11366,
+      "media": {
+        "format_name": "gif",
+        "duration_s": 0.1,
+        "bit_rate": 909280,
+        "format_tags": {},
+        "video": {
+          "codec": "gif",
+          "width": 294,
+          "height": 288,
+          "profile": null,
+          "nb_frames": "1",
+          "duration_s": 0.1
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C03",
+      "category": "ui_static",
+      "name": "长按提示小手圆圈.png",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/%E9%95%BF%E6%8C%89%E6%8F%90%E7%A4%BA%E5%B0%8F%E6%89%8B%E5%9C%86%E5%9C%88.png",
+      "local_file": "experiments/E/raw/static_images_%E9%95%BF%E6%8C%89%E6%8F%90%E7%A4%BA%E5%B0%8F%E6%89%8B%E5%9C%86%E5%9C%88.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 51785,
+        "etag": "\"24b4d5e959e165ad105bd77f3d51af02\"",
+        "last_modified": "Thu, 21 Apr 2022 07:55:19 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "24b4d5e959e165ad105bd77f3d51af02",
+        "sha256": "cfd0e2021b656c4b5adb3fb5826d298bb456afbc077aa751fce4f1f9141688d0"
+      },
+      "size_bytes": 51785,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 392,
+          "height": 360,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C04",
+      "category": "ui_static",
+      "name": "slide_right_to_fullScreen.webp",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/slide_right_to_fullScreen.webp",
+      "local_file": "experiments/E/raw/static_images_slide_right_to_fullScreen.webp",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/webp",
+        "content_length": 846784,
+        "etag": "\"a493460fc04e4363d0c2a73d01124266\"",
+        "last_modified": "Mon, 24 Jan 2022 09:53:39 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "a493460fc04e4363d0c2a73d01124266",
+        "sha256": "b9e6041e275ed22a90f5719ae027012446058df4688cf126f967489b7fd5ee74"
+      },
+      "size_bytes": 846784,
+      "media": {
+        "format_name": "webp_anim",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "webp_anim",
+          "width": 750,
+          "height": 1624,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C05",
+      "category": "ui_static",
+      "name": "slide_right_to_fullScreen.gif",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/slide_right_to_fullScreen.gif",
+      "local_file": "experiments/E/raw/static_images_slide_right_to_fullScreen.gif",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/gif",
+        "content_length": 1090630,
+        "etag": "\"d8d2b505f0cf50d29efb51dc384a28e9\"",
+        "last_modified": "Mon, 24 Jan 2022 09:53:29 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "d8d2b505f0cf50d29efb51dc384a28e9",
+        "sha256": "74bcf1cb2551fff73b3d6cc664e42eddb4d096b23481eb81dcab4ad81b0a2adc"
+      },
+      "size_bytes": 1090630,
+      "media": {
+        "format_name": "gif",
+        "duration_s": 2.25,
+        "bit_rate": 3877795,
+        "format_tags": {},
+        "video": {
+          "codec": "gif",
+          "width": 750,
+          "height": 1624,
+          "profile": null,
+          "nb_frames": "75",
+          "duration_s": 2.25
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C06",
+      "category": "ui_static",
+      "name": "翻书动态动画.webp",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/%E7%BF%BB%E4%B9%A6%E5%8A%A8%E6%80%81%E5%8A%A8%E7%94%BB.webp",
+      "local_file": "experiments/E/raw/fanshu_anim.webp",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/webp",
+        "content_length": 518668,
+        "etag": "\"adf45926fedc6272fd18544f8855febf\"",
+        "last_modified": "Thu, 23 Dec 2021 08:51:20 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "adf45926fedc6272fd18544f8855febf",
+        "sha256": "3c5efb34618a3acde4dc870afe756702b5a6503ca293d44098e34d8176604440"
+      },
+      "size_bytes": 518668,
+      "media": {
+        "format_name": "webp_anim",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "webp_anim",
+          "width": 720,
+          "height": 1280,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C07",
+      "category": "ui_static",
+      "name": "翻书动态箭头.webp",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/%E7%BF%BB%E4%B9%A6%E5%8A%A8%E6%80%81%E7%AE%AD%E5%A4%B4.webp",
+      "local_file": "experiments/E/raw/fanshu_arrow.webp",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/webp",
+        "content_length": 80850,
+        "etag": "\"7e6ef7b158d60bb765e20167db78cf7b\"",
+        "last_modified": "Thu, 23 Dec 2021 08:51:20 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "7e6ef7b158d60bb765e20167db78cf7b",
+        "sha256": "eebdf807eda8c02e4651ef71bd6848c7df572ea4e161cbef04fd9b2feae7f7d5"
+      },
+      "size_bytes": 80850,
+      "media": {
+        "format_name": "webp_anim",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "webp_anim",
+          "width": 50,
+          "height": 50,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C08",
+      "category": "ui_static",
+      "name": "glass-swipe/fingerPointer.png",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/glass-swipe/fingerPointer.png",
+      "local_file": "experiments/E/raw/static_lotties_glass-swipe_fingerPointer.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 9908,
+        "etag": "\"c63b7aaf0a02f53746ca4d08b543312c\"",
+        "last_modified": "Wed, 05 Jan 2022 06:56:23 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "c63b7aaf0a02f53746ca4d08b543312c",
+        "sha256": "9a469fd5a51d6e119fcbe1c012b2699a3f969a6fa0550443c6c91d9132a45da5"
+      },
+      "size_bytes": 9908,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 225,
+          "height": 225,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C09",
+      "category": "ui_static",
+      "name": "glass-swipe/WaterBackground.png",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/glass-swipe/WaterBackground.png",
+      "local_file": "experiments/E/raw/static_lotties_glass-swipe_WaterBackground.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 195686,
+        "etag": "\"dbce1bfca797821e8c21c08fc9c14725\"",
+        "last_modified": "Wed, 05 Jan 2022 06:56:24 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "dbce1bfca797821e8c21c08fc9c14725",
+        "sha256": "5a116e505caf5e76a2806d6bb2c4c69dbbba879ae04618e80e83278b0208d236"
+      },
+      "size_bytes": 195686,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 680,
+          "height": 168,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C10",
+      "category": "ui_static",
+      "name": "glass-swipe/RectangleBackground.png",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/glass-swipe/RectangleBackground.png",
+      "local_file": "experiments/E/raw/static_lotties_glass-swipe_RectangleBackground.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 2779,
+        "etag": "\"2fab17ce812911d6a058418d0383998b\"",
+        "last_modified": "Wed, 05 Jan 2022 06:56:23 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "2fab17ce812911d6a058418d0383998b",
+        "sha256": "514e0ca0f919e37acdea6635cfe9504a6faa3d7845805f3b00cfbadf1ec7571c"
+      },
+      "size_bytes": 2779,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 680,
+          "height": 168,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C11",
+      "category": "ui_static",
+      "name": "playable/gamepad.png",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/playable/gamepad.png",
+      "local_file": "experiments/E/raw/static_lotties_playable_gamepad.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 764,
+        "etag": "\"26593c7c8969135af2274d5ccecee792\"",
+        "last_modified": "Mon, 11 Oct 2021 13:15:10 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "26593c7c8969135af2274d5ccecee792",
+        "sha256": "056f0501d8a8eecb869bbc3039986575d3cffc71ed786001a776cf84ff7d5d71"
+      },
+      "size_bytes": 764,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 36,
+          "height": 36,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C12",
+      "category": "ui_static",
+      "name": "playable/line-gamepad.png",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/playable/line-gamepad.png",
+      "local_file": "experiments/E/raw/static_lotties_playable_line-gamepad.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 303,
+        "etag": "\"97d12595f9fa974a7f893d7002431493\"",
+        "last_modified": "Tue, 12 Oct 2021 06:54:29 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "97d12595f9fa974a7f893d7002431493",
+        "sha256": "ac5b7def337e43bd20a68ba228b5659ad7884b76de613ab25e343a809ec9c1a1"
+      },
+      "size_bytes": 303,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 36,
+          "height": 36,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C13",
+      "category": "ui_static",
+      "name": "shake-phone/img_0.png",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/shake-phone/img_0.png",
+      "local_file": "experiments/E/raw/static_lotties_shake-phone_img_0.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 23423,
+        "etag": "\"d6f7889c66360573fcc669aa42917935\"",
+        "last_modified": "Wed, 15 Jun 2022 10:10:19 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "d6f7889c66360573fcc669aa42917935",
+        "sha256": "78576749829e48c51ad3405f7a014d851c6a470a1982dff62738d138ba2b823d"
+      },
+      "size_bytes": 23423,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 189,
+          "height": 176,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C14",
+      "category": "ui_static",
+      "name": "hand.png",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/hand.png",
+      "local_file": "experiments/E/raw/static_lotties_hand.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 34623,
+        "etag": "\"9e24d08b9c7b346909cbba4b944c6d5d\"",
+        "last_modified": "Wed, 14 Jul 2021 11:33:21 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "9e24d08b9c7b346909cbba4b944c6d5d",
+        "sha256": "437ef421c43c16f5b4e0d519cad99c72ea767c9c5abfac9a7b5a688bd6de039b"
+      },
+      "size_bytes": 34623,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 800,
+          "height": 800,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C15",
+      "category": "ui_static",
+      "name": "hand-down.png",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/lotties/hand-down.png",
+      "local_file": "experiments/E/raw/static_lotties_hand-down.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 17898,
+        "etag": "\"6fffd255faf586e03ea1243ed8f076fa\"",
+        "last_modified": "Fri, 29 Apr 2022 07:37:24 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "6fffd255faf586e03ea1243ed8f076fa",
+        "sha256": "eb2c58b17f4b1eb6b389a44314a2f8b21d2c952719d3743ec45ece112309c0d6"
+      },
+      "size_bytes": 17898,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 234,
+          "height": 225,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C16",
+      "category": "ui_static",
+      "name": "ecommerce_flip_card_guide_1.png",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/ecommerce_flip_card_guide_1.png",
+      "local_file": "experiments/E/raw/static_images_ecommerce_flip_card_guide_1.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 273367,
+        "etag": "\"2cf4775057ce7dcef336093bde2e1b1d\"",
+        "last_modified": "Thu, 22 Dec 2022 15:14:39 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "2cf4775057ce7dcef336093bde2e1b1d",
+        "sha256": "7badd95ba3fafb8ae60b106abf0e37c31a22c91c7dafd11327e80748a837ce55"
+      },
+      "size_bytes": 273367,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 1135,
+          "height": 922,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C17",
+      "category": "ui_static",
+      "name": "icon-close.png",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/icon-close.png",
+      "local_file": "experiments/E/raw/static_images_icon-close.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 1180,
+        "etag": "\"c5a624e7e1b9bc8de64cddf3f6ea78d9\"",
+        "last_modified": "Tue, 31 Jan 2023 08:57:50 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "c5a624e7e1b9bc8de64cddf3f6ea78d9",
+        "sha256": "a9cdf554f4fb0f2fc84c3da0a2f7504bd043b5bdd2487d534bb087ae2d7287c4"
+      },
+      "size_bytes": 1180,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 30,
+          "height": 30,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-C18",
+      "category": "ui_static",
+      "name": "image-to-video-cover.webp",
+      "role": "renderer UI/interaction asset, not a mock material",
+      "code_reference": "0b9824 strings",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/vendor/images/image-to-video-cover.webp",
+      "local_file": "experiments/E/raw/vendor_images_image-to-video-cover.webp",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/webp",
+        "content_length": 915676,
+        "etag": "\"d02c5956bc68f4f7c0e049a28dae5899\"",
+        "last_modified": "Thu, 28 Apr 2022 12:47:03 GMT",
+        "content_md5": "0CxZVrxo9PfA4Emija5YmQ==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "d02c5956bc68f4f7c0e049a28dae5899",
+        "sha256": "6701de8f8b588e6a641065ea0f4c4174f27f7b2ac79f23b3b492dd1ba10d5636"
+      },
+      "size_bytes": 915676,
+      "media": {
+        "format_name": "webp_anim",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "webp_anim",
+          "width": 675,
+          "height": 1200,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E32"
+        ]
+      },
+      "notes": "Listed for completeness; not returned by the Material Center mock branch."
+    },
+    {
+      "id": "E-D01",
+      "category": "digital_human_ui",
+      "name": "2025317ai_human_2.png",
+      "role": "default APNG/placeholder for v3 AI-human (数字人) interaction component",
+      "code_reference": "v3 3.1.0.1065: aiHumanImg / aiHumanImgPlaceholder defaults",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/2025317ai_human_2.png",
+      "local_file": "experiments/E/raw/static_images_2025317ai_human_2.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 4002365,
+        "etag": "\"ba30d7c863779529f698e349bc0d0fba\"",
+        "last_modified": "Mon, 17 Mar 2025 09:40:31 GMT",
+        "content_md5": "ujDXyGN3lSn2mONJvA0Pug==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "ba30d7c863779529f698e349bc0d0fba",
+        "sha256": "7b80f5fb533e11be3548c9602209f7549458de47b8a08c6672f844c7017f93bf"
+      },
+      "size_bytes": 4002365,
+      "media": {
+        "format_name": "apng",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "apng",
+          "width": 300,
+          "height": 300,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E33"
+        ]
+      },
+      "notes": "APNG-based digital human lottery UI; no audio reference in v3."
+    },
+    {
+      "id": "E-D02",
+      "category": "digital_human_ui",
+      "name": "2025324ai_human_placeholder.png",
+      "role": "default APNG/placeholder for v3 AI-human (数字人) interaction component",
+      "code_reference": "v3 3.1.0.1065: aiHumanImg / aiHumanImgPlaceholder defaults",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/2025324ai_human_placeholder.png",
+      "local_file": "experiments/E/raw/static_images_2025324ai_human_placeholder.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 17666,
+        "etag": "\"648ab567d151d8918ce7bdfc16f090c5\"",
+        "last_modified": "Mon, 24 Mar 2025 07:39:00 GMT",
+        "content_md5": null,
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "648ab567d151d8918ce7bdfc16f090c5",
+        "sha256": "086beb199f908df3a4de27939cb7a03351cfd5da7f94825dbdc9f36bdf71d769"
+      },
+      "size_bytes": 17666,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 300,
+          "height": 300,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E33"
+        ]
+      },
+      "notes": "APNG-based digital human lottery UI; no audio reference in v3."
+    },
+    {
+      "id": "E-D03",
+      "category": "digital_human_ui",
+      "name": "2025107close_loop_prize.png",
+      "role": "default APNG/placeholder for v3 AI-human (数字人) interaction component",
+      "code_reference": "v3 3.1.0.1065: aiHumanImg / aiHumanImgPlaceholder defaults",
+      "url": "https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/static/images/2025107close_loop_prize.png",
+      "local_file": "experiments/E/raw/static_images_2025107close_loop_prize.png",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "image/png",
+        "content_length": 4647,
+        "etag": "\"505dfd92f6a1eec79c11ce63f18d2a41\"",
+        "last_modified": "Tue, 07 Oct 2025 02:20:10 GMT",
+        "content_md5": "UF39kvah7secEc5j8Y0qQQ==",
+        "x_tos_storage_class": "STANDARD"
+      },
+      "hashes": {
+        "md5": "505dfd92f6a1eec79c11ce63f18d2a41",
+        "sha256": "46c1c52edeb1b1872ab98c15454915aa9e91e9c3bc9a2e0da0cdde4df360b912"
+      },
+      "size_bytes": 4647,
+      "media": {
+        "format_name": "png_pipe",
+        "duration_s": null,
+        "bit_rate": null,
+        "format_tags": {},
+        "video": {
+          "codec": "png",
+          "width": 51,
+          "height": 63,
+          "profile": null,
+          "nb_frames": null,
+          "duration_s": null
+        }
+      },
+      "provenance": {
+        "status": "internal_ui_asset",
+        "evidence_ids": [
+          "E-E33"
+        ]
+      },
+      "notes": "APNG-based digital human lottery UI; no audio reference in v3."
+    },
+    {
+      "id": "E-P01",
+      "category": "provenance_reference",
+      "name": "zx_thcg_0102.mp4 (official 天华职业CG)",
+      "role": "official upstream video for mock game.mp4",
+      "code_reference": "https://zx.wanmei.com/appreciate/video/20200102/221637.shtml (video source)",
+      "url": "https://webdownload.wmupd.com/webdownload/client/zx_thcg_0102.mp4",
+      "local_file": "experiments/E/raw/wanmei_zx_thcg_0102.mp4",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "video/mp4",
+        "content_length": 20283955,
+        "etag": "\"5e0db5fa-1358233\"",
+        "last_modified": "Thu, 02 Jan 2020 09:20:58 GMT",
+        "note": "HEAD requires browser UA + referer; 403 with bare curl"
+      },
+      "hashes": {
+        "md5": "52fc9dc301bc544bac308176798d286e",
+        "sha256": "bb3629e94678286d6c7ad0ec152744d4bd3afde2b7a2ae61342f10a8c57e3bb7"
+      },
+      "size_bytes": 20283955,
+      "media": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration_s": 126.96,
+        "bit_rate": 1278132,
+        "format_tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf57.82.101"
+        },
+        "video": {
+          "codec": "h264",
+          "width": 720,
+          "height": 576,
+          "profile": "Constrained Baseline",
+          "nb_frames": "3174",
+          "duration_s": 126.96,
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler"
+          }
+        },
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 44100,
+          "channels": 2,
+          "bit_rate": 191039,
+          "duration_s": 126.827,
+          "tags": {
+            "language": "und",
+            "handler_name": "SoundHandler"
+          }
+        }
+      },
+      "provenance": {
+        "status": "official_upstream",
+        "evidence_ids": [
+          "E-E20",
+          "E-E21"
+        ],
+        "notes": "新诛仙手游 天华职业CG; campaign '大梦天华' launched 2019-06-06."
+      },
+      "notes": "126.96 s, 720x576, 20,283,955 bytes, Lavf57.82.101; Last-Modified 2020-01-02. Waveform NCC 0.9425 vs mock game.mp4."
+    },
+    {
+      "id": "E-P02",
+      "category": "provenance_reference",
+      "name": "zx_dmth_0102.mp4 (大梦天华 MV)",
+      "role": "official 大梦天华 MV, checked as a possible audio source (negative)",
+      "code_reference": "https://zx.wanmei.com/appreciate/video/20200102/221636.shtml",
+      "url": "https://zxsyvmg.wmupd.com/game/zxsy/zx/240430news/zx_dmth_0102.mp4",
+      "local_file": "experiments/E/raw/wanmei_dameng_mv.mp4",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "video/mp4",
+        "content_length": 21114028,
+        "etag": "\"faa1cb3190eb9a7c0505bf0dc3cacbb0-3\"",
+        "last_modified": "Tue, 30 Apr 2024 02:02:00 GMT",
+        "note": "HEAD requires browser UA + referer; 403 with bare curl"
+      },
+      "hashes": {
+        "md5": "b9a8f580d99cee2220f7b9ae15b145de",
+        "sha256": "db65ae4639cb8f40cd3f32119b03538347c81c06d8bad1886803533926d98b79"
+      },
+      "size_bytes": 21114028,
+      "media": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration_s": 320.574,
+        "bit_rate": 526905,
+        "format_tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf57.82.101"
+        },
+        "video": {
+          "codec": "h264",
+          "width": 720,
+          "height": 576,
+          "profile": "Constrained Baseline",
+          "nb_frames": "7996",
+          "duration_s": 319.84,
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler"
+          }
+        },
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 44100,
+          "channels": 2,
+          "bit_rate": 193209,
+          "duration_s": 320.574,
+          "tags": {
+            "language": "und",
+            "handler_name": "SoundHandler"
+          }
+        }
+      },
+      "provenance": {
+        "status": "official_reference_negative",
+        "evidence_ids": [
+          "E-E34"
+        ],
+        "notes": "Target audio is not a segment of the MV."
+      },
+      "notes": "320.6 s MV; waveform/chroma comparison to target shows no match (max mean cosine 0.044 in 18 s sliding windows)."
+    },
+    {
+      "id": "E-P03",
+      "category": "provenance_reference",
+      "name": "official CG page HTML",
+      "role": "official page metadata/date",
+      "code_reference": "page lists 天华职业CG and direct mp4",
+      "url": "https://zx.wanmei.com/appreciate/video/20200102/221637.shtml",
+      "local_file": "experiments/E/raw/wanmei_tianhua_cg.html",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "text/html",
+        "content_length": 9996,
+        "etag": null,
+        "last_modified": null,
+        "content_md5": null,
+        "x_tos_storage_class": null
+      },
+      "hashes": {
+        "md5": "0d638249c4fad7b31833b04c3535fcd5",
+        "sha256": "bc848545328df586b57185d24f2633f7339bdea5d2f32f705943eda12142f3b9"
+      },
+      "size_bytes": 9996,
+      "media": {},
+      "provenance": {
+        "status": "official_reference",
+        "evidence_ids": [
+          "E-E20"
+        ]
+      },
+      "notes": "Page path date 2020-01-02; campaign news dated 2019-05-31 and 2019-06-06."
+    },
+    {
+      "id": "E-P04",
+      "category": "provenance_reference",
+      "name": "official MV page HTML",
+      "role": "official page metadata/date",
+      "code_reference": "page lists 《大梦天华》敦煌MV and direct mp4",
+      "url": "https://zx.wanmei.com/appreciate/video/20200102/221636.shtml",
+      "local_file": "experiments/E/raw/wanmei_dameng_mv.html",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "text/html",
+        "content_length": null,
+        "etag": null,
+        "last_modified": null,
+        "content_md5": null,
+        "x_tos_storage_class": null
+      },
+      "hashes": {
+        "md5": "1d7fe2f6045cb36ffdb963677c0d3d51",
+        "sha256": "9a93f476ecc60fe388fd499bd849c837e82daff8f2622b504c69ec828bfeeb3a"
+      },
+      "size_bytes": 10022,
+      "media": {},
+      "provenance": {
+        "status": "official_reference",
+        "evidence_ids": [
+          "E-E34"
+        ]
+      },
+      "notes": "Same page date; MV by 萨顶顶."
+    },
+    {
+      "id": "E-P05",
+      "category": "provenance_reference",
+      "name": "Bilibili BV14E411x719 metadata",
+      "role": "third-party re-upload of 天华CG (2020-03-05, 119 s)",
+      "code_reference": "Bilibili web-interface view API",
+      "url": "https://www.bilibili.com/video/BV14E411x719/",
+      "local_file": "experiments/E/raw/bili_BV14E411x719.json",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "content_length": null,
+        "etag": null,
+        "last_modified": null,
+        "content_md5": null,
+        "x_tos_storage_class": null
+      },
+      "hashes": {
+        "md5": "4281230191698ea810a5f847976015cd",
+        "sha256": "755aa021911025a7271fbb4e2cabc7d07f041cd00a3ea4055cf305450fbf334a"
+      },
+      "size_bytes": 1770,
+      "media": {},
+      "provenance": {
+        "status": "third_party_reference",
+        "evidence_ids": [
+          "E-E21"
+        ]
+      },
+      "notes": "Third-party upload 2020-03-05; duration 119 s, shorter than official 126.96 s. Supports public circulation of the CG."
+    },
+    {
+      "id": "E-P06",
+      "category": "provenance_reference",
+      "name": "Bilibili BV1Gs4y1d7t6 metadata/audio",
+      "role": "earliest public ad compilation (2023-04-19), checked for target audio (negative)",
+      "code_reference": "Bilibili view/playurl APIs (public 360p)",
+      "url": "https://www.bilibili.com/video/BV1Gs4y1d7t6/",
+      "local_file": "experiments/E/raw/bili_BV1Gs4y1d7t6_360p.mp4",
+      "fetched_at": "2026-12-07",
+      "http": {
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "content_length": null,
+        "etag": null,
+        "last_modified": null,
+        "content_md5": null,
+        "x_tos_storage_class": null
+      },
+      "hashes": {
+        "md5": "d78b7d744127b372613e63c190a5158a",
+        "sha256": "2753c658297cc73403a46666d852161cb62abd2a402a3c16d1919188ae5b2ea0"
+      },
+      "size_bytes": 2667137,
+      "media": {
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration_s": 96.456,
+        "bit_rate": 221209,
+        "format_tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf61.7.105",
+          "description": "Bilibili VXCode Swarm Transcoder v1.3.41"
+        },
+        "video": {
+          "codec": "h264",
+          "width": 298,
+          "height": 640,
+          "profile": "High",
+          "nb_frames": "2893",
+          "duration_s": 96.433,
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler"
+          }
+        },
+        "audio": {
+          "codec": "aac",
+          "sample_rate": 48000,
+          "channels": 1,
+          "bit_rate": 63873,
+          "duration_s": 96.456,
+          "tags": {
+            "language": "und",
+            "handler_name": "SoundHandler"
+          }
+        }
+      },
+      "provenance": {
+        "status": "community_reference_negative",
+        "evidence_ids": [
+          "E-E35"
+        ],
+        "notes": "Earliest public image record, but the audio track is not the target (commentary/music replacement or different episode)."
+      },
+      "notes": "96 s compilation; sliding waveform NCC vs target max 0.021; target audio not present in the downloaded audio track."
+    }
+  ]
+}

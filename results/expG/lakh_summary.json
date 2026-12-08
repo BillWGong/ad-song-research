@@ -1,0 +1,497 @@
+{
+  "lakh.jsonl": {
+    "records": 3947,
+    "scored": 3937,
+    "errors": {
+      "index out of range": 7,
+      "running": 1,
+      "track": 2
+    },
+    "top": [
+      [
+        {
+          "name": "clean_midi/Basie/The Wind Machine.mid",
+          "scores": [
+            5,
+            0
+          ],
+          "sha256": "54532e949638cbeb6a2a746c5264c481940fc6b90f5f17ada3b3d6d6195acc07",
+          "metadata": [
+            "Jazz Kit",
+            "Jazz Kit\u0000\u0000"
+          ]
+        },
+        {
+          "name": "clean_midi/Mike Oldfield/Tubular Bells (part one).mid",
+          "scores": [
+            5,
+            0
+          ],
+          "sha256": "158b3e01be5cc8efa062b81badc667b056b7a282d6137c0bb8d594618b2221ff",
+          "metadata": [
+            "Glockenspiel",
+            "Grand Piano"
+          ]
+        },
+        {
+          "name": "clean_midi/Norman Blake/John Hardy.mid",
+          "scores": [
+            5,
+            0
+          ],
+          "sha256": "05a268ae42b8bbf77a3d30be0a87c847dd5b0a1371d943972ea2f58b92e4396a",
+          "metadata": [
+            "Bass",
+            "Banjo"
+          ]
+        },
+        {
+          "name": "clean_midi/Scott Joplin/The Chrysanthemum.mid",
+          "scores": [
+            5,
+            0
+          ],
+          "sha256": "e6913ee6a0cb1293330cdbd3e6e09e6f562ea5a0baae357e47c1388612473aad",
+          "metadata": [
+            "A.PIANO 1",
+            "GS/RESET"
+          ]
+        },
+        {
+          "name": "clean_midi/Angelo Branduardi/La pulce d'acqua.2.mid",
+          "scores": [
+            4,
+            0
+          ],
+          "sha256": "837abb44e6c562817866aed0de3b8982a0d34958fc8b3adae2d4b39398297e1b",
+          "metadata": [
+            "FRETLESS",
+            "FR.HORN"
+          ]
+        },
+        {
+          "name": "clean_midi/Angelo Branduardi/La pulce d'acqua.mid",
+          "scores": [
+            4,
+            0
+          ],
+          "sha256": "65ab60b12ddb1e1bfff00c0c4b8d85f290573e64ed03deddd0ec18c93d70aebf",
+          "metadata": [
+            "Bass    ",
+            "Fr.horn "
+          ]
+        },
+        {
+          "name": "clean_midi/B.B. King/B. B. Boogie.mid",
+          "scores": [
+            4,
+            0
+          ],
+          "sha256": "7619e62568fb121e62bb256ff059a77c69cfaaed0bcb829665acd1e68b58b974",
+          "metadata": [
+            "Soft Karaoke",
+            "@K"
+          ]
+        },
+        {
+          "name": "clean_midi/Basie/Warm Breeze.mid",
+          "scores": [
+            4,
+            0
+          ],
+          "sha256": "ea4238336e79478f14da95e9cd5004ddd8212487a191367212e6a42205d1b359",
+          "metadata": [
+            "-<>-<>-<>",
+            "-<>-<>-<>-<>-\u0000\u0000"
+          ]
+        },
+        {
+          "name": "clean_midi/Big Mr./To Be With You.1.mid",
+          "scores": [
+            4,
+            0
+          ],
+          "sha256": "d62cf8e318a50da28fe03965b2f1d25a35400e033c977ef5bf2cefad40871ca2",
+          "metadata": [
+            "Melody ",
+            "GuitarR"
+          ]
+        },
+        {
+          "name": "clean_midi/Carpenters/For All We Know.mid",
+          "scores": [
+            4,
+            0
+          ],
+          "sha256": "4ad0be2d2a249ddb5181cd2cacf28d6a9118c5d85519668ce398036cc44aeee5",
+          "metadata": [
+            "MIDI"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "clean_midi/10,000 Maniacs/A Campfire Song.mid",
+          "scores": [
+            0,
+            0
+          ],
+          "sha256": "aa3e7a63f444b5e7c9f97f7e6e397d5101432b5f43e779ce92ea10d9bf480092",
+          "metadata": [
+            "Organs",
+            "Bass"
+          ]
+        },
+        {
+          "name": "clean_midi/101 Strings/Theme From The Godfather.mid",
+          "scores": [
+            0,
+            0
+          ],
+          "sha256": "5a58eacc98f463938da97b6871be1c9d9d85817250d2d49176588013c158d6e0",
+          "metadata": [
+            "A.PIANO 1",
+            "STRINGS"
+          ]
+        },
+        {
+          "name": "clean_midi/2 Brothers on the 4th Floor/Come Take My Hand.mid",
+          "scores": [
+            0,
+            0
+          ],
+          "sha256": "5388d96b2b1ccd980066eacf4184d94967e195003a318fc2ce2d622d65ef3470",
+          "metadata": []
+        },
+        {
+          "name": "clean_midi/2 Brothers on the 4th Floor/Dreams.1.mid",
+          "scores": [
+            0,
+            0
+          ],
+          "sha256": "e27831f5a3682f02c28f036edc3321b82afc1ca9e889abd7f5215db4051a4f1c",
+          "metadata": [
+            "1994 JMS Music"
+          ]
+        },
+        {
+          "name": "clean_midi/2 Brothers on the 4th Floor/Dreams.mid",
+          "scores": [
+            0,
+            0
+          ],
+          "sha256": "645a5ffcc709c5c5fc2ff4aff460cc0f3ede7e32b4e483496229dd9fef74c397",
+          "metadata": [
+            "SYN BASS 1",
+            "SYN STR 2"
+          ]
+        },
+        {
+          "name": "clean_midi/2 Brothers on the 4th Floor/Let Me Be Free.mid",
+          "scores": [
+            0,
+            0
+          ],
+          "sha256": "b7010de6120deeb06d47c1576743b8350cb1186de94e635878336db226976559",
+          "metadata": [
+            "SAW WAVE",
+            "SYN BASS 2"
+          ]
+        },
+        {
+          "name": "clean_midi/2 Brothers on the 4th Floor/Never Alone.1.mid",
+          "scores": [
+            0,
+            0
+          ],
+          "sha256": "91245abedf62838fc42745950731ba215dc2feda1cc6a5a64b68a99f8df33e5b",
+          "metadata": [
+            "SLAPBASS 2",
+            "TUBA/SYNTH"
+          ]
+        },
+        {
+          "name": "clean_midi/2 Brothers on the 4th Floor/Never Alone.mid",
+          "scores": [
+            0,
+            0
+          ],
+          "sha256": "38f46ece3a122483c2d945da44bf9e1446d5fc01d5d9168c6e01c3558bd1a4c5",
+          "metadata": [
+            "MIDI"
+          ]
+        },
+        {
+          "name": "clean_midi/311/All Mixed Up.1.mid",
+          "scores": [
+            1,
+            0
+          ],
+          "sha256": "4d4f5d2b03b5f85c502112f41c2abb3db135c55d42b8c3fc6f2cc5c1859c5b99",
+          "metadata": [
+            "All Mixed Up",
+            "311"
+          ]
+        },
+        {
+          "name": "clean_midi/311/All Mixed Up.mid",
+          "scores": [
+            1,
+            0
+          ],
+          "sha256": "03c6aed60b73ddb21a33b76bb4e6f1cb36a482768acfdee891d506bbc3fcd4a9",
+          "metadata": [
+            "Clean Guitar",
+            "Distorted Guitar"
+          ]
+        }
+      ]
+    ]
+  },
+  "lakh_v2.jsonl": {
+    "records": 1057,
+    "scored": 1057,
+    "errors": {},
+    "top": [
+      [
+        {
+          "name": "clean_midi/Norman Blake/John Hardy.mid",
+          "scores": [
+            5,
+            0
+          ],
+          "sha256": "05a268ae42b8bbf77a3d30be0a87c847dd5b0a1371d943972ea2f58b92e4396a",
+          "metadata": [
+            "Bass",
+            "Banjo"
+          ]
+        },
+        {
+          "name": "clean_midi/Skylark/Wildflower.mid",
+          "scores": [
+            4,
+            0
+          ],
+          "sha256": "953fff09e5d6c05b7f58636098308859f013283344e540b282e5cbd389d7c740",
+          "metadata": [
+            "SKLARK    "
+          ]
+        },
+        {
+          "name": "clean_midi/Alanis Morissette/You Learn.mid",
+          "scores": [
+            3,
+            0
+          ],
+          "sha256": "9213ed83298dd31e83ae93a9162b1d39b6fa6f45ce1a198dc9b4e0c4ec663050",
+          "metadata": [
+            "You Learn",
+            "Sequenced by Dave Stocker (Silver Dragon)\n"
+          ]
+        },
+        {
+          "name": "clean_midi/Annie Cordy/Frida oum papa.mid",
+          "scores": [
+            3,
+            0
+          ],
+          "sha256": "9b1de873cd61279736df12e3366ccc8a2faaf3323d8e10a637012ad6649804f7",
+          "metadata": [
+            "Copyright Midi Musique 1996",
+            "A. Cordy: FRIDA OUM PAPA"
+          ]
+        },
+        {
+          "name": "clean_midi/Barry John/The Buffalo Hunt.mid",
+          "scores": [
+            3,
+            0
+          ],
+          "sha256": "bba0bb5538b4659394c943e703ebe1e138d12ab6f955c93b4da71dfc27f32301",
+          "metadata": [
+            "STRINGS",
+            "A.PIANO 1"
+          ]
+        },
+        {
+          "name": "clean_midi/Battiato/Vite parallele.mid",
+          "scores": [
+            3,
+            0
+          ],
+          "sha256": "0e7fbf8a7e2f95af356ed9ec057273019fa65bcc30f1b9676611c3d736e5f875",
+          "metadata": [
+            "Vite parallele",
+            "(C) 1998 by M-LIVE s.r.l.;Ed. musicali Polygram Italia/L'ottava  "
+          ]
+        },
+        {
+          "name": "clean_midi/Dire Straits/Brothers in Arms.1.mid",
+          "scores": [
+            3,
+            0
+          ],
+          "sha256": "aa962db8bdc7b2b2199a21542b3545694d274bbe66b4db13c94e632d6c4bd47d",
+          "metadata": [
+            "MELODY",
+            "FINGERBAS"
+          ]
+        },
+        {
+          "name": "clean_midi/Dire Straits/Tunnel Of Love.1.mid",
+          "scores": [
+            3,
+            0
+          ],
+          "sha256": "9548b9160af2bffe731b79353e2de2e469f30ca9f65ac58c0362c0de2ad3148d",
+          "metadata": []
+        },
+        {
+          "name": "clean_midi/Dire Straits/Tunnel Of Love.mid",
+          "scores": [
+            3,
+            0
+          ],
+          "sha256": "78f97f2859469c6e07e3fcc3c9a4d8efd2aee8126cacdab1795072659dd11b0d",
+          "metadata": [
+            "TUNNELOF",
+            "TUNNELOF\u0000\u0000\u0000\u0000"
+          ]
+        },
+        {
+          "name": "clean_midi/Frank Sinatra/My Way (live).mid",
+          "scores": [
+            3,
+            0
+          ],
+          "sha256": "72c52d243e7f019aedf0b80f3abf14bb64e4ac2779d7296769288da10e9d30a4",
+          "metadata": [
+            "My Way    GM"
+          ]
+        }
+      ],
+      [
+        {
+          "name": "clean_midi/ARMSTRONG LOUIS/(What a) Wonderful World.1.mid",
+          "scores": [
+            0,
+            1
+          ],
+          "sha256": "4201cef61d51ef03676d31f631f928e378ed20b928328574ef3e83efa2a8a380",
+          "metadata": [
+            "TENOR SAX",
+            "ACOU BASS"
+          ]
+        },
+        {
+          "name": "clean_midi/Alain Barriere/Tu t'en vas.1.mid",
+          "scores": [
+            0,
+            1
+          ],
+          "sha256": "cefc975b01003d763e47ec7763d7f6cab9fa9e96922938cefdbb4eaab7d5559e",
+          "metadata": [
+            "FRETLESS",
+            "SYN STR 1"
+          ]
+        },
+        {
+          "name": "clean_midi/Alain Barriere/Tu t'en vas.mid",
+          "scores": [
+            1,
+            1
+          ],
+          "sha256": "55e740b32f9d4ce7599374711d0da01065034111210b9ff51636f77586a7b9bf",
+          "metadata": [
+            "Soft karaoke",
+            "@KMIDI KARAOKE FILE"
+          ]
+        },
+        {
+          "name": "clean_midi/Andrea Bocelli/Romanza.1.mid",
+          "scores": [
+            1,
+            1
+          ],
+          "sha256": "dad787004ae95835ee528ffab614389e2c832815cd178b70f45455ec7d430750",
+          "metadata": [
+            "Conduct",
+            " "
+          ]
+        },
+        {
+          "name": "clean_midi/Andrea Bocelli/Romanza.mid",
+          "scores": [
+            1,
+            1
+          ],
+          "sha256": "97224a6c47997d2374b0010eae86be9b78618b91e202a7fccfafb95a53b79021",
+          "metadata": [
+            "Soft Karaoke",
+            "@KMIDI KARAOKE FILE"
+          ]
+        },
+        {
+          "name": "clean_midi/Andrea Bocelli/Vivo Per Lei.4.mid",
+          "scores": [
+            0,
+            1
+          ],
+          "sha256": "b4ffa327ec464336a061014121455ae8c72fd8b2106eb7fffb5d6c3883e2eac1",
+          "metadata": [
+            "Vivo per lei",
+            "Copyright \u00a9 1997 by Midi Service France"
+          ]
+        },
+        {
+          "name": "clean_midi/Annie Cordy/Hello Dolly.mid",
+          "scores": [
+            0,
+            1
+          ],
+          "sha256": "a0f36ca1791635664349eb0b0bbfe747d8479e868b835806b9e5318036baccfb",
+          "metadata": [
+            "Soft karaoke",
+            "@KMIDI KARAOKE FILE"
+          ]
+        },
+        {
+          "name": "clean_midi/Atkins Chet/Pickin' My Way.mid",
+          "scores": [
+            1,
+            1
+          ],
+          "sha256": "d7ec3f66e0d933427b2684760e292ea73826b725e642e862a1fba2a992fae0f3",
+          "metadata": [
+            "BANJO",
+            "JAZZ GTR"
+          ]
+        },
+        {
+          "name": "clean_midi/Battiato/Shock in my town.1.mid",
+          "scores": [
+            1,
+            1
+          ],
+          "sha256": "af06dec05f8628e5e57a6687f4ceb865a7b9cc181d32b538be029f7cd0b4622c",
+          "metadata": [
+            "SHOCKINM",
+            "(c) 1998 MIDI SONGS"
+          ]
+        },
+        {
+          "name": "clean_midi/Battiato/Shock in my town.mid",
+          "scores": [
+            1,
+            1
+          ],
+          "sha256": "7e41a89b39118b84e197581e0d1647137fd3cf9c66532baf40d934972d4d3e40",
+          "metadata": [
+            "SHOCKINM",
+            "SHOCKINM"
+          ]
+        }
+      ]
+    ]
+  }
+}

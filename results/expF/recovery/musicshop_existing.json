@@ -1,0 +1,18 @@
+[
+  {
+    "file": "experiments/F/raw/musicshop2019/ms2019_b.mp3",
+    "sha256": "ef036651dd9d643a06b5568f019b2f1f9e9f3e04b0812bd15888897a1e283410",
+    "duration": 51.0955,
+    "ncc": 0.04518757303273736,
+    "offset_s": 2.557125,
+    "local_rms": 0.28583347486706284
+  },
+  {
+    "file": "experiments/F/raw/musicshop2019/ms2019_a.mp3",
+    "sha256": "ef036651dd9d643a06b5568f019b2f1f9e9f3e04b0812bd15888897a1e283410",
+    "duration": 51.0955,
+    "ncc": 0.04518757303273736,
+    "offset_s": 2.557125,
+    "local_rms": 0.28583347486706284
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "path": "<TRAE_LOG_DIR>/logs/20261206T225338/Modular/ai-agent_0_1796568820407_stdout.log",
+    "bytes": 29493981,
+    "matching_log_lines": {
+      "experiments/F": 42,
+      "batch_match.py": 6,
+      "bili_batch.py": 6,
+      "sting_match.py": 6,
+      "vfine_download.py": 6
+    }
+  },
+  {
+    "path": "<TRAE_LOG_DIR>/logs/20261206T225338/Modular/libtoolhost_0_1796568820406_stdout.log",
+    "bytes": 10382516,
+    "matching_log_lines": {
+      "experiments/F": 119,
+      "bili_batch.py": 17,
+      "batch_match.py": 17,
+      "vfine_download.py": 17,
+      "sting_match.py": 17
+    }
+  },
+  {
+    "path": "<TRAE_LOG_DIR>/logs/20261206T225338/window1/renderer.log",
+    "bytes": 8638200,
+    "matching_log_lines": {
+      "experiments/F": 972,
+      "bili_batch.py": 273,
+      "batch_match.py": 73,
+      "vfine_download.py": 37,
+      "sting_match.py": 109
+    }
+  }
+]

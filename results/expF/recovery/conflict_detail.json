@@ -1,0 +1,102 @@
+[
+  {
+    "video_seconds": 38.220625,
+    "linear_gain": 0.0338344868899322,
+    "relative_residual": 0.2624015310935302,
+    "magnitude_spectrogram_cosine": 0.99963052065537,
+    "duration_checks": [
+      {
+        "query_seconds": 0.25,
+        "ncc": 0.9644827118655904,
+        "offset_s": 0.020125,
+        "local_rms": 0.003030448175979269
+      },
+      {
+        "query_seconds": 0.5,
+        "ncc": 0.9611556547613965,
+        "offset_s": 0.020125,
+        "local_rms": 0.0027668242615458607
+      },
+      {
+        "query_seconds": 0.75,
+        "ncc": 0.9630984426721035,
+        "offset_s": 0.02,
+        "local_rms": 0.003203687218634626
+      },
+      {
+        "query_seconds": 1,
+        "ncc": 0.9649527750941418,
+        "offset_s": 0.02,
+        "local_rms": 0.003021045718164447
+      },
+      {
+        "query_seconds": 1.25,
+        "ncc": 0.9660113113836314,
+        "offset_s": 0.02,
+        "local_rms": 0.003745440458211358
+      },
+      {
+        "query_seconds": 1.5,
+        "ncc": 0.8814651411291012,
+        "offset_s": 0.02,
+        "local_rms": 0.0036928586986518398
+      },
+      {
+        "query_seconds": 2.0,
+        "ncc": 0.6581967047929811,
+        "offset_s": 0.02,
+        "local_rms": 0.0034215816527697045
+      }
+    ]
+  },
+  {
+    "video_seconds": 79.97,
+    "linear_gain": 0.03490436192889221,
+    "relative_residual": 0.09573838829453275,
+    "magnitude_spectrogram_cosine": 0.9996319907792326,
+    "duration_checks": [
+      {
+        "query_seconds": 0.25,
+        "ncc": 0.9954095317038726,
+        "offset_s": 0.02,
+        "local_rms": 0.003030056262352012
+      },
+      {
+        "query_seconds": 0.5,
+        "ncc": 0.9949576169825993,
+        "offset_s": 0.02,
+        "local_rms": 0.0027671138170147257
+      },
+      {
+        "query_seconds": 0.75,
+        "ncc": 0.9952167762044257,
+        "offset_s": 0.02,
+        "local_rms": 0.003204064541752905
+      },
+      {
+        "query_seconds": 1,
+        "ncc": 0.9954057430595356,
+        "offset_s": 0.02,
+        "local_rms": 0.0030212394987121347
+      },
+      {
+        "query_seconds": 1.25,
+        "ncc": 0.941545049884776,
+        "offset_s": 0.02,
+        "local_rms": 0.003531625390088603
+      },
+      {
+        "query_seconds": 1.5,
+        "ncc": 0.8788272869949135,
+        "offset_s": 0.02,
+        "local_rms": 0.0032239573443335694
+      },
+      {
+        "query_seconds": 2.0,
+        "ncc": 0.647785341170937,
+        "offset_s": 0.02,
+        "local_rms": 0.0029963204229365606
+      }
+    ]
+  }
+]

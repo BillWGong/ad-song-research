@@ -1,0 +1,33 @@
+{
+  "attacks": 42,
+  "events": 179,
+  "median_residual_raw": 0.208,
+  "median_residual_diff": 0.301,
+  "confidence_counts": {
+    ">=0.75": 133,
+    "0.5-0.75": 10,
+    "<0.5": 36
+  },
+  "indep_nnls_match": 84,
+  "indep_salience_match": 74,
+  "indep_octave_match": 112,
+  "start_sounding": [
+    {
+      "pitch": 38,
+      "a_raw": 0.9153,
+      "d_resid": 0.2752
+    },
+    {
+      "pitch": 48,
+      "a_raw": 0.2696,
+      "d_resid": 0.0242
+    },
+    {
+      "pitch": 50,
+      "a_raw": 0.2871,
+      "d_resid": 0.0227
+    }
+  ],
+  "start_residual": 0.269,
+  "note": "events are template-fit estimates; a_raw/a_diff are not MIDI velocity; duration is an audible-decay estimate, not key release"
+}

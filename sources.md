@@ -64,7 +64,7 @@
 
 | 来源 | 链接/标识 | 用途 |
 |---|---|---|
-| B 站 2023-04-19 视频 | `https://www.bilibili.com/video/BV1Gs4y1d7t6`；pubdate 1681894978 | 38.22 s / 79.97 s 两处目标录音；1 s NCC 0.995 |
+| B 站 2023-04-19 视频 | `https://www.bilibili.com/video/BV1Gs4y1d7t6`；pubdate 1681894978 | 38.220625 s NCC 0.964953；79.970 s NCC 0.995406；支持局部录音同源，不等于逐字节一致 |
 | Bitdefender 2020 报告 | `https://www.bitdefender.com/en-gb/blog/labs/infected-zoom-apps-for-android-target-work-from-home-users` | renderer 1.0.124、`99093f`、JS MD5 `0f4eeff8f4ebfa230471c43dbf2e8bae` |
 | 2020 renderer JS | `https://sf3-ttcdn-tos.pstatp.com/obj/ad-pattern/renderer/99093f/index.js` | 245,135 bytes；无 `audio_material` 字面串 |
 | EasyList #8119 | `https://github.com/easylist/easylist/issues/8119` | 2021-06-16 记录 `renderer/package.json` 路径 |
@@ -72,11 +72,21 @@
 | 2024 renderer JS | `https://sf3-fe-tos.pglstatp-toutiao.com/obj/ad-pattern/renderer/0b9824/index.js` | 1,286,455 bytes；MD5 `c1af1755b44c18c6a139efaadcaaddad`；含 `/static/audio_material.mp3` |
 | 当前清单 | renderer 1.0.2512 / build 1.0.0.2512；v3 3.0.1065 | mock 分支引用 |
 
+### 5.1 历史软件源码
+
+| 软件 | 版本/提交 | 用途 |
+|---|---|---|
+| Impro-Visor | `550bbb554962249aceb0e82a72142e3e5b3c0d4a`（2019-06-19，10.2） | 145 个 `.sty`、chord/bass pattern、`comp-swing`、voicing |
+| Musical MIDI Accompaniment | v16.06（2016-06-17 tag） | `lib/stdlib` 默认样式；本仓库仅保存对比结果 |
+| ChordPulse | 2.6（2020 安装包） | 本地样式/工程截图与模板时序；不重新分发安装包 |
+
+Impro-Visor 源码：`https://github.com/Impro-Visor/Impro-Visor`；样式与核心类路径见 [REPORT.md](REPORT.md) §18。
+
 ## 6. 检索语料（阴性覆盖）
 
 | 语料 | 链接 | 覆盖 |
 |---|---|---|
-| Lakh clean MIDI | `https://colinraffel.com/projects/lmd/`；`http://hog.ee.columbia.edu/craffel/lmd/clean_midi.tar.gz` | 17,256 条；未扫完整 176,581 |
+| Lakh clean MIDI | `https://colinraffel.com/projects/lmd/`；`http://hog.ee.columbia.edu/craffel/lmd/clean_midi.tar.gz` | 遍历 17,256、成功评分 17,182（99.57%）、125 复筛、12 逐小节；未扫完整 176,581 |
 | FreePD | 项目内 `outputs/public_music/waveform_comparison.json` | 12 首 |
 | V.Fine | `https://pro-api.vfinemusic.com/web/music/list` | 109 首中实比 20 首 + Zema 全曲 |
 | Incompetech | 项目内 `work/incompetech/mp3/` | Silent Film/Comedy 31 首 |
@@ -98,5 +108,7 @@
 | `eawpats.zip` / `.pat` | fameware，非商业、需署名 | 否（链接 + 哈希） |
 | `eawpats.sf2` / `.7z` | 仓库无 LICENSE，转换者未声明 | 否（链接 + 哈希） |
 | B 站视频 / 截图 | 平台内容 | 否（链接） |
+| `experiments/F/raw/` | B 站/社区音视频原始捕获 | 否（`.gitignore` 排除） |
+| `results/expG/review/` | Lakh 第三方 MIDI/音频复核片段 | 否（`.gitignore` 排除；仅 `index.json` 索引保留） |
 | 本研究脚本、报告、JSON | 自有 | 是（MIT / CC BY 4.0） |
 | 研究生成的 MIDI | 基于目标音频的近似转录，非原始 MIDI | 是（仅作实验输入，MIT） |

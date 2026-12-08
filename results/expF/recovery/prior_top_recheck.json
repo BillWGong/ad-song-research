@@ -1,0 +1,97 @@
+[
+  {
+    "file": "experiments/F/raw/bili/BV1Zk4y1e75V.m4a",
+    "sha256": "53e447310c18f9afe382b70f95ed8b80ba58620bec00f4d1daa5a0ce37de5361",
+    "prior": {
+      "file": "BV1Zk4y1e75V.m4a",
+      "duration_s": 29.781,
+      "sting_max": 0.3248,
+      "offset_s": 17.48,
+      "refined_ncc": 0.3365,
+      "refined_offset_s": 17.497,
+      "ncc_0.5s": 0.0607,
+      "ncc_1.5s": 0.2092
+    },
+    "independent": {
+      "ncc": 0.2157865896891865,
+      "offset_s": 17.463,
+      "local_rms": 0.026843527982460747
+    }
+  },
+  {
+    "file": "experiments/F/raw/bili/BV1vs4y1D7mA.m4a",
+    "sha256": "e02c29a79d2d3e994534fa02aefc776bc412a359680e96f6d1efba24caa19ff6",
+    "prior": {
+      "file": "BV1vs4y1D7mA.m4a",
+      "duration_s": 71.744,
+      "sting_max": 0.2508,
+      "offset_s": 21.31,
+      "refined_ncc": 0.3213,
+      "refined_offset_s": 21.456,
+      "ncc_0.5s": 0.1394,
+      "ncc_1.5s": 0.2106
+    },
+    "independent": {
+      "ncc": 0.279433544818209,
+      "offset_s": 21.456125,
+      "local_rms": 0.0027573616917765604
+    }
+  },
+  {
+    "file": "experiments/F/raw/bili/BV1pg4y1g7bV.m4a",
+    "sha256": "67e16d1e9c666b655842e6bbb83ba0daebd2ec37abe97ba38153854f4eb82790",
+    "prior": {
+      "file": "BV1pg4y1g7bV.m4a",
+      "duration_s": 117.909,
+      "sting_max": 0.2913,
+      "offset_s": 0.72,
+      "refined_ncc": 0.3065,
+      "refined_offset_s": 0.72,
+      "ncc_0.5s": 0.2335,
+      "ncc_1.5s": 0.2126
+    },
+    "independent": {
+      "ncc": 0.2760053024573341,
+      "offset_s": 0.719875,
+      "local_rms": 0.01023348716332035
+    }
+  },
+  {
+    "file": "experiments/F/raw/bili/BV1Dg4y1u7yo.m4a",
+    "sha256": "3f0114704ebffea9f9fc8a23e97d07bb560c81057536d53a6d1c4f63ecda1f0b",
+    "prior": {
+      "file": "BV1Dg4y1u7yo.m4a",
+      "duration_s": 119.723,
+      "sting_max": 0.2829,
+      "offset_s": 93.59,
+      "refined_ncc": 0.2988,
+      "refined_offset_s": 93.59,
+      "ncc_0.5s": 0.1676,
+      "ncc_1.5s": 0.1729
+    },
+    "independent": {
+      "ncc": 0.26420579542690115,
+      "offset_s": 93.589875,
+      "local_rms": 0.002112288453868467
+    }
+  },
+  {
+    "file": "experiments/F/raw/bili/BV1Nk4y1e7Tw.m4a",
+    "sha256": "09a7c673e553549cdba2e22fcd075ed9d344e9d8d742c02f4e840726eccf9b41",
+    "prior": {
+      "file": "BV1Nk4y1e7Tw.m4a",
+      "duration_s": 90.176,
+      "sting_max": 0.2663,
+      "offset_s": 31.38,
+      "refined_ncc": 0.2815,
+      "refined_offset_s": 31.38,
+      "ncc_0.5s": 0.0904,
+      "ncc_1.5s": 0.1862
+    },
+    "independent": {
+      "ncc": 0.20899047547446878,
+      "offset_s": 1.3745,
+      "local_rms": 0.011478891879927525
+    }
+  }
+]
